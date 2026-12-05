@@ -13,10 +13,10 @@
 
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | Nguyễn Đình Đạt | 2451160754 | 66HTTT2 | Nhóm trưởng (PM) | Điều phối nhóm, hoàn thiện `danhsachnhom.md` và phụ trách `01_tong_quan_va_muc_tieu.md` (Tổng quan, mục tiêu SMART, Stakeholders) | 100% | [Điền email GitHub] |
-| 2 | Khuất Duy Sơn | 2451160822 | 66HTTT2 | Thành viên (BA) | Phụ trách `02_tuyen_bo_pham_vi.md` (Deliverables, tiêu chí nghiệm thu, In-Scope/Out-of-Scope, giả định & ràng buộc) | 100% | [Điền email GitHub] |
-| 3 | Chu Văn Minh | 2451160810 | 66HTTT2 | Thành viên (Dev/AI) | Phụ trách `03_wbs_phan_ra_cong_viec.md` (Xây dựng cây WBS tối thiểu 3 cấp và Từ điển WBS) | 100% | [Điền email GitHub] |
-| 4 | Đỗ Mạnh Hùng | 2451160785 | 66HTTT2 | Thành viên (QA/PMO) | Phụ trách `04_raci_va_kiem_soat_pham_vi.md` (Ma trận RACI ánh xạ WBS và quy trình kiểm soát thay đổi phạm vi) | 100% | [Điền email GitHub] |
+| 1 | Nguyễn Đình Đạt | 2451160754 | 66HTTT2 | Nhóm trưởng (PM) | Điều phối nhóm, hoàn thiện `danhsachnhom.md` và phụ trách `01_tong_quan_va_muc_tieu.md` (Tổng quan, mục tiêu SMART, Stakeholders) | 100% | dat681120@gmail. |
+| 2 | Khuất Duy Sơn | 2451160822 | 66HTTT2 | Thành viên (BA) | Phụ trách `02_tuyen_bo_pham_vi.md` (Deliverables, tiêu chí nghiệm thu, In-Scope/Out-of-Scope, giả định & ràng buộc) | 100% | khuatd871@gmail.com |
+| 3 | Chu Văn Minh | 2451160810 | 66HTTT2 | Thành viên (Dev/AI) | Phụ trách `03_wbs_phan_ra_cong_viec.md` (Xây dựng cây WBS tối thiểu 3 cấp và Từ điển WBS) | 100% | chum0262@gmail.com |
+| 4 | Đỗ Mạnh Hùng | 2451160785 | 66HTTT2 | Thành viên (QA/PMO) | Phụ trách `04_raci_va_kiem_soat_pham_vi.md` (Ma trận RACI ánh xạ WBS và quy trình kiểm soát thay đổi phạm vi) | 100% | hd42715@gmail.com |
 
 ---
 

@@ -11,37 +11,52 @@
 **Thành viên phụ trách:** Nguyễn Đình Đạt
 
 ## 2. Bối cảnh và bài toán thực tiễn
-**Bối cảnh:** [Mô tả tình hình lừa đảo qua URL/website, đối tượng bị ảnh hưởng và lý do cần giải quyết.]
+**Bối cảnh:** Trong bối cảnh chuyển đổi số mạnh mẽ, các cuộc tấn công giả mạo (Phishing) thông qua URL và website giả mạo ngân hàng, ví điện tử, cổng thanh toán, dịch vụ công và mạng xã hội ngày càng gia tăng về cả số lượng lẫn mức độ tinh vi. Đối tượng chịu ảnh hưởng trực tiếp là người dùng phổ thông, sinh viên, nhân viên văn phòng và các tổ chức/doanh nghiệp có giao dịch trực tuyến. Việc không kịp thời nhận diện các đường dẫn độc hại dễ dẫn đến lộ lọt thông tin cá nhân, mất tài khoản và thiệt hại tài chính nghiêm trọng, do đó cần có một công cụ hỗ trợ kiểm tra và cảnh báo tự động theo thời gian thực.
 
-**Bài toán cần giải quyết:** [Trình bày vấn đề cụ thể mà hệ thống hướng tới và hạn chế của cách phát hiện hiện nay.]
+**Bài toán cần giải quyết:** Tự động phân loại một URL/website là an toàn (`Legitimate`) hay lừa đảo (`Phishing`) dựa trên đặc trưng URL, tên miền và nội dung trang web. Cách tiếp cận truyền thống như danh sách đen (Blacklist) thường bị động và bỏ sót các đường dẫn lừa đảo mới tạo (Zero-day) hoặc ngụy trang tinh vi; vì vậy cần ứng dụng AI để học đặc trưng và cảnh báo sớm theo thời gian thực.
 
 ## 3. Mục tiêu dự án theo SMART
 | Tiêu chí | Mục tiêu cụ thể của dự án |
 |---|---|
-| Specific – Cụ thể | [Xác định chức năng, đối tượng sử dụng và phạm vi hệ thống.] |
-| Measurable – Đo lường được | [Nêu chỉ số đánh giá, ngưỡng mục tiêu và cách đo.] |
-| Achievable – Khả thi | [Nêu nguồn lực, dữ liệu, công nghệ và lý do mục tiêu khả thi.] |
-| Relevant – Phù hợp | [Giải thích mức độ đáp ứng bài toán thực tiễn và mục tiêu đề tài.] |
-| Time-bound – Có thời hạn | [Nêu thời hạn hoàn thành và các mốc kiểm tra.] |
+| Specific – Cụ thể | Xây dựng hệ thống prototype gồm mô hình AI phân loại URL/website phishing, API backend (FastAPI) và giao diện web cho phép người dùng cuối nhập URL để kiểm tra mức độ an toàn, xem kết quả phân loại và lý do cảnh báo cơ bản. |
+| Measurable – Đo lường được | Đạt độ chính xác (Accuracy) >= 95% và F1-score >= 0.94 trên tập kiểm thử chuẩn; thời gian phản hồi trung bình cho mỗi lượt kiểm tra URL < 2 giây (đối với phân tích đặc trưng URL) và < 5 giây (khi kết hợp phân tích nội dung trang web). |
+| Achievable – Khả thi | Khả thi nhờ sử dụng các bộ dữ liệu công khai uy tín (như PhishTank, OpenPhish, Tranco/Alexa), mã nguồn mở Python (Scikit-learn, PyTorch, FastAPI), cùng sự phân công rõ ràng cho 4 thành viên nhóm `nhom6-66httt2` (PM, BA, Dev/AI, QA/PMO) dưới sự hướng dẫn của GVHD Cuong Do. |
+| Relevant – Phù hợp | Giải quyết trực tiếp nhu cầu phòng chống tấn công Phishing tại Việt Nam và quốc tế, đồng thời đáp ứng đúng định hướng đề tài Nghiên cứu Khoa học (NCKH) và yêu cầu thực hành quản lý dự án học phần QLDACNTT-66HTTT2. |
+| Time-bound – Có thời hạn | Hoàn thành toàn bộ phạm vi dự án trong 8 tuần (thuộc khung 6–10 tuần, từ 12/2026 đến 02/2027), chia thành các mốc kiểm tra chính: Tuần 1 (Khởi tạo & tài liệu phạm vi), Tuần 2–3 (Thu thập dữ liệu & huấn luyện mô hình AI), Tuần 4–6 (Xây dựng API & giao diện Web), Tuần 7–8 (Kiểm thử, đánh giá & hoàn thiện báo cáo NCKH). |
 
 ## 4. Sản phẩm cốt lõi dự kiến
-**Sản phẩm:** [Mô tả hệ thống/prototype phát hiện URL hoặc website phishing.]
+**Sản phẩm:** Hệ thống/Prototype web hỗ trợ phát hiện tự động URL và website lừa đảo (Phishing Detection System), tích hợp mô hình Học máy/Học sâu (Machine Learning/Deep Learning) thông qua dịch vụ RESTful API.
 
-**Người dùng mục tiêu:** [Xác định nhóm người dùng.]
+**Người dùng mục tiêu:**
+- Người dùng Internet phổ thông (sinh viên, nhân viên văn phòng, người thường xuyên giao dịch trực tuyến) cần kiểm tra nhanh độ an toàn của đường dẫn lạ trước khi truy cập.
+- Quản trị viên hệ thống, chuyên viên an toàn thông tin ở mức cơ bản hoặc giảng viên/sinh viên nghiên cứu tham khảo mô hình phát hiện Phishing.
 
-**Đầu vào và đầu ra:** [Mô tả dữ liệu URL/website đầu vào và kết quả hệ thống trả về.]
+**Đầu vào và đầu ra:**
+- **Đầu vào:** Chuỗi URL do người dùng nhập trực tiếp trên giao diện web hoặc gửi qua API (hỗ trợ kiểm tra đơn lẻ hoặc theo danh sách ngắn).
+- **Đầu ra:** Nhãn phân loại (`An toàn / Legitimate` hoặc `Lừa đảo / Phishing`), điểm xác suất rủi ro (Risk Score từ 0% đến 100%), mức độ cảnh báo (Thấp / Trung bình / Cao) và một số chỉ dấu giải thích (như độ dài URL bất thường, ký tự đặc biệt, thiếu chứng chỉ HTTPS, tên miền mới hoặc nghi vấn giả mạo).
 
 ## 5. Các bên liên quan chính (Stakeholders)
 | Bên liên quan | Vai trò/mối quan tâm | Mức độ ảnh hưởng | Cách phối hợp dự kiến |
 |---|---|---|---|
-| Giảng viên hướng dẫn – Cuong Do | Hướng dẫn, góp ý và đánh giá đề tài | [Điền] | [Điền] |
-| Nhóm trưởng – Nguyễn Đình Đạt | Điều phối nhóm và tổng hợp tài liệu | [Điền] | [Điền] |
-| Thành viên dự án | Phân tích, xây dựng và kiểm thử sản phẩm | [Điền] | [Điền] |
-| Người dùng mục tiêu | Sử dụng/đánh giá khả năng nhận diện URL, website đáng ngờ | [Điền] | [Điền] |
+| Giảng viên hướng dẫn – Cuong Do | Hướng dẫn, góp ý và đánh giá đề tài | Cao | Báo cáo tiến độ định kỳ 1–2 tuần/lần, xin phản hồi và phê duyệt các mốc tài liệu quan trọng qua GitHub/buổi hướng dẫn. |
+| Nhóm trưởng – Nguyễn Đình Đạt | Điều phối nhóm và tổng hợp tài liệu | Cao | Phân công nhiệm vụ, theo dõi tiến độ từng thành viên qua GitHub/bảng công việc và tổng hợp hồ sơ nộp đúng hạn. |
+| Thành viên dự án (Khuất Duy Sơn, Chu Văn Minh, Đỗ Mạnh Hùng) | Phân tích, xây dựng và kiểm thử sản phẩm | Cao | Họp nhóm hàng tuần, phối hợp chéo giữa BA – Dev/AI – QA qua Git/Discord/Zalo và kiểm tra chéo (peer review) trước khi hoàn thành mỗi mốc. |
+| Người dùng mục tiêu | Sử dụng/đánh giá khả năng nhận diện URL, website đáng ngờ | Trung bình | Tham gia trải nghiệm thử nghiệm prototype ở giai đoạn kiểm thử (UAT) và đóng góp phản hồi về giao diện, tốc độ và độ tin cậy của cảnh báo. |
 
 ## 6. Phạm vi và tiêu chí thành công tóm tắt
-**Phạm vi dự kiến:** [Tóm tắt nội dung hệ thống sẽ thực hiện.]
+**Phạm vi dự kiến:**
+- **Trong phạm vi (In-Scope):** Lập kế hoạch và quản lý dự án; thu thập, làm sạch và trích xuất đặc trưng từ dữ liệu URL/website; huấn luyện, so sánh và tối ưu mô hình AI phát hiện Phishing; xây dựng Backend API (FastAPI) và giao diện Web kiểm tra URL; kiểm thử độ chính xác, hiệu năng và viết báo cáo tổng kết NCKH.
+- **Ngoài phạm vi (Out-of-Scope):** Chưa triển khai tích hợp trực tiếp thành tiện ích mở rộng trình duyệt (Browser Extension) quy mô lớn, chưa xây dựng hệ thống chặn lưu lượng mạng (Firewall/Proxy) cấp doanh nghiệp và chưa hỗ trợ quét sâu mã độc trong tệp tin tành công:**
+- Hoàn thiện đầy đủ bộ tài liệu phạm vi dự án (`01_tong_quan_va_muc_tieu.md`, `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md`) và được GVHD thông qua (đồng bộ trực tiếp với tài liệu tuyên bố phạm vi).
+- Mô hình AI đạt Accuracy >= 95% và F1-score >= 0.94 trên tập kiểm thử độc lập.
+- Hệ thống prototype (Web + API) hoạt động ổn định, xử lý đúng đầu vào/đầu ra, thời gian phản hồi trung bình < 2–5 giây và vượt qua toàn bộ ca kiểm thử chức năng trọng yếu.
+- Hoàn thành báo cáo NCKH và sản phẩm demo đúng thời hạn đề ra.
 
-**Tiêu chí thành công:** [Nêu các tiêu chí có thể kiểm chứng; đồng bộ với tài liệu tuyên bố phạm vi.]
-
-**Mốc thời gian:** [Điền thời gian bắt đầu, kết thúc và các mốc chính.]
+**Mốc thời gian:**
+- **Thời gian bắt đầu:** Tháng 12/2026
+- **Thời gian kết thúc dự kiến:** Tháng 02/2027 (tổng thời gian 8 tuần, trong khung 6–10 tuần)
+- **Các mốc chính (Milestones):**
+  - *Mốc 1 (Tuần 1):* Hoàn thiện hồ sơ khởi tạo và bộ tài liệu quản lý phạm vi dự án.
+  - *Mốc 2 (Tuần 2–3):* Hoàn thành thu thập, tiền xử lý dữ liệu và huấn luyện, đánh giá mô hình AI.
+  - *Mốc 3 (Tuần 4–6):* Hoàn thành xây dựng Backend API và giao diện Web prototype.
+  - *Mốc 4 (Tuần 7–8):* Kiểm thử hệ thống, lấy phản hồi người dùng thử nghiệm, hoàn thiện báo cáo và nghiệm thu đề tài.

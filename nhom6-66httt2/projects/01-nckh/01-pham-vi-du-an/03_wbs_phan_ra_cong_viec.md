@@ -13,9 +13,7 @@
   - `02_tuyen_bo_pham_vi.md` (Tuyên bố phạm vi dự án — Phiên bản `1.0 – Bản dự thảo`)
   - `04_raci_va_kiem_soat_pham_vi.md` (Ma trận RACI và kiểm soát thay đổi phạm vi)
 
-> [!NOTE]
-> **Ghi chú đồng bộ tài liệu:** Tài liệu này được cập nhật bám sát **Tuyên bố phạm vi dự án (`02_tuyen_bo_pham_vi.md` — bản dự thảo `1.0`)**, bao gồm bộ sản phẩm bàn giao `D01`–`D07`, bộ tiêu chí nghiệm thu `AC01`–`AC09`, phạm vi In-Scope / Out-of-Scope, các giả định và ràng buộc (công nghệ, dữ liệu, thời gian/nguồn lực, an toàn và quyền riêng tư).
-> Hiện tại, `01_tong_quan_va_muc_tieu.md` vẫn đang ở dạng khung mẫu (chưa điền), `02_tuyen_bo_pham_vi.md` đang ở trạng thái *Chờ xác nhận* (Mục 10) và `04_raci_va_kiem_soat_pham_vi.md` chưa có nội dung. Các ngưỡng định lượng hoặc lựa chọn kỹ thuật còn ở mức đề xuất được đánh dấu rõ để nhóm thống nhất.
+
 
 ---
 

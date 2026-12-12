@@ -3,9 +3,11 @@
 ## 1. Thông tin chung & Đường dẫn liên kết
 - **Nhóm:** `nhom6-66httt2`
 - **Tên đề tài:** Ứng dụng trí tuệ nhân tạo xây dựng hệ thống tự động phát hiện URL và website lừa đảo (Phishing)
-- **URL GitHub Project (Public):** https://github.com/users/DinhDat06/projects/3
+- **URL GitHub Project (đọc công khai):** https://github.com/users/DinhDat06/projects/3
 - **URL Tab Issues của kho Fork:** https://github.com/DinhDat06/project-qldacnttt/issues
 - **URL Quản lý Labels:** https://github.com/DinhDat06/project-qldacnttt/labels
+
+> Phiên GitHub đã đăng nhập có quyền ghi. Đã tạo Milestones WBS 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.2, 3.3 và Issues #3, #5, #6, #7, #8, #9, #10, #11, #12, #13, #14, #15, #16, #17, #18, #19, #20, #21, #22, #23. Còn 8 Milestones và 16 WBS Issues chưa tạo; các trường tùy chỉnh và Views chưa cấu hình.
 
 ---
 
@@ -25,6 +27,8 @@
 | Kiểm soát trạng thái / phạm vi | `blocked` | Công việc đang bị chặn bởi phụ thuộc hoặc vấn đề kỹ thuật |
 | Kiểm soát trạng thái / phạm vi | `out-of-scope` | Hạng mục nằm ngoài phạm vi dự án |
 
+> **Đối chiếu kho Fork:** Trang Labels hiện có đủ 11 nhãn trong bảng này.
+
 ---
 
 ## 3. Biểu mẫu mô tả Issue chuẩn (Issue Template)
@@ -36,7 +40,7 @@ Mọi Issue tạo mới cho các gói công việc WBS Cấp 3 cần tuân thủ
 ```markdown
 ## 1. Mã WBS
 - **Mã gói công việc:** WBS-x.y.z
-- **Giai đoạn (Milestone):** GĐ... - <Tên giai đoạn>
+- **Milestone / Phase:** WBS x.y - <Tên hạng mục cấp 2>
 
 ## 2. Mô tả công việc
 <Mô tả ngắn gọn nội dung cần thực hiện theo Từ điển WBS.>
@@ -78,7 +82,6 @@ Mọi Issue tạo mới cho các gói công việc WBS Cấp 3 cần tuân thủ
 - **Các cột đang thấy trong view Backlog:** `Assignees`, `Status`, `Linked pull requests`, `Sub-issues progress`, `Iteration`, `Estimate`, `Start date`, `Target date`. Các trường Estimate/Start date/Target date cần được xác minh/nhập trên Project; Issue #16–#23 có ghi ước lượng, thời gian trong phần mô tả nhưng không thay cho giá trị Project fields. Riêng #23 ghi 8 giờ, 2026-12-20 đến 2026-12-21 trong mô tả; chưa phải giá trị Project fields.
 - **Priority:** chưa xác minh có custom field Priority trong Project; view Backlog không hiển thị cột này. Priority hiện dùng dưới dạng labels như `priority:high` và `priority:medium`.
 - **Views hiện có:** `Backlog` (layout dạng bảng, nhưng chưa có view mang tên chính xác `Table`), `Board`, `Current iteration`, `Roadmap`, `My items`. Bài yêu cầu `Table`, `Board`, `Roadmap`; Backlog hiện đáp ứng kiểu bảng nhưng cần cân nhắc đổi tên thành Table.
-
 ---
 
 ## 6. Ảnh chụp minh chứng (Nhiệm vụ 2.6)

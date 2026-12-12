@@ -1,0 +1,61 @@
+# 02. Bảng ánh xạ WBS → GitHub Issues
+
+## Phạm vi và cách đọc
+
+Nguồn WBS: [`03_wbs_phan_ra_cong_viec.md`](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md), gồm 38 gói công việc cấp 3. Đối chiếu với GitHub Issues và Project #3 (các view hiện có).
+
+**Hiện trạng xác minh:** có 4 Issue WBS (#1, #2, #3, #5) cho 4/38 gói (10,5%); 34 gói chưa có Issue tương ứng. Issue #4 là CR-01, không phải gói WBS nên không tính vào ma trận. Vì vậy bảng bao phủ đủ mã WBS nhưng **chưa đạt yêu cầu truy vết 100% WBS → Issue**.
+
+- Cột Milestone ghi trạng thái gắn milestone trên GitHub Project. Phần WBS trong mô tả Issue không đồng nghĩa đã gắn Project Milestone.
+- Estimate, Start Date và Target Date đang trống trên các hàng Issue hiện có; tổng Estimate theo nhóm trạng thái trên Project hiển thị 0. Không diễn giải giá trị trống thành ước lượng công sức thực tế.
+- Với gói chưa có Issue, không suy đoán assignee, phụ thuộc, trạng thái hoặc ngày.
+
+## Ma trận WBS → Issue
+
+| Mã WBS | Tên gói công việc | Mã & Link Issue | Milestone | Người thực hiện (R - GitHub Username) | Estimate | Start Date | Target Date | Phụ thuộc (Depends on) | Trạng thái |
+|---|---|---|---|---|---:|---|---|---|---|
+| 1.1.1 | Thiết lập nhánh nhóm và lập danh sách phân công nhiệm vụ (`danhsachnhom.md`) | [#1](https://github.com/DinhDat06/project-qldacnttt/issues/1) | Chưa gắn (mô tả ghi WBS 1.1) | `SonKhuat080706` | Chưa nhập | Chưa nhập | Chưa nhập | Không có | Done (closed) |
+| 1.1.2 | Hoàn thiện tài liệu Tổng quan và Mục tiêu SMART (`01_tong_quan_va_muc_tieu.md`) | [#3](https://github.com/DinhDat06/project-qldacnttt/issues/3) | Chưa gắn (mô tả ghi WBS 1.1) | `DinhDat06` | Chưa nhập | Chưa nhập | Chưa nhập | #1 | Todo |
+| 1.1.3 | Xác định và phân tích các bên liên quan (Stakeholders) | [#5](https://github.com/DinhDat06/project-qldacnttt/issues/5) | Chưa gắn (mô tả ghi WBS 1.1) | `DinhDat06` | Chưa nhập | Chưa nhập | Chưa nhập | #1 | Todo |
+| 1.2.1 | Xây dựng và thống nhất Tuyên bố phạm vi dự án (`02_tuyen_bo_pham_vi.md`) | [#2](https://github.com/DinhDat06/project-qldacnttt/issues/2) | Chưa gắn (mô tả ghi WBS 1.2) | `SonKhuat080706` | Chưa nhập | Chưa nhập | Chưa nhập | #1 | Done (closed) |
+| 1.2.2 | Xây dựng Cây WBS và Từ điển WBS (`03_wbs_phan_ra_cong_viec.md`) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 1.2.3 | Xây dựng Ma trận RACI và Quy trình kiểm soát thay đổi phạm vi (`04_raci_va_kiem_soat_pham_vi.md`) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 1.3.1 | Lập kế hoạch tiến độ, phân bổ công việc và theo dõi các mốc thực hiện | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 1.3.2 | Nhận diện, theo dõi và xử lý rủi ro dự án (dữ liệu, kỹ thuật, tiến độ) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 1.3.3 | Tổ chức họp nhóm định kỳ, kiểm soát thay đổi phạm vi và báo cáo GVHD | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 2.1.1 | Khảo sát bài toán tấn công Phishing và hạn chế các phương pháp hiện có | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 2.1.2 | Nghiên cứu, lựa chọn thuật toán AI phù hợp (`Scikit-learn` / `PyTorch`) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 2.2.1 | Đặc tả yêu cầu chức năng (kiểm tra URL, xử lý đầu vào, fallback khi web không truy cập được) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 2.2.2 | Xác định yêu cầu phi chức năng, ngưỡng đánh giá đề xuất và ràng buộc an toàn/quyền riêng tư | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 2.3.1 | Thiết kế kiến trúc tổng thể (Tiền xử lý, Mô hình AI, Thành phần xử lý/`FastAPI`, Giao diện/CLI) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 2.3.2 | Thiết kế luồng xử lý dữ liệu, định dạng kết quả dự đoán và cơ chế xử lý lỗi truy cập | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 3.1.1 | Tìm kiếm, lựa chọn và thu thập tập dữ liệu URL/website có nhãn `Phishing` và `Legitimate` | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 3.1.2 | Kiểm tra, làm sạch, xử lý trùng lặp/mất cân bằng và tách tập huấn luyện – kiểm thử độc lập | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 3.2.1 | Xây dựng bộ trích xuất đặc trưng cấu trúc URL (Lexical, Domain, Host) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 3.2.2 | Xây dựng bộ trích xuất thông tin công khai của website (có giới hạn an toàn, fallback về URL) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 3.3.1 | Huấn luyện mô hình AI cơ sở với `Scikit-learn` và lưu thông số tái hiện | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 3.3.2 | Thử nghiệm, so sánh các mô hình/thuật toán bổ sung (`Scikit-learn` mở rộng hoặc `PyTorch`) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 3.3.3 | Đánh giá hiệu năng mô hình trên tập kiểm thử độc lập và đóng gói mô hình lựa chọn | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 4.1.1 | Chuẩn bị môi trường Python (`>= 3.10`), thư viện AI, `FastAPI` và `Node.js` (`>= 18.x` nếu triển khai UI) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 4.1.2 | Thiết lập cấu trúc thư mục mã nguồn và quy chuẩn Git trên nhánh nhóm `nhom6-66httt2` | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 4.2.1 | Xây dựng chức năng tiếp nhận URL, kiểm tra định dạng đầu vào và trích xuất đặc trưng | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 4.2.2 | Tích hợp mô hình AI nạp dự đoán và cung cấp API (`FastAPI`) hoặc giao diện gọi mô hình | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 4.3.1 | Xây dựng giao diện web minh họa (`Node.js` nếu triển khai) hoặc kịch bản chạy thử qua API/CLI | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 4.3.2 | Tích hợp luồng đầu-cuối (nhập URL, xử lý lỗi truy cập/định dạng, hiển thị kết quả dự đoán) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 5.1.1 | Xây dựng kế hoạch kiểm thử đối chiếu tiêu chí nghiệm thu `AC01`–`AC09` | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 5.1.2 | Thiết kế bộ kịch bản kiểm thử (`Phishing`, `Legitimate`, URL sai/rỗng, website không truy cập được) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 5.2.1 | Thực thi kiểm thử chức năng kiểm tra URL, xử lý lỗi đầu vào và lỗi kết nối website | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 5.2.2 | Đo thời gian phản hồi, đánh giá chỉ số mô hình (`Accuracy`, `Precision`, `Recall`, `F1`, `Confusion Matrix`) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 5.3.1 | Ghi nhận lỗi, khắc phục và kiểm thử lại các kịch bản bị ảnh hưởng | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 5.3.2 | Lập báo cáo kiểm thử – đánh giá (`D06`) và đối chiếu tiêu chí nghiệm thu `AC01`–`AC09` | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 6.1.1 | Tổng hợp báo cáo tổng kết dự án/NCKH (bao gồm phân tích kết quả và các hạn chế còn tồn tại) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 6.1.2 | Hoàn thiện tài liệu hướng dẫn cài đặt và sử dụng (`D07`) kèm kiểm chứng chạy thử độc lập | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 6.2.1 | Chuẩn bị slide thuyết trình và kịch bản trình diễn kiểm tra URL từ đầu đến cuối | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 6.2.2 | Rà soát kho lưu trữ nhánh `nhom6-66httt2` theo checklist `README.md` và nộp Pull Request cho GVHD | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+
+## Việc cần nhóm bổ sung để đạt truy vết 100%
+
+1. Tạo/cập nhật Issue cho 34 gói đang thiếu theo phân công thực tế; mỗi thành viên tự cập nhật Issue thuộc phần mình phụ trách.
+2. Gắn Milestone phù hợp và nhập Estimate, Start Date, Target Date, phụ thuộc cùng trạng thái trên Project.
+3. Mỗi thành viên tự cập nhật dòng WBS của mình sau khi Issue/Project có dữ liệu, đồng thời tạo commit `[task02]` bằng tài khoản của mình theo yêu cầu bài.
+4. Sau khi cập nhật, đối chiếu lại tất cả 38 dòng và thay các giá trị “Chưa ...” bằng dữ liệu GitHub đã xác minh.

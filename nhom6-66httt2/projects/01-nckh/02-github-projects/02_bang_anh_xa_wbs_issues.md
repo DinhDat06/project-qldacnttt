@@ -4,9 +4,9 @@
 
 Nguồn WBS: [`03_wbs_phan_ra_cong_viec.md`](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md), gồm 38 gói công việc cấp 3. Đối chiếu với GitHub Issues và Project #3 (các view hiện có).
 
-**Hiện trạng xác minh:** có 23 Issue WBS (#1, #2, #3, #5–#24) cho 23/38 gói (60,5%); còn 15 gói chưa có Issue tương ứng. Issue #4 là CR-01, không phải gói WBS nên không tính vào ma trận. Vì vậy bảng bao phủ đủ mã WBS nhưng **chưa đạt yêu cầu truy vết 100% WBS → Issue**.
+**Hiện trạng xác minh:** có 24 Issue WBS (#1, #2, #3, #5–#25) cho 24/38 gói (63,2%); còn 14 gói chưa có Issue tương ứng. Issue #4 là CR-01, không phải gói WBS nên không tính vào ma trận. Vì vậy bảng bao phủ đủ mã WBS nhưng **chưa đạt yêu cầu truy vết 100% WBS → Issue**.
 
-- Cột Milestone ghi GitHub milestone thực tế được gắn vào Issue. #1 và #2 chưa gắn milestone; #3, #5–#24 đã gắn milestone theo WBS cấp 2. Milestone trong mô tả Issue không thay thế dữ liệu milestone đính kèm.
+- Cột Milestone ghi GitHub milestone thực tế được gắn vào Issue. #1 và #2 chưa gắn milestone; #3, #5–#25 đã gắn milestone theo WBS cấp 2. Milestone trong mô tả Issue không thay thế dữ liệu milestone đính kèm.
 - Estimate, Start Date và Target Date của các Issue đang ánh xạ chưa được nhập trên Project #3; tổng Estimate theo nhóm trạng thái hiển thị 0. Issue #16–#23 có ghi ước lượng/ngày trong mô tả, nhưng đây không phải giá trị Project fields.
 - Với gói chưa có Issue, không suy đoán assignee, phụ thuộc, trạng thái hoặc ngày.
 
@@ -37,7 +37,7 @@ Nguồn WBS: [`03_wbs_phan_ra_cong_viec.md`](../01-pham-vi-du-an/03_wbs_phan_ra_
 | 3.3.2 | Thử nghiệm, so sánh các mô hình/thuật toán bổ sung (`Scikit-learn` mở rộng hoặc `PyTorch`) | [#22](https://github.com/DinhDat06/project-qldacnttt/issues/22) | WBS 3.3 - Huấn luyện và đánh giá mô hình AI | `minhhihi01` | Chưa nhập | Chưa nhập | Chưa nhập | #21 | Todo |
 | 3.3.3 | Đánh giá hiệu năng mô hình trên tập kiểm thử độc lập và đóng gói mô hình lựa chọn | [#23](https://github.com/DinhDat06/project-qldacnttt/issues/23) | WBS 3.3 - Huấn luyện và đánh giá mô hình AI | `minhhihi01` | Chưa nhập | Chưa nhập | Chưa nhập | #22 | Todo |
 | 4.1.1 | Chuẩn bị môi trường Python (`>= 3.10`), thư viện AI, `FastAPI` và `Node.js` (`>= 18.x` nếu triển khai UI) | [#24](https://github.com/DinhDat06/project-qldacnttt/issues/24) | WBS 4.1 - Thiết lập môi trường và cấu trúc mã nguồn | `minhhihi01` | Chưa nhập | Chưa nhập | Chưa nhập | Không có | Todo |
-| 4.1.2 | Thiết lập cấu trúc thư mục mã nguồn và quy chuẩn Git trên nhánh nhóm `nhom6-66httt2` | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 4.1.2 | Thiết lập cấu trúc thư mục mã nguồn và quy chuẩn Git trên nhánh nhóm `nhom6-66httt2` | [#25](https://github.com/DinhDat06/project-qldacnttt/issues/25) | WBS 4.1 - Thiết lập môi trường và cấu trúc mã nguồn | `minhhihi01` | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trong WBS | Todo |
 | 4.2.1 | Xây dựng chức năng tiếp nhận URL, kiểm tra định dạng đầu vào và trích xuất đặc trưng | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
 | 4.2.2 | Tích hợp mô hình AI nạp dự đoán và cung cấp API (`FastAPI`) hoặc giao diện gọi mô hình | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
 | 4.3.1 | Xây dựng giao diện web minh họa (`Node.js` nếu triển khai) hoặc kịch bản chạy thử qua API/CLI | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
@@ -55,7 +55,7 @@ Nguồn WBS: [`03_wbs_phan_ra_cong_viec.md`](../01-pham-vi-du-an/03_wbs_phan_ra_
 
 ## Việc cần nhóm bổ sung để đạt truy vết 100%
 
-1. Tạo/cập nhật Issue cho 15 gói đang thiếu theo phân công thực tế; mỗi thành viên tự cập nhật Issue thuộc phần mình phụ trách.
+1. Tạo/cập nhật Issue cho 14 gói đang thiếu theo phân công thực tế; mỗi thành viên tự cập nhật Issue thuộc phần mình phụ trách.
 2. Điền Estimate, Start Date và Target Date trên Project sau khi nhóm chốt effort và baseline lịch; giữ phụ thuộc và trạng thái đồng bộ với dữ liệu GitHub.
 3. Issue #16 ghi trong mô tả 4 ngày, 2026-12-12 đến 2026-12-14; Issue #17 ghi 8 giờ, 2026-12-08 đến 2026-12-14; Issue #18 ghi 8 giờ, 2026-12-12 đến 2026-12-21; Issue #19 ghi 12 giờ, 2026-12-14 đến 2026-12-18; Issue #20 ghi 12 giờ, 2026-12-15 đến 2026-12-21; Issue #21 ghi 12 giờ, 2026-12-17 đến 2026-12-21; Issue #22 ghi 12 giờ, 2026-12-18 đến 2026-12-21; Issue #23 ghi 8 giờ, 2026-12-20 đến 2026-12-21. Các dữ liệu này chưa được nhập vào Project fields nên vẫn để Chưa nhập trong ma trận.
 4. Mỗi thành viên tự cập nhật dòng WBS của mình sau khi Issue/Project có dữ liệu, đồng thời tạo commit `[task02]` bằng tài khoản của mình theo yêu cầu bài.

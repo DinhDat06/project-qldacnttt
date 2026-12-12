@@ -2,18 +2,18 @@
 
 ## 1. Thống kê tải công việc theo Issue hiện có
 
-Số liệu dưới đây là ảnh chụp các Issue WBS đang được gắn vào GitHub Project #3; CR-01 được thống kê riêng vì không thuộc WBS. Estimate chưa được nhập trên từng hàng, nên không thể kết luận tải theo effort.
+Số liệu là ảnh chụp 13 Issue WBS hiện được gắn vào GitHub Project #3; CR-01 được thống kê riêng vì không thuộc WBS. Estimate chưa được nhập trên từng hàng, nên không thể kết luận tải theo effort.
 
 | Thành viên | GitHub Username | Số Issue WBS phụ trách | Issue | Tổng Estimate | Đánh giá hiện trạng |
 |---|---|---:|---|---|---|
-| Nguyễn Đình Đạt (PM) | `DinhDat06` | 2 | #3, #5 | Chưa xác định (ô Estimate trống) | Cả 2 ở Todo; đang nhận phần lớn Issue WBS đang mở. |
-| Khuất Duy Sơn (BA) | `SonKhuat080706` | 2 | #1, #2 | Chưa xác định (ô Estimate trống) | 2 Issue đã Done; số lượng bằng DinhDat06 nhưng không có estimate để so effort. |
-| Chu Văn Minh (Dev/AI) | `minhhihi01` | 0 | Chưa có | Chưa có dữ liệu | Chưa có Issue WBS được gán trong Project hiện tại. |
-| Đỗ Mạnh Hùng (QA/PMO) | `glitchez1761` | 0 | Chưa có | Chưa có dữ liệu | Chưa có Issue WBS được gán trong Project hiện tại. |
+| Nguyễn Đình Đạt (PM) | `DinhDat06` | 4 | #3, #5, #8, #10 | Chưa xác định (ô Estimate trống) | Cả 4 đang Todo. |
+| Khuất Duy Sơn (BA) | `SonKhuat080706` | 5 | #1, #2, #11, #13, #14 | Chưa xác định (ô Estimate trống) | #1 và #2 Done; #11, #13, #14 đang Todo. Đã xác nhận nhận việc trên #11, #13, #14. |
+| Chu Văn Minh (Dev/AI) | `minhhihi01` | 2 | #6, #12 | Chưa xác định (ô Estimate trống) | Cả 2 đang Todo. |
+| Đỗ Mạnh Hùng (QA/PMO) | `glitchez1761` | 2 | #7, #9 | Chưa xác định (ô Estimate trống) | Cả 2 đang Todo. |
 
-**Đánh giá cân bằng:** theo số lượng Issue WBS hiện có, phân bổ là 2–2–0–0 nên chưa bao phủ đủ 4 thành viên. Các nhóm trạng thái Todo và Done đều hiển thị tổng Estimate = 0 trên Project; các ô Estimate từng Issue đang trống. Vì vậy không coi 0 là effort đã ước lượng và chưa thể đánh giá cân bằng theo khối lượng.
+**Đánh giá cân bằng:** theo số lượng Issue WBS, phân bổ hiện tại là 4–5–2–2 (tổng 13). Đây chỉ là số Issue, không phản ánh effort; các ô Estimate đang trống và tổng Estimate hiển thị 0 trên Project nên chưa thể kết luận tải cân bằng theo khối lượng.
 
-CR-01 là [Issue #4](https://github.com/DinhDat06/project-qldacnttt/issues/4), chưa được gán assignee và không thuộc tải WBS.
+[Issue #4 — CR-01](https://github.com/DinhDat06/project-qldacnttt/issues/4) được thống kê riêng, không có assignee và không thuộc tải WBS.
 
 ## 2. Báo cáo mô phỏng vòng đời Issue (Nhiệm vụ 2.4)
 
@@ -24,7 +24,7 @@ Hai Issue đã được xử lý theo chu trình `Todo → In Progress → In Re
    - Commit tài liệu tham chiếu: [`c2f7963`](https://github.com/DinhDat06/project-qldacnttt/commit/c2f7963e62de27d00437b93ac8dbfe737544f715).
 2. **Issue #2 — [WBS-1.2.1] Xây dựng và thống nhất Tuyên bố phạm vi dự án**
    - [Issue #2](https://github.com/DinhDat06/project-qldacnttt/issues/2) — R: `SonKhuat080706`; sản phẩm: `projects/01-nckh/01-pham-vi-du-an/02_tuyen_bo_pham_vi.md`.
-   - Commit tài liệu tham chiếu: [`6e4a0b4`](https://github.com/DinhDat06/project-qldacnttt/commit/6e4a0b45726dec99683a75ab0dadb12d64937691).
+   - Commit tài liệu tham chiếu: [`6e4a0b4`](https://github.com/DinhDat06/project-qldacnttt/commit/6e4a0b45726dec99683b93ac8dbfe737544f715).
 
 Commit [`7f22683`](https://github.com/DinhDat06/project-qldacnttt/commit/7f22683093e3baf594bda6339f85a16561b73093) lưu báo cáo mô phỏng và tham chiếu cả #1, #2. Các SHA này là bằng chứng commit tham chiếu, không thay thế lịch sử trạng thái và bình luận review trên từng Issue.
 
@@ -37,4 +37,6 @@ Commit [`7f22683`](https://github.com/DinhDat06/project-qldacnttt/commit/7f22683
 
 ## 4. Giới hạn hiện trạng và việc cần bổ sung
 
-Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) bao phủ 38 mã WBS nhưng hiện chỉ 4 mã có Issue tương ứng. Cần các thành viên tự tạo/cập nhật Issue và dòng ánh xạ của mình, điền Estimate/ngày/milestone trên Project, rồi tạo commit `[task02]` cá nhân theo hướng dẫn bài. Chưa có dữ liệu đủ để tuyên bố Task 2.6 hoàn tất hoặc 100% cân bằng tải.
+Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) hiện ánh xạ 13/38 mã WBS; còn 25 mã chưa có Issue. Các Issue #11, #13 và #14 được giao cho `SonKhuat080706`; đã có bình luận xác nhận nhận việc, nhưng giữ Todo cho đến khi công việc thực sự bắt đầu.
+
+Nhóm cần tạo Issue cho các gói còn thiếu, nhập Estimate/Start Date/Target Date sau khi thống nhất effort và baseline lịch, bổ sung 4 ảnh minh chứng và yêu cầu từng thành viên tự cập nhật dòng WBS/commit `[task02]` cá nhân. Chưa đủ căn cứ tuyên bố Task 2.6 hoàn tất hoặc cân bằng tải theo effort.

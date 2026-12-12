@@ -54,20 +54,26 @@ Mọi Issue tạo mới cho các gói công việc WBS Cấp 3 cần tuân thủ
 
 ---
 
-## 4. Danh sách Milestones (trạng thái xác minh)
+## 4. GitHub Issue Milestones (trạng thái xác minh)
 
-| Milestone (WBS Cấp 2) | Mô tả | Hạn hoàn thành (Due date) | Trạng thái trên Project |
+| Milestone (WBS cấp 2) | Issue đang gắn | Due date | Trạng thái |
 |---|---|---|---|
-| Chưa cấu hình | Chưa có milestone được xác minh trên Project #3 | Chưa có | Chưa thiết lập |
+| WBS 1.1 - Khởi tạo dự án và tổ chức nhóm | #3, #5 | Chưa đặt | Đã tạo và gắn vào Issue |
+| WBS 1.2 - Hoạch định và kiểm soát phạm vi | #6, #7 | Chưa đặt | Đã tạo và gắn vào Issue |
+| WBS 1.3 - Quản lý tiến độ, rủi ro và điều phối | #8, #9, #10 | Chưa đặt | Đã tạo và gắn vào Issue |
+| WBS 2.1 - Khảo sát bài toán và nghiên cứu AI | #11, #12 | Chưa đặt | Đã tạo và gắn vào Issue |
+| WBS 2.2 - Phân tích yêu cầu và ràng buộc | #13, #14 | Chưa đặt | Đã tạo và gắn vào Issue |
+
+Đây là GitHub repository milestones gắn trên Issue; Project #3 không có cột Milestone riêng. Issue #1 và #2 chưa gắn milestone. Chưa có Due date được xác nhận cho các milestone.
 
 ---
 
 ## 5. Custom Fields & Views (trạng thái xác minh)
 
-- **Status:** Project #3 hiển thị các trạng thái công việc `Todo`, `In Progress`, `In Review`, `Done`; CR-01 được đóng với trạng thái `Not planned`.
-- **Các cột đang thấy trong view Backlog:** `Assignees`, `Status`, `Linked pull requests`, `Sub-issues progress`, `Iteration`, `Estimate`, `Start date`, `Target date`. Các ô Estimate/Start date/Target date của Issue WBS hiện có đang trống.
-- **Priority:** không thấy cột Priority trong view Backlog; chưa xác minh có field Priority được cấu hình nhưng đang ẩn hay không.
-- **Views hiện có:** `Backlog` (layout dạng bảng, nhưng chưa có view mang tên `Table`), `Board`, `Current iteration`, `Roadmap`, `My items`. Task yêu cầu `Table`, `Board`, `Roadmap`; hiện có bảng Backlog nhưng tên chưa khớp chính xác yêu cầu.
+- **Status:** Project #3 dùng các trạng thái công việc `Todo`, `In Progress`, `In Review`, `Done`; CR-01 được đóng với trạng thái `Not planned`. Các Issue WBS #3, #5–#14 hiện ở Todo; #1 và #2 đã Done.
+- **Các cột đang thấy trong view Backlog:** `Assignees`, `Status`, `Linked pull requests`, `Sub-issues progress`, `Iteration`, `Estimate`, `Start date`, `Target date`. Estimate/Start date/Target date của các Issue WBS đang ánh xạ đều chưa nhập.
+- **Priority:** chưa xác minh có custom field Priority trong Project; view Backlog không hiển thị cột này. Priority hiện dùng dưới dạng labels như `priority:high` và `priority:medium`.
+- **Views hiện có:** `Backlog` (layout dạng bảng, nhưng chưa có view mang tên chính xác `Table`), `Board`, `Current iteration`, `Roadmap`, `My items`. Bài yêu cầu `Table`, `Board`, `Roadmap`; Backlog hiện đáp ứng kiểu bảng nhưng cần cân nhắc đổi tên thành Table.
 
 ---
 
@@ -80,4 +86,4 @@ Mọi Issue tạo mới cho các gói công việc WBS Cấp 3 cần tuân thủ
 - `images/roadmap_view.png` — chờ chụp Roadmap.
 - `images/issue_review_sample.png` — chờ chụp Issue đã review hoặc CR-01.
 
-Tình trạng Task 2.6: hồ sơ hiện phản ánh dữ liệu GitHub đã xác minh; chưa đạt nghiệm thu đầy đủ do 34/38 gói WBS chưa có Issue, milestone/estimate/ngày chưa được nhập và thiếu 4 ảnh minh chứng.
+Tình trạng Task 2.6: ma trận hiện ánh xạ 13/38 mã WBS; còn 25 gói chưa có Issue. Estimate/ngày và Due date milestone chưa được nhập; thiếu 4 ảnh minh chứng. Các thành viên cần tiếp tục tạo Issue, cập nhật lịch sau khi thống nhất baseline và tạo commit `[task02]` cá nhân.

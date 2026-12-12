@@ -4,10 +4,10 @@
 
 Nguồn WBS: [`03_wbs_phan_ra_cong_viec.md`](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md), gồm 38 gói công việc cấp 3. Đối chiếu với GitHub Issues và Project #3 (các view hiện có).
 
-**Hiện trạng xác minh:** có 16 Issue WBS (#1, #2, #3, #5–#17) cho 16/38 gói (42,1%); còn 22 gói chưa có Issue tương ứng. Issue #4 là CR-01, không phải gói WBS nên không tính vào ma trận. Vì vậy bảng bao phủ đủ mã WBS nhưng **chưa đạt yêu cầu truy vết 100% WBS → Issue**.
+**Hiện trạng xác minh:** có 17 Issue WBS (#1, #2, #3, #5–#18) cho 17/38 gói (44,7%); còn 21 gói chưa có Issue tương ứng. Issue #4 là CR-01, không phải gói WBS nên không tính vào ma trận. Vì vậy bảng bao phủ đủ mã WBS nhưng **chưa đạt yêu cầu truy vết 100% WBS → Issue**.
 
-- Cột Milestone ghi GitHub milestone thực tế được gắn vào Issue. #1 và #2 chưa gắn milestone; #3, #5–#17 đã gắn milestone theo WBS cấp 2. Milestone trong mô tả Issue không thay thế dữ liệu milestone đính kèm.
-- Estimate, Start Date và Target Date của các Issue đang ánh xạ chưa được nhập trên Project #3; tổng Estimate theo nhóm trạng thái hiển thị 0. Issue #16 và #17 có ghi ước lượng/ngày trong mô tả, nhưng đây không phải giá trị Project fields.
+- Cột Milestone ghi GitHub milestone thực tế được gắn vào Issue. #1 và #2 chưa gắn milestone; #3, #5–#18 đã gắn milestone theo WBS cấp 2. Milestone trong mô tả Issue không thay thế dữ liệu milestone đính kèm.
+- Estimate, Start Date và Target Date của các Issue đang ánh xạ chưa được nhập trên Project #3; tổng Estimate theo nhóm trạng thái hiển thị 0. Issue #16–#18 có ghi ước lượng/ngày trong mô tả, nhưng đây không phải giá trị Project fields.
 - Với gói chưa có Issue, không suy đoán assignee, phụ thuộc, trạng thái hoặc ngày.
 
 ## Ma trận WBS → Issue
@@ -30,7 +30,7 @@ Nguồn WBS: [`03_wbs_phan_ra_cong_viec.md`](../01-pham-vi-du-an/03_wbs_phan_ra_
 | 2.3.1 | Thiết kế kiến trúc tổng thể hệ thống | [#15](https://github.com/DinhDat06/project-qldacnttt/issues/15) | WBS 2.3 - Thiết kế kiến trúc nguyên mẫu | `minhhihi01` | Chưa nhập | Chưa nhập | Chưa nhập | #12, #13, #14 | Todo |
 | 2.3.2 | Thiết kế luồng dữ liệu, kết quả dự đoán và xử lý lỗi truy cập | [#16](https://github.com/DinhDat06/project-qldacnttt/issues/16) | WBS 2.3 - Thiết kế kiến trúc nguyên mẫu | `minhhihi01` | Chưa nhập | Chưa nhập | Chưa nhập | #15 | Todo |
 | 3.1.1 | Tìm kiếm, lựa chọn và thu thập dữ liệu URL có nhãn | [#17](https://github.com/DinhDat06/project-qldacnttt/issues/17) | WBS 3.1 - Thu thập và chuẩn bị bộ dữ liệu | `minhhihi01` | Chưa nhập | Chưa nhập | Chưa nhập | #11 | Todo |
-| 3.1.2 | Kiểm tra, làm sạch, xử lý trùng lặp/mất cân bằng và tách tập huấn luyện – kiểm thử độc lập | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
+| 3.1.2 | Kiểm tra, làm sạch, xử lý trùng lặp/mất cân bằng và tách tập huấn luyện – kiểm thử độc lập | [#18](https://github.com/DinhDat06/project-qldacnttt/issues/18) | WBS 3.1 - Thu thập và chuẩn bị bộ dữ liệu | `minhhihi01` | Chưa nhập | Chưa nhập | Chưa nhập | #17 | Todo |
 | 3.2.1 | Xây dựng bộ trích xuất đặc trưng cấu trúc URL (Lexical, Domain, Host) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
 | 3.2.2 | Xây dựng bộ trích xuất thông tin công khai của website (có giới hạn an toàn, fallback về URL) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
 | 3.3.1 | Huấn luyện mô hình AI cơ sở với `Scikit-learn` và lưu thông số tái hiện | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
@@ -55,8 +55,8 @@ Nguồn WBS: [`03_wbs_phan_ra_cong_viec.md`](../01-pham-vi-du-an/03_wbs_phan_ra_
 
 ## Việc cần nhóm bổ sung để đạt truy vết 100%
 
-1. Tạo/cập nhật Issue cho 22 gói đang thiếu theo phân công thực tế; mỗi thành viên tự cập nhật Issue thuộc phần mình phụ trách.
+1. Tạo/cập nhật Issue cho 21 gói đang thiếu theo phân công thực tế; mỗi thành viên tự cập nhật Issue thuộc phần mình phụ trách.
 2. Điền Estimate, Start Date và Target Date trên Project sau khi nhóm chốt effort và baseline lịch; giữ phụ thuộc và trạng thái đồng bộ với dữ liệu GitHub.
-3. Issue #16 ghi trong mô tả 4 ngày, 2026-12-12 đến 2026-12-14; Issue #17 ghi 8 giờ, 2026-12-08 đến 2026-12-14. Các dữ liệu này chưa được nhập vào Project fields nên vẫn để Chưa nhập trong ma trận.
+3. Issue #16 ghi trong mô tả 4 ngày, 2026-12-12 đến 2026-12-14; Issue #17 ghi 8 giờ, 2026-12-08 đến 2026-12-14; Issue #18 ghi 8 giờ, 2026-12-12 đến 2026-12-21. Các dữ liệu này chưa được nhập vào Project fields nên vẫn để Chưa nhập trong ma trận.
 4. Mỗi thành viên tự cập nhật dòng WBS của mình sau khi Issue/Project có dữ liệu, đồng thời tạo commit `[task02]` bằng tài khoản của mình theo yêu cầu bài.
 5. Đối chiếu lại tất cả 38 dòng; bổ sung ảnh minh chứng theo tài liệu cấu hình Project.

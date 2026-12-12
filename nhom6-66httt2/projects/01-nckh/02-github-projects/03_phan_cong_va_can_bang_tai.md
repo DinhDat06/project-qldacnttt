@@ -2,18 +2,18 @@
 
 ## 1. Thống kê tải công việc theo Issue hiện có
 
-Số liệu là ảnh chụp 24 Issue WBS hiện được gắn vào GitHub Project #3; CR-01 được thống kê riêng vì không thuộc WBS. Estimate trên các hàng của Project chưa được nhập, nên không thể kết luận tải theo effort.
+Số liệu là ảnh chụp 25 Issue WBS hiện được gắn vào GitHub Project #3; CR-01 được thống kê riêng vì không thuộc WBS. Estimate trên các hàng của Project chưa được nhập, nên không thể kết luận tải theo effort.
 
 | Thành viên | GitHub Username | Số Issue WBS phụ trách | Issue | Tổng Estimate | Đánh giá hiện trạng |
 |---|---|---:|---|---|---|
 | Nguyễn Đình Đạt (PM) | `DinhDat06` | 4 | #3, #5, #8, #10 | Chưa xác định (ô Estimate trống) | Cả 4 đang Todo. |
 | Khuất Duy Sơn (BA) | `SonKhuat080706` | 5 | #1, #2, #11, #13, #14 | Chưa xác định (ô Estimate trống) | #1 và #2 Done; #11, #13, #14 đang Todo. Đã xác nhận nhận việc trên #11, #13, #14. |
-| Chu Văn Minh (Dev/AI) | `minhhihi01` | 13 | #6, #12, #15, #16, #17, #18, #19, #20, #21, #22, #23, #24, #25 | Chưa xác định (ô Estimate trống) | Cả 13 đang Todo. |
+| Chu Văn Minh (Dev/AI) | `minhhihi01` | 14 | #6, #12, #15, #16, #17, #18, #19, #20, #21, #22, #23, #24, #25, #26 | Chưa xác định (ô Estimate trống) | Cả 14 đang Todo. |
 | Đỗ Mạnh Hùng (QA/PMO) | `glitchez1761` | 2 | #7, #9 | Chưa xác định (ô Estimate trống) | Cả 2 đang Todo. |
 
-**Đánh giá cân bằng:** theo số lượng Issue WBS, phân bổ hiện tại là 4–5–13–2 (tổng 24). Đây chỉ là số Issue, không phản ánh effort; các ô Estimate đang trống và tổng Estimate hiển thị 0 trên Project nên chưa thể kết luận tải cân bằng theo khối lượng.
+**Đánh giá cân bằng:** theo số lượng Issue WBS, phân bổ hiện tại là 4–5–14–2 (tổng 25). Đây chỉ là số Issue, không phản ánh effort; các ô Estimate đang trống và tổng Estimate hiển thị 0 trên Project nên chưa thể kết luận tải cân bằng theo khối lượng.
 
-Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) hiện ánh xạ 24/38 mã WBS (63,2%); còn 14 mã chưa có Issue. Issue #24 thuộc WBS 4.1.1 và Issue #25 thuộc WBS 4.1.2; cả hai được giao cho `minhhihi01` và đang Todo, chưa có Estimate trong Project fields. [Issue #4 — CR-01](https://github.com/DinhDat06/project-qldacnttt/issues/4) được thống kê riêng, không có assignee và không thuộc tải WBS.
+Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) hiện ánh xạ 25/38 mã WBS (65,8%); còn 13 mã chưa có Issue. Các Issue #24–#26 thuộc WBS 4.1.1–4.2.1, được giao cho `minhhihi01` và đang Todo; chưa có Estimate trong Project fields. Issue #26 đang chờ gắn Milestone WBS 4.2 khi mốc được tạo. [Issue #4 — CR-01](https://github.com/DinhDat06/project-qldacnttt/issues/4) được thống kê riêng, không có assignee và không thuộc tải WBS.
 
 ## 2. Báo cáo mô phỏng vòng đời Issue (Nhiệm vụ 2.4)
 
@@ -37,7 +37,7 @@ Commit [`7f22683`](https://github.com/DinhDat06/project-qldacnttt/commit/7f22683
 
 ## 4. Giới hạn hiện trạng và việc cần bổ sung
 
-Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) hiện ánh xạ 24/38 mã WBS; còn 14 mã chưa có Issue. Các Issue #11, #13 và #14 được giao cho `SonKhuat080706`; đã có bình luận xác nhận nhận việc, nhưng giữ Todo cho đến khi công việc thực sự bắt đầu. Các Issue #15–#25 được giao cho `minhhihi01` và hiện cũng ở Todo.
+Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) hiện ánh xạ 25/38 mã WBS; còn 13 mã chưa có Issue. Các Issue #11, #13 và #14 được giao cho `SonKhuat080706`; đã có bình luận xác nhận nhận việc, nhưng giữ Todo cho đến khi công việc thực sự bắt đầu. Các Issue #15–#26 được giao cho `minhhihi01` và hiện cũng ở Todo.
 
 Mô tả Issue #16 ghi 4 ngày (2026-12-12 đến 2026-12-14), Issue #17 ghi 8 giờ (2026-12-08 đến 2026-12-14), #18 ghi 8 giờ (2026-12-12 đến 2026-12-21), #19 ghi 12 giờ (2026-12-14 đến 2026-12-18), #20 ghi 12 giờ (2026-12-15 đến 2026-12-21), #21 ghi 12 giờ (2026-12-17 đến 2026-12-21), #22 ghi 12 giờ (2026-12-18 đến 2026-12-21), và #23 ghi 8 giờ (2026-12-20 đến 2026-12-21). Đây là nội dung mô tả Issue, không phải giá trị đã nhập trong Project fields; ma trận vì thế vẫn để Estimate/Start Date/Target Date là Chưa nhập.
 

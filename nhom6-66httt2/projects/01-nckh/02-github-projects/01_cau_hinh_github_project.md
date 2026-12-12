@@ -7,7 +7,7 @@
 - **URL Tab Issues của kho Fork:** https://github.com/DinhDat06/project-qldacnttt/issues
 - **URL Quản lý Labels:** https://github.com/DinhDat06/project-qldacnttt/labels
 
-> Phiên GitHub đã đăng nhập có quyền ghi. Đã tạo Milestones WBS 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.2, 3.3 và Issues #3, #5, #6, #7, #8, #9, #10, #11, #12, #13, #14, #15, #16, #17, #18, #19, #20, #21, #22, #23. Còn 8 Milestones và 16 WBS Issues chưa tạo; các trường tùy chỉnh và Views chưa cấu hình.
+> Phiên GitHub đã đăng nhập có quyền ghi. Đã tạo Milestones WBS 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.2, 3.3 và 4.1; còn 7 Milestones chưa tạo. Các WBS Issues #3, #5–#23 đã tạo; còn 16 WBS Issues chưa tạo. Các trường tùy chỉnh và Views chưa cấu hình.
 
 ---
 
@@ -71,8 +71,9 @@ Mọi Issue tạo mới cho các gói công việc WBS Cấp 3 cần tuân thủ
 | WBS 3.1 - Thu thập và chuẩn bị bộ dữ liệu | #17, #18 | Chưa đặt | Đã tạo và gắn vào Issue |
 | WBS 3.2 - Phân tích và trích xuất đặc trưng | #19, #20 | Chưa đặt | Đã tạo và gắn vào Issue |
 | WBS 3.3 - Huấn luyện và đánh giá mô hình AI | #21, #22, #23 | Chưa đặt | Đã tạo và gắn vào Issue |
+| WBS 4.1 - Thiết lập môi trường và cấu trúc mã nguồn | Chưa có Issue | 2027-01-11 | Đã tạo (#10) |
 
-Đây là GitHub repository milestones gắn trên Issue; Project #3 không có cột Milestone riêng. Issue #1 và #2 chưa gắn milestone. Chưa có Due date được xác nhận cho các milestones.
+Đây là GitHub repository milestones gắn trên Issue; Project #3 không có cột Milestone riêng. Issue #1 và #2 chưa gắn milestone. Milestone WBS 4.1 có hạn 2027-01-11; các mốc khác chưa xác nhận Due date trên GitHub.
 
 ---
 

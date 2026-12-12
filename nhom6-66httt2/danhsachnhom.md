@@ -33,7 +33,8 @@ nhom6-66httt2/
             ├── 01_tong_quan_va_muc_tieu.md
             ├── 02_tuyen_bo_pham_vi.md
             ├── 03_wbs_phan_ra_cong_viec.md
-            └── 04_raci_va_kiem_soat_pham_vi.md
+            ├── 04_raci_va_kiem_soat_pham_vi.md
+            └── 05_thiet_ke_kien_truc_va_luong_du_lieu.md # WBS 2.3.1–2.3.2
 ```
 
 ---

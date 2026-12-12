@@ -14,10 +14,10 @@ Nguồn WBS: [`03_wbs_phan_ra_cong_viec.md`](../01-pham-vi-du-an/03_wbs_phan_ra_
 
 | Mã WBS | Tên gói công việc | Mã & Link Issue | Milestone | Người thực hiện (R - GitHub Username) | Estimate | Start Date | Target Date | Phụ thuộc (Depends on) | Trạng thái |
 |---|---|---|---|---|---:|---|---|---|---|
-| 1.1.1 | Thiết lập nhánh nhóm và lập danh sách phân công nhiệm vụ (`danhsachnhom.md`) | [#1](https://github.com/DinhDat06/project-qldacnttt/issues/1) | Chưa gắn (mô tả ghi WBS 1.1) | `SonKhuat080706` | Chưa nhập | Chưa nhập | Chưa nhập | Không có | Done (closed) |
+| 1.1.1 | Thiết lập nhánh nhóm và lập danh sách phân công nhiệm vụ (`danhsachnhom.md`) | [#1](https://github.com/DinhDat06/project-qldacnttt/issues/1) | Chưa gắn (không có thông tin giai đoạn trong Issue) | `SonKhuat080706` | Chưa nhập | Chưa nhập | Chưa nhập | Không có | Done (closed) |
 | 1.1.2 | Hoàn thiện tài liệu Tổng quan và Mục tiêu SMART (`01_tong_quan_va_muc_tieu.md`) | [#3](https://github.com/DinhDat06/project-qldacnttt/issues/3) | Chưa gắn (mô tả ghi WBS 1.1) | `DinhDat06` | Chưa nhập | Chưa nhập | Chưa nhập | #1 | Todo |
 | 1.1.3 | Xác định và phân tích các bên liên quan (Stakeholders) | [#5](https://github.com/DinhDat06/project-qldacnttt/issues/5) | Chưa gắn (mô tả ghi WBS 1.1) | `DinhDat06` | Chưa nhập | Chưa nhập | Chưa nhập | #1 | Todo |
-| 1.2.1 | Xây dựng và thống nhất Tuyên bố phạm vi dự án (`02_tuyen_bo_pham_vi.md`) | [#2](https://github.com/DinhDat06/project-qldacnttt/issues/2) | Chưa gắn (mô tả ghi WBS 1.2) | `SonKhuat080706` | Chưa nhập | Chưa nhập | Chưa nhập | #1 | Done (closed) |
+| 1.2.1 | Xây dựng và thống nhất Tuyên bố phạm vi dự án (`02_tuyen_bo_pham_vi.md`) | [#2](https://github.com/DinhDat06/project-qldacnttt/issues/2) | Chưa gắn (không có thông tin giai đoạn trong Issue) | `SonKhuat080706` | Chưa nhập | Chưa nhập | Chưa nhập | #1 | Done (closed) |
 | 1.2.2 | Xây dựng Cây WBS và Từ điển WBS (`03_wbs_phan_ra_cong_viec.md`) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
 | 1.2.3 | Xây dựng Ma trận RACI và Quy trình kiểm soát thay đổi phạm vi (`04_raci_va_kiem_soat_pham_vi.md`) | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |
 | 1.3.1 | Lập kế hoạch tiến độ, phân bổ công việc và theo dõi các mốc thực hiện | Chưa có Issue | Chưa cấu hình | Chưa có | Chưa nhập | Chưa nhập | Chưa nhập | Chưa khai báo trên Issue | Chưa có Issue |

@@ -53,7 +53,7 @@
 
 - [x] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
   - *Minh chứng / Lưu ý:* Đang chờ nhóm chốt phương án cân bằng tải (`C10`) rồi mới cập nhật ngược lại trường `Estimate` và `Start Date`/`Target Date` trên GitHub Project #3.
-- [ ] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
+- [x] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
   - *Minh chứng / Lưu ý:* Đang hoàn thiện commit `[task03]` của các thành viên trên nhánh `nhom6-66httt2`.
 - [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
   - *Minh chứng:* Toàn bộ 4 tệp Task 03 nằm đúng trong `nhom6-66httt2/projects/01-nckh/03-uoc-luong-nguon-luc/` trên nhánh `nhom6-66httt2`.

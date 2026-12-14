@@ -21,7 +21,7 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 
 ## 3. Ước lượng Bottom-Up theo WBS cấp 3
 
-| WBS | Issue | Gói công việc / cơ sở ước lượng (BoE) | Người phụ trách (GitHub) | O | M | P | E (giờ) | sigma (giờ) |
+| WBS | Issue | Gói công việc / cơ sở ước lượng (BoE) | Người phụ trách (phân công PERT đề xuất) | O | M | P | E (giờ) | sigma (giờ) |
 |---|---:|---|---|---:|---:|---:|---:|---:|
 | 1.1.1 | [#1](https://github.com/DinhDat06/project-qldacnttt/issues/1) | Nhánh, thư mục nhóm và danh sách 4 thành viên; kiểm tra trường bắt buộc. | `SonKhuat080706` | 2 | 3 | 5 | 3.17 | 0.50 |
 | 1.1.2 | [#3](https://github.com/DinhDat06/project-qldacnttt/issues/3) | Một tài liệu tổng quan; bối cảnh, SMART, phạm vi và mốc đo cần đối chiếu. | `DinhDat06` | 3 | 5 | 8 | 5.17 | 0.83 |
@@ -102,7 +102,7 @@ Ràng buộc tại Tuyên bố phạm vi là ngân sách tiền mặt 0 VNĐ, ư
 
 | Nhóm | Nguồn lực / lượng dự kiến | Dự toán tiền mặt | Căn cứ và giới hạn | Phương án thay thế / việc cần xác nhận |
 |---|---|---:|---|---|
-| Compute | Máy cá nhân thành viên; chạy thử pipeline CPU trước | 0 VNĐ chi phí tăng thêm | Tuyên bố phạm vi giả định thành viên có thiết bị; CPU/RAM/GPU thực tế chưa có số liệu. | Kiểm tra cấu hình trước huấn luyện; giảm kích thước thử nghiệm hoặc dùng notebook miễn phí nếu đủ hạn mức. |
+| Compute | 4 máy tính cá nhân (1 máy/thành viên); chạy thử pipeline CPU trước | 0 VNĐ chi phí tăng thêm | RBS ghi nhận 4 máy cho 4 thành viên; CPU/RAM/GPU thực tế chưa có số liệu xác minh. | Kiểm tra cấu hình trước huấn luyện; giảm kích thước thử nghiệm hoặc dùng notebook miễn phí nếu đủ hạn mức. |
 | Compute | Google Colab/Kaggle miễn phí, chỉ dùng khi máy cá nhân không đủ | 0 VNĐ theo baseline | Tài nguyên miễn phí có giới hạn thời gian, GPU/VRAM và phiên; chưa xác nhận tài khoản/hạn mức. | Dùng mô hình Scikit-learn trên CPU; không thuê GPU/VPS nếu chưa có phê duyệt ngân sách. |
 | Dataset | Tối thiểu 10.000 URL có nhãn theo tiêu chí D2 trong scope | 0 VNĐ dự kiến | Chỉ chọn nguồn công khai có thể truy xuất và điều khoản/giấy phép phù hợp; chưa chốt dataset cụ thể. | Chuẩn bị nguồn công khai thay thế; dừng thu thập nguồn nếu giấy phép/điều khoản không rõ. |
 | Phần mềm | Python >=3.10, Scikit-learn, FastAPI, GitHub và công cụ soạn thảo | 0 VNĐ dự kiến | Chọn bản miễn phí/mã nguồn mở; Node.js chỉ cần nếu nhóm chốt Web UI. | Dùng API/CLI theo phương án trong WBS nếu không triển khai Web UI. |

@@ -38,9 +38,9 @@
 
 ## Nhóm C — Kiểm tra đánh giá năng lực thực tế và cân bằng nguồn lực
 
-- [ ] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
-  - *Minh chứng / Lưu ý:* Mục 4 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) đang dùng mức giả định đồng đều `6 giờ rảnh/tuần/người` (`36 giờ/8 tuần`), **chưa có xác nhận lịch học/thi thực tế từ từng thành viên**.
-- [ ] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (khuyến nghị `<= 20%`).
+- [x] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
+  - *Minh chứng / Lưu ý:* Mục 4 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) với sự bàn bạc của các thành viên đã quyết định các thành viên có 16 giờ/tuần/người tgian để làm dự án 
+- [x] **C10.** Sau khi cân bằng tải,không có thành viên nào bị quá tải (`Utilization 85.76% – 95.83%`) và chênh lệch `Utilization %` giữa các thành viên chỉ giao động chênh lệch 10.07% ≤ 20%.
   - *Minh chứng / Lưu ý:* Mục 2 & Mục 3 của [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md) chỉ rõ tổng Demand (`346 giờ`) vượt Capacity nhóm (`144 giờ`), dẫn đến 3/4 thành viên quá tải (`> 100%`). Nhóm cần họp chốt tăng giờ rảnh/tuần hoặc điều chỉnh phạm vi/tiến độ trước khi khóa phương án cân bằng.
 - [x] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
   - *Minh chứng:* Mục 3 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) lập bảng Skill Matrix (thang 1–5), nêu rõ Skill Gap (frontend/API, đánh giá ML) và SPOF (ML/pipeline, QA/PMO, phạm vi) cùng hướng xử lý Pair Work & Backup.

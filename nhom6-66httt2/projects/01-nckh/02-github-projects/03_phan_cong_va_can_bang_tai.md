@@ -9,7 +9,7 @@ Số liệu là ảnh chụp 25 Issue WBS hiện được gắn vào GitHub Proj
 | Nguyễn Đình Đạt (PM) | `DinhDat06` | 4 | #3, #5, #8, #10 | Chưa xác định (ô Estimate trống) | Cả 4 đang Todo. |
 | Khuất Duy Sơn (BA) | `SonKhuat080706` | 5 | #1, #2, #11, #13, #14 | Chưa xác định (ô Estimate trống) | #1 và #2 Done; #11, #13, #14 đang Todo. Đã xác nhận nhận việc trên #11, #13, #14. |
 | Chu Văn Minh (Dev/AI) | `minhhihi01` | 14 | #6, #12, #15, #16, #17, #18, #19, #20, #21, #22, #23, #24, #25, #26 | Chưa xác định (ô Estimate trống) | Cả 14 đang Todo. |
-| Đỗ Mạnh Hùng (QA/PMO) | `glitchez1761` | 2 | #7, #9 | Chưa xác định (ô Estimate trống) | Cả 2 đang Todo. |
+| Đỗ Mạnh Hùng (QA/PMO) | `glitchez1761` | 2 | #7, #9 | PERT 14.66 giờ; Estimate field trên Project chưa đồng bộ | Cả #7 và #9 Done/closed; trạng thái được kiểm tra ngày 2026-12-14. |
 
 **Đánh giá cân bằng:** theo số lượng Issue WBS, phân bổ hiện tại là 4–5–14–2 (tổng 25). Đây chỉ là số Issue, không phản ánh effort; các ô Estimate đang trống và tổng Estimate hiển thị 0 trên Project nên chưa thể kết luận tải cân bằng theo khối lượng.
 
@@ -38,6 +38,8 @@ Commit [`7f22683`](https://github.com/DinhDat06/project-qldacnttt/commit/7f22683
 ## 4. Giới hạn hiện trạng và việc cần bổ sung
 
 Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) hiện ánh xạ 25/38 mã WBS; còn 13 mã chưa có Issue. Các Issue #11, #13 và #14 được giao cho `SonKhuat080706`; đã có bình luận xác nhận nhận việc, nhưng giữ Todo cho đến khi công việc thực sự bắt đầu. Các Issue #15–#26 được giao cho `minhhihi01` và hiện cũng ở Todo.
+
+**Cập nhật phần QA/PMO của Đỗ Mạnh Hùng (2026-12-14):** Issue [#7](https://github.com/DinhDat06/project-qldacnttt/issues/7) và [#9](https://github.com/DinhDat06/project-qldacnttt/issues/9) đã được xác minh Done/closed, assignee `glitchez1761`, có labels và milestone, và các Acceptance Criteria đã được đánh dấu hoàn tất. PERT E lần lượt là 8.33 giờ và 6.33 giờ; Estimate/Start Date/Target Date trên Project chưa được xác minh là đã nhập. Hai Issue hiện chưa có bình luận xác nhận thời điểm bắt đầu; cần bổ sung trực tiếp trên GitHub nếu yêu cầu này chưa được ghi ở nơi khác.
 
 Mô tả Issue #16 ghi 4 ngày (2026-12-12 đến 2026-12-14), Issue #17 ghi 8 giờ (2026-12-08 đến 2026-12-14), #18 ghi 8 giờ (2026-12-12 đến 2026-12-21), #19 ghi 12 giờ (2026-12-14 đến 2026-12-18), #20 ghi 12 giờ (2026-12-15 đến 2026-12-21), #21 ghi 12 giờ (2026-12-17 đến 2026-12-21), #22 ghi 12 giờ (2026-12-18 đến 2026-12-21), và #23 ghi 8 giờ (2026-12-20 đến 2026-12-21). Đây là nội dung mô tả Issue, không phải giá trị đã nhập trong Project fields; ma trận vì thế vẫn để Estimate/Start Date/Target Date là Chưa nhập.
 

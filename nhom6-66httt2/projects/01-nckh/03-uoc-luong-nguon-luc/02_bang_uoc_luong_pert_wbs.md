@@ -1,0 +1,120 @@
+# 02. Bảng Ước Lượng PERT WBS
+
+## 1. Mục đích và cơ sở
+
+Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thuộc phạm vi dự án. Mỗi mã WBS được ánh xạ tới một GitHub Issue; Issue #4 là CR-01 đã bị từ chối vì Out-of-Scope nên không được ước lượng. Danh mục WBS và mô tả công việc lấy từ [Từ điển WBS](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md); đối chiếu mã Issue tại [Bảng ánh xạ WBS-Issues](../02-github-projects/02_bang_anh_xa_wbs_issues.md) và nội dung Issue trên GitHub.
+
+Đây là ước lượng kế hoạch ban đầu theo mô tả deliverable, tiêu chí nghiệm thu và độ bất định dự kiến, không phải số giờ đã ghi nhận. Với Issue có Estimate bằng giờ, lấy Estimate đó làm M; với Issue không có Estimate, M là đánh giá chuyên gia sơ bộ theo khối lượng mô tả. O/P phản ánh kịch bản thuận lợi/bất lợi, không có dữ liệu lịch sử để hiệu chuẩn. Cần nhóm rà soát trước khi dùng làm baseline hoặc ghi vào Project fields.
+
+Đơn vị effort là giờ công (person-hours), không phải thời lượng lịch. Các Issue ghi ngày hoặc ngày công không có số giờ effort không được tự đổi thành giờ; ví dụ Issue #16 ghi “4 ngày” nên không dùng con số đó làm effort.
+
+**Lưu ý đối chiếu:** ma trận Task 02 hiện lưu trong repository ghi nhận 25/38 Issue, còn danh sách GitHub Issues hiện tại có 38 Issue WBS (#1–#3 và #5–#39; #4 là CR-01). Bảng dưới đây đối chiếu lại danh sách hiện tại theo mã WBS trong tiêu đề Issue; nhóm cần đồng bộ lại ma trận Task 02 trước khi nộp để tránh hai tài liệu mâu thuẫn.
+
+## 2. Quy tắc tính
+
+- PERT: `E = (O + 4M + P) / 6`; `sigma = (P - O) / 6`.
+- Kiểm tra từng dòng: `O <= M <= P`; giữ E và sigma đến hai chữ số thập phân.
+- Các Estimate hiện có trong mô tả Issue được dùng làm M khi có đơn vị giờ; không đồng nghĩa Estimate field trên GitHub Project đã được cập nhật.
+- Ước lượng gồm toàn bộ effort thực hiện gói, kể cả Issue đã đóng; không phải effort còn lại.
+- Công việc ẩn được bao gồm trong gói phù hợp, không tạo thêm WBS/Issue: họp và điều phối ở 1.3.3; làm sạch dữ liệu ở 3.1.2; tích hợp ở 4.3.2; kiểm thử ở 5.1–5.2; sửa lỗi và kiểm thử lại ở 5.3.1; báo cáo ở 6.1.1; slide/demo ở 6.2.1.
+- Issue #39 mang mã WBS-6.1.1 và tên “Hoàn thiện tài liệu README”, trong khi Từ điển WBS mô tả 6.1.1 là báo cáo tổng kết. Dòng #39 được ánh xạ theo mã trên Issue nhưng cần nhóm xác nhận/đồng bộ tên và deliverable; không tự sửa Issue hay mở rộng phạm vi trong tài liệu này.
+
+## 3. Ước lượng Bottom-Up theo WBS cấp 3
+
+| WBS | Issue | Gói công việc / cơ sở ước lượng (BoE) | Người phụ trách (GitHub) | O | M | P | E (giờ) | sigma (giờ) |
+|---|---:|---|---|---:|---:|---:|---:|---:|
+| 1.1.1 | [#1](https://github.com/DinhDat06/project-qldacnttt/issues/1) | Nhánh, thư mục nhóm và danh sách 4 thành viên; kiểm tra trường bắt buộc. | `SonKhuat080706` | 2 | 3 | 5 | 3.17 | 0.50 |
+| 1.1.2 | [#3](https://github.com/DinhDat06/project-qldacnttt/issues/3) | Một tài liệu tổng quan; bối cảnh, SMART, phạm vi và mốc đo cần đối chiếu. | `DinhDat06` | 3 | 5 | 8 | 5.17 | 0.83 |
+| 1.1.3 | [#5](https://github.com/DinhDat06/project-qldacnttt/issues/5) | Bốn nhóm stakeholder; ghi ảnh hưởng và cách phối hợp trong tài liệu tổng quan. | `DinhDat06` | 2 | 3 | 5 | 3.17 | 0.50 |
+| 1.2.1 | [#2](https://github.com/DinhDat06/project-qldacnttt/issues/2) | Scope statement gồm deliverables, acceptance, In/Out-of-Scope, giả định và ràng buộc. | `SonKhuat080706` | 4 | 6 | 10 | 6.33 | 1.00 |
+| 1.2.2 | [#6](https://github.com/DinhDat06/project-qldacnttt/issues/6) | Phân rã và từ điển cho 38 mã cấp 3, kiểm tra đủ trường bàn giao/tiêu chí. | `minhhihi01` | 8 | 12 | 18 | 12.33 | 1.67 |
+| 1.2.3 | [#7](https://github.com/DinhDat06/project-qldacnttt/issues/7) | Ma trận RACI cho 38 gói cùng quy trình CR, quyền phê duyệt và lưu vết. | `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 |
+| 1.3.1 | [#8](https://github.com/DinhDat06/project-qldacnttt/issues/8) | Lập lịch và phân bổ gói WBS theo mốc dự án; rà dependencies và ngày. | `DinhDat06` | 6 | 8 | 12 | 8.33 | 1.00 |
+| 1.3.2 | [#9](https://github.com/DinhDat06/project-qldacnttt/issues/9) | Risk register: nhận diện, chấm xác suất/tác động, ứng phó và người theo dõi. | `glitchez1761` | 4 | 6 | 10 | 6.33 | 1.00 |
+| 1.3.3 | [#10](https://github.com/DinhDat06/project-qldacnttt/issues/10) | Họp nhóm hàng tuần trong 8 tuần, ghi quyết định/change log và báo cáo GVHD. | `DinhDat06` | 8 | 12 | 20 | 12.67 | 2.00 |
+| 2.1.1 | [#11](https://github.com/DinhDat06/project-qldacnttt/issues/11) | Khảo sát bài toán, hạn chế phương pháp hiện có và tổng hợp nguồn học thuật. | `SonKhuat080706` | 8 | 12 | 18 | 12.33 | 1.67 |
+| 2.1.2 | [#12](https://github.com/DinhDat06/project-qldacnttt/issues/12) | So sánh mô hình theo dữ liệu, đặc trưng, phần cứng và khả năng triển khai. | `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 |
+| 2.2.1 | [#13](https://github.com/DinhDat06/project-qldacnttt/issues/13) | Đặc tả tiếp nhận URL, dự đoán và luồng xử lý đầu vào/lỗi. | `SonKhuat080706` | 6 | 8 | 12 | 8.33 | 1.00 |
+| 2.2.2 | [#14](https://github.com/DinhDat06/project-qldacnttt/issues/14) | NFR, ngưỡng đo lường, timeout và giới hạn an toàn/quyền riêng tư. | `SonKhuat080706` | 6 | 8 | 12 | 8.33 | 1.00 |
+| 2.3.1 | [#15](https://github.com/DinhDat06/project-qldacnttt/issues/15) | Sơ đồ kiến trúc cùng ranh giới/trách nhiệm các thành phần UI, API, feature, model. | `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 |
+| 2.3.2 | [#16](https://github.com/DinhDat06/project-qldacnttt/issues/16) | Hợp đồng dữ liệu/API, response, lỗi và fallback; effort là đánh giá sơ bộ, không đổi 4 ngày lịch thành giờ. | `minhhihi01` | 6 | 8 | 12 | 8.33 | 1.00 |
+| 3.1.1 | [#17](https://github.com/DinhDat06/project-qldacnttt/issues/17) | Khảo sát nguồn, nhãn, điều khoản và ghi xuất xứ; M=8 giờ theo Issue. | `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 |
+| 3.1.2 | [#18](https://github.com/DinhDat06/project-qldacnttt/issues/18) | Làm sạch, loại trùng, xử lý mất cân bằng và chia train/validation/test độc lập; M=8 giờ theo Issue. | `minhhihi01` | 6 | 8 | 16 | 9.00 | 1.67 |
+| 3.2.1 | [#19](https://github.com/DinhDat06/project-qldacnttt/issues/19) | Đặc trưng lexical/domain/host và kiểm tra tính nhất quán; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
+| 3.2.2 | [#20](https://github.com/DinhDat06/project-qldacnttt/issues/20) | Thu thập metadata thụ động có timeout/giới hạn và URL fallback; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 24 | 13.33 | 2.67 |
+| 3.3.1 | [#21](https://github.com/DinhDat06/project-qldacnttt/issues/21) | Pipeline baseline, cấu hình/seed, lưu và nạp lại mô hình; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
+| 3.3.2 | [#22](https://github.com/DinhDat06/project-qldacnttt/issues/22) | So sánh mô hình trên cùng cách chia dữ liệu và ghi căn cứ chọn; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 24 | 13.33 | 2.67 |
+| 3.3.3 | [#23](https://github.com/DinhDat06/project-qldacnttt/issues/23) | Đánh giá tập độc lập, tính metrics và đóng gói; M=8 giờ theo Issue. | `minhhihi01` | 6 | 8 | 16 | 9.00 | 1.67 |
+| 4.1.1 | [#24](https://github.com/DinhDat06/project-qldacnttt/issues/24) | Cài Python và thư viện theo lựa chọn của nhóm, kiểm tra tái tạo môi trường; M sơ bộ. | `minhhihi01` | 4 | 6 | 10 | 6.33 | 1.00 |
+| 4.1.2 | [#25](https://github.com/DinhDat06/project-qldacnttt/issues/25) | Cấu trúc mã nguồn trong thư mục nhóm, .gitignore và hướng dẫn Git; M sơ bộ. | `minhhihi01` | 3 | 4 | 8 | 4.50 | 0.83 |
+| 4.2.1 | [#26](https://github.com/DinhDat06/project-qldacnttt/issues/26) | Kiểm tra URL rỗng/sai/thiếu scheme, gọi feature extractor và xử lý lỗi; M sơ bộ. | `minhhihi01` | 6 | 10 | 16 | 10.33 | 1.67 |
+| 4.2.2 | [#27](https://github.com/DinhDat06/project-qldacnttt/issues/27) | Adapter nạp model, endpoint/giao diện gọi, response và lỗi; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
+| 4.3.1 | [#28](https://github.com/DinhDat06/project-qldacnttt/issues/28) | Demo web hoặc kịch bản API/CLI theo phương án nhóm; M=12 giờ theo Issue. | `SonKhuat080706` | 8 | 12 | 20 | 12.67 | 2.00 |
+| 4.3.2 | [#29](https://github.com/DinhDat06/project-qldacnttt/issues/29) | Tích hợp đầu-cuối URL → xử lý → dự đoán → hiển thị và xử lý lỗi; M=8 giờ theo Issue. | `minhhihi01` | 6 | 8 | 16 | 9.00 | 1.67 |
+| 5.1.1 | [#30](https://github.com/DinhDat06/project-qldacnttt/issues/30) | Kế hoạch kiểm thử và ma trận đối chiếu AC01–AC09; M=8 giờ theo Issue. | `DinhDat06` | 6 | 8 | 12 | 8.33 | 1.00 |
+| 5.1.2 | [#31](https://github.com/DinhDat06/project-qldacnttt/issues/31) | Ca Phishing/Legitimate, URL lỗi/rỗng và website không truy cập; M=8 giờ theo Issue. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 12 | 8.33 | 1.00 |
+| 5.2.1 | [#32](https://github.com/DinhDat06/project-qldacnttt/issues/32) | Thực thi ca chức năng, lưu kết quả và lỗi; M=12 giờ theo Issue. | `DinhDat06`, `SonKhuat080706` | 8 | 12 | 18 | 12.33 | 1.67 |
+| 5.2.2 | [#33](https://github.com/DinhDat06/project-qldacnttt/issues/33) | Đo latency và metrics trên tập đánh giá; M=8 giờ theo Issue. | `DinhDat06` | 6 | 8 | 16 | 9.00 | 1.67 |
+| 5.3.1 | [#34](https://github.com/DinhDat06/project-qldacnttt/issues/34) | Ghi nhận/ưu tiên lỗi, sửa và chạy lại ca bị ảnh hưởng; M=12 giờ theo Issue. | `glitchez1761`, `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
+| 5.3.2 | [#35](https://github.com/DinhDat06/project-qldacnttt/issues/35) | Tổng hợp báo cáo kiểm thử và bằng chứng; M=8 giờ theo Issue. | `glitchez1761` | 6 | 8 | 14 | 8.67 | 1.33 |
+| 6.1.1 | [#39](https://github.com/DinhDat06/project-qldacnttt/issues/39) | Issue ghi README; M sơ bộ 6 giờ cho hướng dẫn mục đích/cài đặt/chạy/sử dụng. Cần đối chiếu tên gói WBS trước khi chốt. | `DinhDat06` | 4 | 6 | 10 | 6.33 | 1.00 |
+| 6.1.2 | [#36](https://github.com/DinhDat06/project-qldacnttt/issues/36) | Tài liệu cài đặt/sử dụng D07 và kiểm chứng chạy độc lập; M=8 giờ theo Issue. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 |
+| 6.2.1 | [#37](https://github.com/DinhDat06/project-qldacnttt/issues/37) | Slide và kịch bản demo end-to-end theo AC09; M=8 giờ theo Issue. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 |
+| 6.2.2 | [#38](https://github.com/DinhDat06/project-qldacnttt/issues/38) | Rà checklist, kiểm tra deliverables và chuẩn bị PR bàn giao; M=8 giờ theo Issue. | `DinhDat06`, `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 |
+
+## 4. Tổng hợp Bottom-Up
+
+Sigma cấp 2 được gộp theo căn bậc hai tổng bình phương (`sqrt(sum(sigma_i^2))`), giả định bất định các gói độc lập. Nếu giả định này không phù hợp, cần rà soát tương quan; tổng sigma tuyến tính là cách nhìn bảo thủ hơn.
+
+Tổng E được tính từ O/M/P chưa làm tròn của từng gói rồi mới hiển thị đến hai chữ số; vì vậy cộng các E đã hiển thị có thể lệch 0.01 giờ.
+
+| WBS cấp 2 | Số gói | Tổng O | Tổng M | Tổng P | Tổng E (giờ) | Sigma gộp (giờ) |
+|---|---:|---:|---:|---:|---:|---:|
+| 1.1 Khởi tạo dự án và tổ chức nhóm | 3 | 7 | 11 | 18 | 11.50 | 1.09 |
+| 1.2 Hoạch định và kiểm soát phạm vi | 3 | 18 | 26 | 40 | 27.00 | 2.19 |
+| 1.3 Quản lý tiến độ, rủi ro và điều phối | 3 | 18 | 26 | 42 | 27.33 | 2.45 |
+| 2.1 Khảo sát và nghiên cứu AI | 2 | 14 | 20 | 32 | 21.00 | 2.13 |
+| 2.2 Phân tích yêu cầu và ràng buộc | 2 | 12 | 16 | 24 | 16.67 | 1.41 |
+| 2.3 Thiết kế kiến trúc nguyên mẫu | 2 | 12 | 16 | 26 | 17.00 | 1.67 |
+| 3.1 Thu thập và chuẩn bị dữ liệu | 2 | 12 | 16 | 30 | 17.67 | 2.13 |
+| 3.2 Phân tích và trích xuất đặc trưng | 2 | 16 | 24 | 44 | 26.00 | 3.33 |
+| 3.3 Huấn luyện và đánh giá mô hình | 3 | 22 | 32 | 60 | 35.00 | 3.73 |
+| 4.1 Môi trường và cấu trúc mã nguồn | 2 | 7 | 10 | 18 | 10.83 | 1.30 |
+| 4.2 Thành phần xử lý và dự đoán | 2 | 14 | 22 | 36 | 23.00 | 2.60 |
+| 4.3 Giao diện và tích hợp demo | 2 | 14 | 20 | 36 | 21.67 | 2.60 |
+| 5.1 Kế hoạch và bộ kịch bản kiểm thử | 2 | 12 | 16 | 24 | 16.67 | 1.41 |
+| 5.2 Thực thi kiểm thử hệ thống | 2 | 14 | 20 | 34 | 21.33 | 2.36 |
+| 5.3 Xử lý lỗi và nghiệm thu | 2 | 14 | 20 | 34 | 21.33 | 2.40 |
+| 6.1 Tài liệu và hướng dẫn | 2 | 10 | 14 | 24 | 15.00 | 1.67 |
+| 6.2 Trình diễn và bàn giao | 2 | 12 | 16 | 26 | 17.00 | 1.67 |
+| **Tổng trước dự phòng** | **38** | **228** | **325** | **548** | **346.00** | **9.22** |
+
+### Dự phòng
+
+- Chọn **Contingency Reserve = 15%** tổng E, nằm trong khoảng 10%–20% của hướng dẫn; áp dụng cho bất định kỹ thuật, dữ liệu và tích hợp.
+- Dự phòng effort: `346.00 × 15% = 51.90 giờ`.
+- Tổng effort kế hoạch gồm dự phòng: `346.00 + 51.90 = 397.90 giờ`.
+- 51.90 giờ là dự phòng thời gian/effort, không phải một gói WBS hay chi phí tiền mặt; không phân bổ ngược thành Estimate của các Issue.
+
+## 5. Nguồn lực phi nhân sự và dự toán ngân sách sơ bộ
+
+Ràng buộc tại Tuyên bố phạm vi là ngân sách tiền mặt 0 VNĐ, ưu tiên công cụ mã nguồn mở và tài nguyên miễn phí. Năng lực máy cá nhân/GPU, hạn mức cloud và nguồn dataset cụ thể chưa được xác minh; do đó các dòng ghi “cần xác nhận” là điều kiện trước khi chốt tính khả thi, không phải khẳng định nguồn lực đã sẵn sàng.
+
+| Nhóm | Nguồn lực / lượng dự kiến | Dự toán tiền mặt | Căn cứ và giới hạn | Phương án thay thế / việc cần xác nhận |
+|---|---|---:|---|---|
+| Compute | Máy cá nhân thành viên; chạy thử pipeline CPU trước | 0 VNĐ chi phí tăng thêm | Tuyên bố phạm vi giả định thành viên có thiết bị; CPU/RAM/GPU thực tế chưa có số liệu. | Kiểm tra cấu hình trước huấn luyện; giảm kích thước thử nghiệm hoặc dùng notebook miễn phí nếu đủ hạn mức. |
+| Compute | Google Colab/Kaggle miễn phí, chỉ dùng khi máy cá nhân không đủ | 0 VNĐ theo baseline | Tài nguyên miễn phí có giới hạn thời gian, GPU/VRAM và phiên; chưa xác nhận tài khoản/hạn mức. | Dùng mô hình Scikit-learn trên CPU; không thuê GPU/VPS nếu chưa có phê duyệt ngân sách. |
+| Dataset | Tối thiểu 10.000 URL có nhãn theo tiêu chí D2 trong scope | 0 VNĐ dự kiến | Chỉ chọn nguồn công khai có thể truy xuất và điều khoản/giấy phép phù hợp; chưa chốt dataset cụ thể. | Chuẩn bị nguồn công khai thay thế; dừng thu thập nguồn nếu giấy phép/điều khoản không rõ. |
+| Phần mềm | Python >=3.10, Scikit-learn, FastAPI, GitHub và công cụ soạn thảo | 0 VNĐ dự kiến | Chọn bản miễn phí/mã nguồn mở; Node.js chỉ cần nếu nhóm chốt Web UI. | Dùng API/CLI theo phương án trong WBS nếu không triển khai Web UI. |
+| Hosting/API trả phí | Không đưa vào baseline | 0 VNĐ | Scope yêu cầu demo cục bộ/server học thuật; chưa có yêu cầu hoặc báo giá dịch vụ trả phí. | Không phát sinh dịch vụ trả phí nếu chưa được nhóm/PM phê duyệt. |
+| **Tổng ngân sách tiền mặt baseline** |  | **0 VNĐ** | Phù hợp ràng buộc ngân sách trong scope; chưa bao gồm giá trị giờ công. | Mọi khoản chi thực tế cần CR/phê duyệt và cập nhật dự toán. |
+| **Dự phòng rủi ro tiền mặt** | `15% × 0 VNĐ` | **0 VNĐ** | Tách riêng với dự phòng effort; không tự tạo nguồn tiền khi baseline bằng 0. | Nếu phát sinh chi phí, trình Change Request thay vì coi dự phòng tiền mặt đã được cấp. |
+
+Không quy đổi giờ công sang VNĐ vì chưa có đơn giá nhân công được nhóm thống nhất. Các giả định 0 VNĐ chỉ đúng nếu dùng tài nguyên sẵn có hoặc miễn phí; giới hạn miễn phí và khả năng truy cập phải được kiểm tra lại trong lúc triển khai.
+
+## 6. Việc cần xác nhận trước khi đồng bộ GitHub Project
+
+1. Nhóm xác nhận O/M/P sơ bộ và xử lý sai khác tên/deliverable giữa WBS 6.1.1 và Issue #39.
+2. Xác nhận các M sơ bộ cho Issue chưa có Estimate bằng giờ; xác minh nhóm đồng phụ trách và người chịu trách nhiệm thực hiện.
+3. Chỉ sau khi duyệt baseline mới cập nhật Estimate/Start Date/Target Date vào Project. Tài liệu này không thay đổi Issue, assignee, ngày, milestone hay custom fields.
+4. Khi có dữ liệu máy tính, hạn mức compute và giấy phép dataset thật, cập nhật dự toán phi nhân sự; hiện chưa đủ bằng chứng để kết luận đã khả thi.

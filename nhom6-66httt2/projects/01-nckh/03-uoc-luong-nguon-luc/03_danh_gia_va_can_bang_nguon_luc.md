@@ -55,7 +55,7 @@ Demand dưới đây phân bổ E theo người phụ trách ghi trong bảng PE
 
 > **Kết quả:** Không còn thành viên nào quá tải (`100%` đều `≤ 95.83%`); chênh lệch `Utilization %` giữa người cao nhất (`95.83%`) và thấp nhất (`85.76%`) là **10.07%** (đạt chuẩn `≤ 20%`).
 
----
+
 
 ## 4. Skill Gap, SPOF và phương án dự phòng
 

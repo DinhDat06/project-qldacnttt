@@ -58,16 +58,16 @@ Do chưa có lịch học/thi và lịch bận cá nhân theo từng người, n
 - **Focus Factor:** `0.75` (giả định chung, nằm trong khoảng 0.70–0.80).
 - **Thời gian:** 8 tuần theo kế hoạch dự án.
 - **Công thức:** `Available Hours = Số tuần × Giờ rảnh/tuần × Focus Factor`.
-- **Mỗi thành viên:** `8 × 6 × 0.75 = 36 giờ khả dụng thực tế`.
-- **Toàn nhóm:** `4 × 36 = 144 giờ khả dụng thực tế`.
+- **Mỗi thành viên:** `8 × 16 × 0.75 = 96 giờ khả dụng thực tế`.
+- **Toàn nhóm:** `4 × 128 = 384 giờ khả dụng thực tế`.
 
 | Thành viên | Giờ rảnh giả định (giờ/tuần) | Số tuần | Focus Factor | Giờ trước Focus Factor | Available Hours |
 |---|---:|---:|---:|---:|---:|
-| Nguyễn Đình Đạt | 6 | 8 | 0.75 | 48 | 36 |
-| Khuất Duy Sơn | 6 | 8 | 0.75 | 48 | 36 |
-| Chu Văn Minh | 6 | 8 | 0.75 | 48 | 36 |
-| Đỗ Mạnh Hùng | 6 | 8 | 0.75 | 48 | 36 |
-| **Tổng nhóm** | **24** | **8** | **0.75** | **192** | **144** |
+| Nguyễn Đình Đạt | 16 | 8 | 0.75 | 48 | 96 |
+| Khuất Duy Sơn | 16 | 8 | 0.75 | 48 | 96 |
+| Chu Văn Minh | 16 | 8 | 0.75 | 48 | 96 |
+| Đỗ Mạnh Hùng | 16 | 8 | 0.75 | 48 | 96 |
+| **Tổng nhóm** | **48** | **8** | **0.75** | **192** | **384** |
 
 Đây là **capacity giả định**, không phải số giờ đã trừ lịch học/thi dựa trên thời khóa biểu thực tế và cũng không phải demand. Nếu tuần thi hoặc lịch cá nhân làm giảm thời gian rảnh, phải cập nhật giờ/tuần theo tuần và tính lại trước khi kết luận utilization hoặc cân bằng tải.
 

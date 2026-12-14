@@ -3,7 +3,7 @@
 ## 1. Cơ sở đánh giá
 
 - **Dự án:** Ứng dụng AI phát hiện URL và website lừa đảo (Phishing), nhóm `nhom6-66httt2`.
-- **Thời lượng baseline:** 8 tuần; thời gian rảnh thực tế thống nhất **16 giờ/người/tuần** (đã trừ lịch học/thi); Focus Factor `0.75`.
+- **Thời lượng baseline:** 8 tuần; nhóm thống nhất tạm dùng **16 giờ rảnh/người/tuần** sau khi trừ lịch học/thi; từng thành viên cần xác nhận lại lịch thực tế. Focus Factor `0.75`.
 - **Capacity mỗi người:** `8 × 16 × 0.75 = 96 giờ`; tổng capacity nhóm là `384 giờ`.
 - **Demand:** tổng E Bottom-Up của 38 gói WBS cấp 3 là `346.00 giờ`, chưa gồm Contingency Reserve 15% (`51.90 giờ`). Demand kế hoạch gồm dự phòng là `397.90 giờ`.
 - **Nguồn đối chiếu:** [Bảng PERT WBS](./02_bang_uoc_luong_pert_wbs.md), [Cơ cấu và năng lực nguồn lực](./01_co_cau_va_nang_luc_nguon_luc.md), [Tuyên bố phạm vi](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md), [Bảng ánh xạ WBS-Issues](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
@@ -12,7 +12,7 @@
 
 ## 2. Capacity và Demand trước cân bằng
 
-Demand dưới đây phân bổ E theo người phụ trách ghi trong bảng PERT ban đầu. Với gói có nhiều người phụ trách, E của gói được chia đều giữa các tên để không đếm trùng tổng effort.
+Demand dưới đây phân bổ E theo phân công trước Resource Smoothing. Với gói có nhiều người phụ trách, E của gói được chia đều giữa các tên để không đếm trùng tổng effort. Đây là cách phân bổ phân tích; E là effort toàn gói, không phải estimate đã nhập trên Project.
 
 | Thành viên | Vai trò | Available Hours | E được giao trước cân bằng | Utilization | Trạng thái |
 |---|---|---:|---:|---:|---|
@@ -30,13 +30,14 @@ Demand dưới đây phân bổ E theo người phụ trách ghi trong bảng PE
 | Demand E trước dự phòng | 346.00 giờ |
 | Chênh lệch capacity trước dự phòng | **+38.00 giờ (Đủ tải)** |
 | Demand gồm dự phòng 15% | 397.90 giờ |
-| Chênh lệch nếu dùng hết dự phòng | -13.90 giờ (Quản trị bằng quỹ dự phòng) |
+| Capacity còn lại sau E baseline | 38.00 giờ |
+| Phần dự phòng 15% chưa có capacity bao phủ nếu dùng hết | 13.90 giờ |
 
 ---
 
 ## 3. Phương án cân bằng tải (Resource Smoothing) và bảng Sau cân bằng
 
-Để xử lý tình trạng quá tải của **Chu Văn Minh (`186.11%`)** và dư tải của **Đỗ Mạnh Hùng (`35.24%`)**, nhóm thực hiện **Resource Smoothing** — điều chuyển một số gói WBS phù hợp năng lực từ `minhhihi01` sang `glitchez1761`, `DinhDat06` và `SonKhuat080706` (giữ nguyên Acceptance Criteria và Out-of-Scope):
+Để xử lý tình trạng quá tải của **Chu Văn Minh (`186.11%`)** và dư tải của **Đỗ Mạnh Hùng (`35.24%`)**, tài liệu ghi nhận phương án **Resource Smoothing đề xuất** — điều chuyển một số gói WBS từ `minhhihi01` sang `glitchez1761`, `DinhDat06` và `SonKhuat080706`, giữ nguyên Acceptance Criteria và Out-of-Scope. Phương án mới được phản ánh trong cột người phụ trách của PERT nhưng **chưa được xác nhận là đã cập nhật trên GitHub Project**.
 
 - **Chuyển sang Đỗ Mạnh Hùng (`glitchez1761`) (`+50.33 giờ`):** `#24` (`4.1.1`: `6.33h`), `#25` (`4.1.2`: `4.50h`), `#18` (`3.1.2`: `9.00h`), `#23` (`3.3.3`: `9.00h`), `#16` (`2.3.2`: `8.33h`), `#29` (`4.3.2`: `9.00h`), `#31` (`5.1.2`: `+4.17h`).
 - **Chuyển sang Nguyễn Đình Đạt (`DinhDat06`) (`+19.00 giờ`):** `#12` (`2.1.2`: `8.67h`), `#26` (`4.2.1`: `10.33h`).
@@ -45,27 +46,30 @@ Demand dưới đây phân bổ E theo người phụ trách ghi trong bảng PE
 
 ### Bảng so sánh Trước – Sau cân bằng
 
+Phân công trước đây khớp với PERT trước khi thay đổi; phân công “sau” là kế hoạch tính toán. E của các gói có nhiều người phụ trách được chia đều giữa assignees để tổng E không bị đếm trùng. Đây là giả định phân bổ cần nhóm duyệt.
+
 | Thành viên | Vai trò | Available Hours | E trước (giờ) | Utilization trước | **E sau cân bằng (giờ)** | **Utilization sau** | Trạng thái sau |
 |---|---|---:|---:|---:|---:|---:|---|
 | Nguyễn Đình Đạt (`DinhDat06`) | PM | 96 | 63.33 | 65.97% | **82.33** | **85.76%** | Cận biên (Đạt ≤ 100%) |
 | Khuất Duy Sơn (`SonKhuat080706`) | BA | 96 | 70.16 | 73.08% | **87.50** | **91.15%** | Cận biên (Đạt ≤ 100%) |
 | Chu Văn Minh (`minhhihi01`) | Dev/AI | 96 | 178.67 | 186.11% | **92.00** | **95.83%** | Cận biên (Đạt ≤ 100%) |
 | Đỗ Mạnh Hùng (`glitchez1761`) | QA/PMO | 96 | 33.83 | 35.24% | **84.16** | **87.67%** | Cận biên (Đạt ≤ 100%) |
-| **Tổng nhóm** |  | **384** | **345.99\*** | **90.10%\*** | **345.99\*** | **90.10%\*** | **Khả thi (Chênh lệch 10.07% ≤ 20%)** |
+| **Tổng nhóm** |  | **384** | **345.99\*** | **90.10%\*** | **345.99\*** | **90.10%\*** | **Kế hoạch đề xuất; cần duyệt và đồng bộ** |
 
-> **Kết quả:** Không còn thành viên nào quá tải (`100%` đều `≤ 95.83%`); chênh lệch `Utilization %` giữa người cao nhất (`95.83%`) và thấp nhất (`85.76%`) là **10.07%** (đạt chuẩn `≤ 20%`).
+> **Kết quả tính toán:** Với E baseline chưa gồm dự phòng, không thành viên nào vượt 100%; mức cao nhất `95.83%`, thấp nhất `85.76%`, chênh lệch **10.07 điểm phần trăm** (đạt khuyến nghị `≤ 20` điểm). Đây chưa phải xác nhận phân công thực tế vì RACI và Project assignees còn phải đồng bộ.
 
-
+**Điều kiện trước khi áp dụng:** So sánh PERT mới với RACI Task 01 hiện còn khác Responsible tại 15 mã WBS đã liệt kê trong [bảng PERT](./02_bang_uoc_luong_pert_wbs.md). Nhóm cần duyệt điều chỉnh RACI/CR phù hợp, sau đó mới đổi Assignee/Estimate và ngày trên Project. Không coi danh sách điều chuyển bên trên là thay đổi đã được thực thi. Dự phòng `51.90 giờ` là buffer riêng; nếu dùng hết, tổng effort `397.90 giờ` vượt capacity nhóm `384 giờ` `13.90 giờ`, nên cần tăng capacity hoặc điều chỉnh lịch được duyệt, không thể ghi là đã nằm trong capacity.
 
 ## 4. Skill Gap, SPOF và phương án dự phòng
 
 | WBS / năng lực trọng yếu | Bằng chứng kỹ năng hiện có | Skill Gap / SPOF cần quản lý | Phương án dự phòng |
 |---|---|---|---|
-| 3.1–3.3: dữ liệu, đặc trưng, huấn luyện và đánh giá mô hình | Minh mức 4 ở Python/ML; Sơn mức 3 ở dữ liệu; Hùng & Đạt mức 2. | Chuỗi ML cốt lõi tập trung ở Minh (SPOF). | Pair Work Minh–Hùng cho làm sạch/chia tập & đánh giá (`3.1.2`, `3.3.3`); Sơn hỗ trợ thu thập nguồn mở (`3.1.1`). |
-| 4.2–4.3: Backend/API và tích hợp đầu-cuối | Minh mức 4 ở hệ thống/backend; các thành viên khác mức 2. | Năng lực FastAPI tập trung ở Minh. | Viết hướng dẫn chạy và hợp đồng API; Hùng phụ trách tích hợp & test luồng đầu-cuối (`4.3.2`). |
-| 4.3.1: Web UI | Sơn mức 3 về Frontend/Web UI. | Cần hỗ trợ khi ghép API. | Sơn phụ trách Web UI; Minh review điểm kết nối API. |
-| 5.1–5.3: QA, kiểm thử và báo cáo | Hùng mức 4 ở kiểm thử/QA. | Đầu mối QA chính ở Hùng. | Pair Work Hùng–Sơn cho kịch bản kiểm thử; Hùng–Minh cho sửa lỗi hồi quy. |
-| 1.3 và 6.x: điều phối, báo cáo, bàn giao | Đạt mức 4 về quản lý dự án. | Quyết định tiến độ & bàn giao tập trung ở PM. | Hùng duy trì Change Log/checklist; BA rà soát nội dung. |
+| 2.1.2, 4.2.1: lựa chọn thuật toán và xử lý URL | Đạt được chấm 2 ở Python/ML và hệ thống; Minh được chấm 4 ở các lĩnh vực này. | Skill gap nếu Đạt thực hiện độc lập phần kỹ thuật. | Pair Work Đạt–Minh; rà soát cách chạy và tiêu chí kỹ thuật trước khi nhận hoàn toàn. |
+| 2.3.1, 3.1.1: kiến trúc và thu thập dữ liệu | Sơn được chấm 2 về hệ thống, 3 về dữ liệu; Minh được chấm 4 ở hệ thống/dữ liệu. | Cần hỗ trợ ở thiết kế kiến trúc; dữ liệu vẫn phụ thuộc license/nguồn hợp pháp. | Pair review Sơn–Minh cho kiến trúc; Sơn xác minh nguồn/giấy phép cùng QA trước thu thập. |
+| 2.3.2, 3.1.2, 3.3.3, 4.1.1, 4.3.2: thiết kế, dữ liệu, đánh giá ML, môi trường và tích hợp | Hùng được chấm 2 về hệ thống, dữ liệu và Python/ML; Minh được chấm 4 ở các kỹ năng kỹ thuật liên quan. | Phân công đề xuất hiện giao các gói kỹ thuật cho thành viên có điểm sơ bộ thấp hơn yêu cầu; nếu không có Pair Work, đây là skill gap. Minh vẫn là SPOF cho huấn luyện/so sánh mô hình `3.3.1–3.3.2` và API `4.2.2`. | Pair Work Hùng–Minh theo từng WBS; hướng dẫn chạy, review chéo, backup thực hiện lại pipeline/API trước nghiệm thu. |
+| 4.3.1: Web UI | Sơn được chấm 3 về Frontend/Web UI; Minh mức 2. | Cần review ở điểm kết nối UI/API. | Sơn triển khai UI; ghép cặp với người phụ trách API để kiểm tra hợp đồng và demo. |
+| 5.1–5.3: QA, kiểm thử và báo cáo | Hùng mức 4 ở kiểm thử/QA; thành viên khác mức 2–3. | QA/PMO tập trung ở Hùng; cần duy trì backup khi phát sinh bug. | Pair Work Hùng–Sơn cho kịch bản; Hùng–Minh cho lỗi kỹ thuật/hồi quy; phân công R phải theo RACI được duyệt. |
+| Đào tạo / Pair Work | Skill Matrix là đánh giá sơ bộ, chưa có minh chứng tự chấm. | Giờ đào tạo của người học và giờ hỗ trợ của mentor chưa được lượng hóa; PERT hiện chưa tách rõ phần effort này. | Trước khi khóa baseline, ước lượng giờ theo từng gap, ghi vào BoE của WBS tương ứng và tính lại utilization. |
 
 ---
 
@@ -73,14 +77,16 @@ Demand dưới đây phân bổ E theo người phụ trách ghi trong bảng PE
 
 | Hạng mục cần đánh giá | Kết luận hiện tại | Minh chứng và điều kiện |
 |---|---|---|
-| Nguồn dataset, quyền tải và giấy phép | **Khả thi** | Dùng nguồn công khai miễn phí (PhishTank, OpenPhish, Tranco, Kaggle) với mục tiêu tối thiểu 10.000 mẫu có nhãn. |
-| Máy tính, RAM/GPU/VRAM và huấn luyện | **Khả thi** | Chạy thử pipeline Scikit-learn trên CPU máy cá nhân; dùng Google Colab/Kaggle miễn phí nếu cần GPU. |
-| API, hosting và ngân sách | **Khả thi** | Ngân sách `0 VNĐ`, dùng 100% thư viện mã nguồn mở (Python, FastAPI, Scikit-learn) và demo cục bộ. |
-| Tiến độ và nhân lực tổng thể | **Khả thi sau cân bằng** | Tổng `346.00 giờ` nằm trong capacity `384.00 giờ` (8 tuần × 16 giờ/tuần × 0.75); không còn thành viên nào `> 100%`. |
+| Nguồn dataset, quyền tải và giấy phép | **Chưa đủ minh chứng để kết luận.** | Tài liệu phạm vi liệt kê các nguồn dự kiến và mục tiêu tối thiểu 10.000 mẫu; chưa ghi dataset/phiên bản đã chọn, số mẫu tải được hay giấy phép cụ thể. Chỉ xác nhận khả thi sau khi lưu URL nguồn, ngày truy cập, điều khoản và số mẫu có nhãn. |
+| Số mẫu có nhãn và công sức chuẩn bị | **Chưa xác nhận.** | Đối chiếu kết quả WBS 3.1.1–3.1.2/Issue #17–#18; repository chưa có bằng chứng về số mẫu thực thu thập, tỷ lệ nhãn, trùng lặp hoặc khối lượng làm sạch hoàn tất. |
+| Máy tính, RAM/GPU/VRAM và huấn luyện | **Khả thi có điều kiện, chưa xác minh.** | Chưa có cấu hình máy của thành viên hay log benchmark. Ưu tiên chạy thử pipeline Scikit-learn trên CPU; Colab/Kaggle miễn phí chỉ là dự phòng đến khi xác minh quota, thời lượng và VRAM. |
+| API, hosting và ngân sách | **Khả thi có điều kiện trong baseline chi phí.** | Scope giới hạn chi phí tiền mặt 0 VNĐ; Python/FastAPI/Scikit-learn mã nguồn mở và demo cục bộ phù hợp giả định. Không dùng API/hosting trả phí nếu chưa được duyệt; chưa có bằng chứng triển khai/test thực tế. |
+| Tiến độ, capacity và dự phòng | **E baseline khả thi có điều kiện; dự phòng đầy đủ chưa được bao phủ.** | E `346.00 giờ` nhỏ hơn capacity `384.00 giờ` theo giả định 16 giờ/tuần/người. Phương án phân bổ mới đạt tải `85.76%–95.83%` trên giấy; cần xác nhận capacity cá nhân, duyệt thay đổi RACI và đồng bộ Project. Nếu dùng hết reserve, `397.90 giờ` vượt capacity `13.90 giờ`. |
 
 ---
 
 ## 6. Kết luận
 
-1. Với quỹ thời gian thực tế `16 giờ/tuần/người` (`384 giờ` toàn nhóm) và phương án **Resource Smoothing** trên, cả 4 thành viên đều đạt `Utilization ≤ 95.83%` với độ chênh lệch `10.07%` (`≤ 20%`).
-2. Các bước tiếp theo: cập nhật lại `Assignee` và `Estimate` lên **GitHub Project #3** cho khớp bảng Sau cân bằng, và đảm bảo 4/4 thành viên có commit `[task03]` trên nhánh `nhom6-66httt2`.
+1. Theo capacity nhóm thống nhất tạm thời, E baseline `346.00 giờ` có thể nằm trong `384.00 giờ`; phương án phân bổ đề xuất cho utilization `85.76%–95.83%`, chênh lệch `10.07` điểm phần trăm.
+2. Phương án chưa phải baseline được phê duyệt: còn 15 mã WBS cần đối chiếu RACI, giờ rảnh cá nhân và giờ đào tạo/Pair Work cần xác nhận; Estimate/Assignee/Start Date/Target Date trên Project cũng chưa được chứng minh là đã đồng bộ.
+3. Nếu contingency reserve `51.90 giờ` được dùng hết, cần bổ sung `13.90 giờ` capacity hoặc điều chỉnh lịch có phê duyệt. Tính khả thi về dataset và phần cứng vẫn là kết luận có điều kiện cho đến khi có bằng chứng cụ thể.

@@ -30,6 +30,27 @@
 
 Phân công theo vai trò không thay thế bảng effort theo từng gói WBS cấp 3. Bảng này mô tả nguồn lực và năng lực dự kiến; demand PERT phải được trình bày ở tài liệu `02_bang_uoc_luong_pert_wbs.md`.
 
+### 2.2. Phân rã RBS chi tiết (cấp 2)
+
+| Mã RBS | Nguồn lực cụ thể | Thuộc tính theo dõi | Gói WBS sử dụng chính | Người quản lý nguồn lực |
+|---|---|---|---|---|
+| 1.1 | PM — Nguyễn Đình Đạt | Vai trò, Skill 1–5, 16 giờ/tuần, FF 0.75 | 1.1.2, 1.1.3, 1.3.1, 1.3.3, 2.1.2, 4.2.1, 5.1.1, 5.2.1, 5.2.2, 6.1.1, 6.2.2 | PM |
+| 1.2 | BA — Khuất Duy Sơn | Vai trò, Skill 1–5, 16 giờ/tuần, FF 0.75 | 1.1.1, 1.2.1, 2.1.1, 2.2.x, 2.3.1, 3.1.1, 4.3.1, 5.1.2, 5.2.1, 6.1.2, 6.2.1 | PM |
+| 1.3 | Dev/AI — Chu Văn Minh | Vai trò, Skill 1–5, 16 giờ/tuần, FF 0.75 | 1.2.2, 3.2.x, 3.3.1, 3.3.2, 4.2.2, 5.3.1, 6.1.2, 6.2.1 | PM |
+| 1.4 | QA/PMO — Đỗ Mạnh Hùng | Vai trò, Skill 1–5, 16 giờ/tuần, FF 0.75 | 1.2.3, 1.3.2, 2.3.2, 3.1.2, 3.3.3, 4.1.x, 4.3.2, 5.1.2, 5.3.x, 6.2.2 | PM |
+| 2.1 | Máy tính cá nhân (4 máy) | CPU, RAM, GPU/VRAM, dung lượng trống, hệ điều hành | 3.1–3.3, 4.1–4.3, 5.2 | Từng thành viên; QA tổng hợp |
+| 2.2 | Google Colab (bản miễn phí) | Giờ GPU/phiên, loại GPU được cấp | 3.3.1, 3.3.2 (chỉ khi CPU không đủ) | Dev/AI |
+| 2.3 | Kaggle (Datasets/Notebooks miễn phí) | Dataset, giờ GPU/tuần nếu dùng | 3.1.1, 3.3.x | BA (dữ liệu), Dev/AI (compute) |
+| 2.4 | Máy chủ demo cục bộ (localhost) | Cổng, thời gian phản hồi | 4.2.2, 4.3.x, 5.2.x, 6.2.1 | Dev/AI |
+| 3.1 | GitHub repository + Project #3 | Nhánh, Issues, custom fields | Toàn bộ | PM |
+| 3.2 | Python ≥ 3.10, Pandas, Scikit-learn, (PyTorch tùy chọn), BeautifulSoup, FastAPI | Phiên bản ghim trong `requirements.txt` | 3.x, 4.x | Dev/AI; QA kiểm tra tái tạo |
+| 3.3 | Node.js ≥ 18.x / HTML-CSS-JS (nếu làm Web UI) | Phiên bản, `package.json` | 4.3.1 | BA |
+| 3.4 | Dataset URL công khai (PhishTank, OpenPhish, Tranco, Kaggle) | Nguồn, ngày tải, giấy phép, số mẫu, dung lượng | 3.1.x, 3.2.x | BA; QA kiểm tra giấy phép |
+| 3.5 | VS Code, Markdown, Excel, Draw.io/Mermaid | Tài khoản/phiên bản | 1.x, 2.x, 6.x | Từng thành viên |
+| 4.1 | Ngân sách tiền mặt | VNĐ (baseline 0 VNĐ) | Toàn bộ | PM |
+| 4.2 | Contingency Reserve (effort) | 15% × ΣE = 51.90 giờ | Dùng cho rủi ro, đào tạo/Pair Work | PM |
+| 4.3 | Dự phòng tiền mặt | 15% × chi phí trực tiếp = 0 VNĐ | Chỉ phát sinh khi có CR được duyệt | PM |
+
 ## 3. Skill Matrix sơ bộ
 
 Thang điểm: **1** = mới làm quen/cần hướng dẫn sát; **2** = kiến thức cơ bản; **3** = có thể thực hiện phần việc thông thường với hỗ trợ; **4** = tự thực hiện và hỗ trợ người khác; **5** = chuyên sâu/có thể hướng dẫn. Các mức **chưa được thành viên tự chấm**, chỉ là giả định ban đầu dựa trên vai trò và phân công trong hồ sơ.
@@ -51,23 +72,92 @@ Thang điểm: **1** = mới làm quen/cần hướng dẫn sát; **2** = kiến
 - **Rủi ro SPOF tiềm tàng:** các việc ML/pipeline (Dev/AI), QA/PMO và quản lý phạm vi đang tập trung theo vai trò một người. Đây là rủi ro theo phân công, chưa khẳng định người còn lại không có kỹ năng. Cần chỉ định backup, ghi hướng dẫn chạy, chia sẻ notebook/môi trường và có review chéo trước các mốc quan trọng.
 - **Xác nhận:** từng thành viên cần tự chấm lại ma trận, ghi minh chứng (môn học, bài tập, dự án hoặc sản phẩm đã làm) và thống nhất người backup trước khi khóa baseline nguồn lực.
 
+### 3.1. Skill Matrix theo mẫu TH3 (5 nhóm kỹ năng)
+
+Bảng dưới đây gom 8 kỹ năng ở trên về 5 nhóm kỹ năng theo mẫu của bài TH3, để đối chiếu trực tiếp với mức yêu cầu của từng gói WBS. Quy tắc gom: **Python/ML** = dòng “Python và Machine Learning”; **Xử lý dữ liệu** = dòng “Thu thập, làm sạch và phân tích dữ liệu”; **Hệ thống** = dòng “Thiết kế hệ thống và Backend/API”; **BA/Tài liệu** = điểm cao hơn giữa “Phân tích nghiệp vụ” và “Viết tài liệu/báo cáo khoa học”; **QA/Thử nghiệm** = dòng “Kiểm thử, QA và quản lý rủi ro”.
+
+| Thành viên | Vai trò | Python/ML | Xử lý dữ liệu | Hệ thống | BA/Tài liệu | QA/Thử nghiệm | Thế mạnh / có thể hỗ trợ người khác |
+|---|---|:-:|:-:|:-:|:-:|:-:|---|
+| Nguyễn Đình Đạt | PM | 2 | 2 | 2 | 3 | 3 | Lập kế hoạch, điều phối (QLDA = 4) |
+| Khuất Duy Sơn | BA | 2 | 3 | 2 | 4 | 2 | Phân tích yêu cầu, tài liệu; Web UI (3) |
+| Chu Văn Minh | Dev/AI | 4 | 4 | 4 | 2 | 2 | Mentor ML, dữ liệu, Backend/API |
+| Đỗ Mạnh Hùng | QA/PMO | 2 | 2 | 2 | 3 | 4 | Mentor kiểm thử, quản lý rủi ro |
+
+### 3.2. Mức yêu cầu kỹ năng và Skill Gap theo phân công sau cân bằng
+
+Mức yêu cầu được đặt theo thang 1–5: **3** cho gói cần làm độc lập mức cơ bản; **4** cho gói lõi kỹ thuật. Người phụ trách lấy theo phân công sau Resource Smoothing tại [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md). **Gap = mức yêu cầu − mức hiện tại** (chỉ ghi khi > 0).
+
+| Mã gap | WBS / Issue | Kỹ năng yêu cầu | Mức yêu cầu | Người phụ trách | Mức hiện tại | Gap | Giờ đào tạo (người học) | Giờ mentor | Cặp Pair Work |
+|---|---|---|:-:|---|:-:|:-:|:-:|:-:|---|
+| G01 | 2.1.2 (#12) | Python/ML | 3 | Nguyễn Đình Đạt | 2 | 1 | 3 | 1 | Đạt – Minh |
+| G02 | 4.2.1 (#26) | Hệ thống/Backend | 3 | Nguyễn Đình Đạt | 2 | 1 | 3 | — (dùng chung buổi G01) | Đạt – Minh |
+| G03 | 2.3.1 (#15) | Hệ thống | 3 | Khuất Duy Sơn | 2 | 1 | 3 | — (dùng chung buổi G01) | Sơn – Minh |
+| G04 | 5.1.2 (#31), 5.2.1 (#32) | QA/Thử nghiệm | 3 | Khuất Duy Sơn | 2 | 1 | 3 | 1 | Sơn – Hùng |
+| G05 | 2.3.2 (#16), 4.1.1 (#24), 4.3.2 (#29) | Hệ thống/tích hợp | 3 | Đỗ Mạnh Hùng | 2 | 1 | 4 | — (dùng chung buổi G01) | Hùng – Minh |
+| G06 | 3.1.2 (#18) | Xử lý dữ liệu | 3 | Đỗ Mạnh Hùng | 2 | 1 | 3 | 1 | Hùng – Minh |
+| G07 | 3.3.3 (#23) | Python/ML (đánh giá mô hình) | 3 | Đỗ Mạnh Hùng | 2 | 1 | 3 | (gộp với G06) | Hùng – Minh |
+| G08 | 1.2.2 (#6), 6.1.2 (#36), 6.2.1 (#37) | BA/Tài liệu | 3 | Chu Văn Minh | 2 | 1 | 0 | 0 | Minh – Sơn (Sơn viết chính, Minh cung cấp nội dung kỹ thuật) |
+| — | 3.2.x, 3.3.1–3.3.2, 4.2.2 | Python/ML, Hệ thống | 4 | Chu Văn Minh | 4 | 0 | 0 | 0 | Không có gap; xem SPOF ở mục 3.3 |
+| — | 4.3.1 (#28) | Frontend/Web UI | 3 | Khuất Duy Sơn | 3 | 0 | 0 | 0 | Không có gap |
+
+**Cách tổ chức đào tạo:** Minh tổ chức **1 buổi workshop chung 2 giờ** (Python/ML cơ bản, cấu trúc FastAPI, hợp đồng dữ liệu/API) cho Đạt, Sơn, Hùng — dùng chung cho G01, G02, G03, G05 — và **1 giờ review** pipeline làm sạch/đánh giá mô hình cho Hùng (G06, G07). Hùng dành **1 giờ** hướng dẫn Sơn viết và thực thi ca kiểm thử (G04). G08 không cần đào tạo riêng vì Sơn giữ vai trò viết chính ở các gói đồng phụ trách.
+
+**Tổng giờ đào tạo / Pair Work dự kiến:**
+
+| Thành viên | Giờ tự học/đào tạo | Giờ làm mentor | Tổng giờ phát sinh | E sau cân bằng (file 03) | E + đào tạo | Available Hours | Utilization nếu cộng đào tạo |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Nguyễn Đình Đạt | 6 | 0 | 6 | 82.33 | 88.33 | 96 | 92.01% (Cận biên) |
+| Khuất Duy Sơn | 6 | 0 | 6 | 87.50 | 93.50 | 96 | 97.40% (Cận biên) |
+| Chu Văn Minh | 0 | 3 | 3 | 92.00 | 95.00 | 96 | 98.96% (Cận biên) |
+| Đỗ Mạnh Hùng | 10 | 1 | 11 | 84.16 | 95.16 | 96 | 99.13% (Cận biên) |
+| **Tổng nhóm** | **22** | **4** | **26** | **345.99** | **371.99** | **384** | **96.87%** |
+
+Nhận xét: tổng **26 giờ** đào tạo/Pair Work được tạm lấy từ Contingency Reserve `51.90 giờ` (còn lại `25.90 giờ`). Khi khóa baseline, nhóm cần ghi 26 giờ này vào Basis of Estimates của các gói WBS tương ứng ở file 02 và cập nhật utilization ở file 03. Sau khi cộng đào tạo, **cả 4 thành viên đều ở mức Cận biên (92–99%)**, không ai vượt 100%, chênh lệch tải `7.12` điểm phần trăm; tuy nhiên gần như không còn capacity cho việc phát sinh, nên mọi trễ hạn phải xử lý bằng Resource Leveling (giãn Target Date) thay vì giao thêm việc.
+
+### 3.3. Single Point of Failure (SPOF) và người backup
+
+| Năng lực / gói trọng yếu | Người duy nhất có năng lực chính | Mức độ rủi ro | Người backup | Biện pháp giảm SPOF |
+|---|---|---|---|---|
+| Trích xuất đặc trưng, huấn luyện, so sánh mô hình (3.2.1, 3.2.2, 3.3.1, 3.3.2) | Chu Văn Minh (ML = 4) | **Cao** — gói lõi, nằm trên đường găng của D2/D3 | Đỗ Mạnh Hùng (sau G06, G07) | Notebook có README, cố định seed/cấu hình; Hùng chạy lại pipeline độc lập 1 lần trước mốc nghiệm thu 3.3.3. |
+| API FastAPI nạp model (4.2.2) | Chu Văn Minh (Hệ thống = 4) | **Cao** | Nguyễn Đình Đạt (sau G02) | Đạt làm 4.2.1 cùng codebase; tài liệu hợp đồng API ở 2.3.2; có kịch bản chạy thử bằng Swagger/CLI. |
+| Kiểm thử, báo cáo QA (5.1–5.3) | Đỗ Mạnh Hùng (QA = 4) | Trung bình | Khuất Duy Sơn (sau G04) | Sơn đồng phụ trách 5.1.2, 5.2.1; mẫu ca kiểm thử và log lưu trong repo. |
+| Web UI (4.3.1) | Khuất Duy Sơn (UI = 3) | Trung bình | Chu Văn Minh / Nguyễn Đình Đạt (UI = 2) | Phương án thay thế đã có trong WBS: demo bằng API/CLI nếu Web UI trễ. |
+| Điều phối, lập lịch, họp (1.3.1, 1.3.3) | Nguyễn Đình Đạt (QLDA = 4) | Thấp | Đỗ Mạnh Hùng (QLDA = 3) | Hùng giữ Change Log và risk register, có thể tạm điều phối khi PM vắng. |
+| Phân tích yêu cầu, tài liệu (1.2.1, 2.2.x, 6.1.2) | Khuất Duy Sơn (BA = 4) | Thấp | Nguyễn Đình Đạt, Đỗ Mạnh Hùng (= 3) | Tài liệu dùng chung mẫu Markdown; review chéo qua Pull Request. |
+
 ## 4. Quỹ giờ khả dụng (Available Hours)
 
-Do chưa có lịch học/thi và lịch bận cá nhân theo từng người, nhóm tạm dùng **6 giờ rảnh mỗi tuần cho mỗi thành viên**, theo yêu cầu phân bổ đồng đều. Con số 6 giờ/tuần được hiểu là thời gian còn lại sau lịch học, thi và việc cá nhân; cần từng thành viên xác nhận theo lịch thực tế.
+Do chưa có lịch học/thi và lịch bận cá nhân theo từng người, nhóm tạm dùng **16 giờ rảnh mỗi tuần cho mỗi thành viên**, theo yêu cầu phân bổ đồng đều. Con số 16 giờ/tuần được hiểu là thời gian còn lại sau lịch học, thi và việc cá nhân; cần từng thành viên xác nhận theo lịch thực tế.
 
 - **Focus Factor:** `0.75` (giả định chung, nằm trong khoảng 0.70–0.80).
 - **Thời gian:** 8 tuần theo kế hoạch dự án.
 - **Công thức:** `Available Hours = Số tuần × Giờ rảnh/tuần × Focus Factor`.
 - **Mỗi thành viên:** `8 × 16 × 0.75 = 96 giờ khả dụng thực tế`.
-- **Toàn nhóm:** `4 × 128 = 384 giờ khả dụng thực tế`.
+- **Toàn nhóm:** `4 × 96 = 384 giờ khả dụng thực tế` (trước Focus Factor: `4 × 8 × 16 = 512 giờ`).
 
-| Thành viên | Giờ rảnh giả định (giờ/tuần) | Số tuần | Focus Factor | Giờ trước Focus Factor | Available Hours |
-|---|---:|---:|---:|---:|---:|
-| Nguyễn Đình Đạt | 16 | 8 | 0.75 | 48 | 96 |
-| Khuất Duy Sơn | 16 | 8 | 0.75 | 48 | 96 |
-| Chu Văn Minh | 16 | 8 | 0.75 | 48 | 96 |
-| Đỗ Mạnh Hùng | 16 | 8 | 0.75 | 48 | 96 |
-| **Tổng nhóm** | **48** | **8** | **0.75** | **192** | **384** |
+### 4.1. Bảng RBS nhân sự (theo mẫu TH3)
+
+| Thành viên | Vai trò | Giờ rảnh/tuần | Focus Factor | Số tuần | Giờ trước Focus Factor | Available Hours | Căn cứ giờ rảnh |
+|---|---|---:|---:|---:|---:|---:|---|
+| Nguyễn Đình Đạt | PM | 16 | 0.75 | 8 | 128 | 96 | Đã trừ lịch học/thi theo thống nhất nhóm; chờ xác nhận thời khóa biểu |
+| Khuất Duy Sơn | BA | 16 | 0.75 | 8 | 128 | 96 | Đã trừ lịch học/thi theo thống nhất nhóm; chờ xác nhận thời khóa biểu |
+| Chu Văn Minh | Dev/AI | 16 | 0.75 | 8 | 128 | 96 | Đã trừ lịch học/thi theo thống nhất nhóm; chờ xác nhận thời khóa biểu |
+| Đỗ Mạnh Hùng | QA/PMO | 16 | 0.75 | 8 | 128 | 96 | Đã trừ lịch học/thi theo thống nhất nhóm; chờ xác nhận thời khóa biểu |
+| **Tổng nhóm** |  | **64** | **0.75** | **8** | **512** | **384** |  |
+
+Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 16 × 0.75 × 8 = 96 giờ`. Số liệu này khớp với capacity dùng trong [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md).
+
+### 4.2. Đối chiếu Capacity – Demand tổng nhóm
+
+| Chỉ số | Giá trị (giờ) | Nguồn |
+|---|---:|---|
+| Available Hours toàn nhóm | 384.00 | Mục 4.1 |
+| Tổng E Bottom-Up 38 gói WBS cấp 3 | 346.00 | [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) |
+| Contingency Reserve 15% | 51.90 | File 02 |
+| Giờ đào tạo/Pair Work (mục 3.2), lấy từ reserve | 26.00 | Mục 3.2 |
+| Reserve còn lại sau đào tạo | 25.90 | 51.90 − 26 |
+| Capacity còn trống sau E + đào tạo | 12.00 | 384 − 346 − 26 |
+| Phần vượt capacity nếu dùng hết reserve | 13.90 | (346 + 51.90) − 384 |
 
 Đây là **capacity giả định**, không phải số giờ đã trừ lịch học/thi dựa trên thời khóa biểu thực tế và cũng không phải demand. Nếu tuần thi hoặc lịch cá nhân làm giảm thời gian rảnh, phải cập nhật giờ/tuần theo tuần và tính lại trước khi kết luận utilization hoặc cân bằng tải.
 
@@ -92,6 +182,29 @@ Do chưa có lịch học/thi và lịch bận cá nhân theo từng người, n
 | API bên thứ ba | Không có API trả phí được yêu cầu trong baseline hiện tại. | Chưa có tài khoản, token, quota hay chi phí API được xác nhận. Không đưa API trả phí vào thiết kế nếu chưa có phê duyệt ngân sách và phương án thay thế. |
 | Dữ liệu | PhishTank, OpenPhish, Tranco/Alexa và/hoặc dataset Kaggle công khai; URL Phishing/Legitimate, mục tiêu tối thiểu 10.000 mẫu theo hồ sơ phạm vi. | Chưa chốt nguồn cụ thể, phiên bản, điều khoản sử dụng, dung lượng tải hoặc công sức gán nhãn. Ưu tiên dataset có nhãn sẵn và lưu lại nguồn/ngày tải/giấy phép; chỉ thu thập HTML thụ động trong giới hạn pháp lý và chính sách dự án. |
 
+### 5.3. Bảng hạ tầng, công cụ và dữ liệu (theo mẫu TH3)
+
+Hạn mức của dịch vụ miễn phí do nhà cung cấp quy định và có thể thay đổi; các con số dưới đây là mức tham khảo công bố chung, **phải được thành viên phụ trách kiểm tra lại trên tài khoản thật** trước khi dùng cho WBS 3.3.x.
+
+| Loại nguồn lực | Chi tiết | Khả năng cung ứng | Giới hạn | Rủi ro khi hết hạn mức / phương án thay thế |
+|---|---|---|---|---|
+| Máy tính/GPU | 4 máy cá nhân; cần ghi CPU, RAM, GPU/VRAM, dung lượng trống của từng máy | **Có** (theo giả định của Tuyên bố phạm vi); cấu hình chưa kiểm kê | RAM thấp (≤ 8 GB) có thể chậm khi xử lý ≥ 10.000 URL kèm HTML; không giả định có GPU rời | Dùng mô hình Scikit-learn chạy CPU (Random Forest/LightGBM), xử lý theo batch, lưu đặc trưng ra CSV/Parquet |
+| Cloud/GPU | Google Colab (miễn phí) | Theo phiên, GPU không được đảm bảo | Phiên có giới hạn thời gian và bị ngắt khi không hoạt động; loại GPU/VRAM thay đổi theo tải | Lưu checkpoint lên Drive; chuyển sang Kaggle hoặc CPU máy cá nhân |
+| Cloud/GPU | Kaggle Notebooks (miễn phí) | Hạn mức giờ GPU theo tuần | Giới hạn giờ GPU/tuần và thời gian mỗi phiên; cần xác minh tài khoản | Ưu tiên chạy CPU; chỉ dùng GPU cho 3.3.2 nếu thử PyTorch |
+| Cloud/VPS | VPS / database hosting | **Không** dùng trong baseline | Ngân sách 0 VNĐ | Demo FastAPI trên localhost; không thuê VPS nếu chưa có CR được duyệt |
+| API/Dữ liệu | PhishTank (URL phishing đã xác minh) | Bản tải dữ liệu công khai; số bản ghi theo thời điểm tải | Điều khoản sử dụng và yêu cầu ghi nguồn; có thể cần đăng ký khóa ứng dụng | Thay bằng OpenPhish feed hoặc dataset Kaggle đã gán nhãn |
+| API/Dữ liệu | OpenPhish (community feed) | Danh sách URL phishing cập nhật định kỳ | Bản miễn phí giới hạn trường dữ liệu; điều khoản dùng phi thương mại cần xác minh | Thay bằng PhishTank / Kaggle |
+| API/Dữ liệu | Tranco list (URL hợp lệ/Legitimate) | Danh sách top domain, tải miễn phí | Chỉ có domain, cần tự ghép URL đầy đủ; ghi rõ ngày tạo danh sách | Dataset Kaggle có sẵn nhãn Legitimate |
+| API/Dữ liệu | Dataset Kaggle công khai về Phishing URL | Vài chục MB – vài trăm MB; ≥ 10.000 mẫu | Giấy phép khác nhau theo từng dataset (CC0, CC BY, “Unknown”…) | Không dùng dataset có giấy phép “Unknown” nếu không có nguồn gốc rõ ràng |
+| API/Dữ liệu | Thu thập HTML/metadata website (3.2.2) | Theo số URL thử nghiệm | Tôn trọng `robots.txt`, timeout, giới hạn tần suất; không truy cập trang yêu cầu đăng nhập | Fallback về đặc trưng chỉ dựa trên URL (3.2.1) |
+| API/Dữ liệu | API trả phí (VirusTotal, Google Safe Browsing, LLM…) | **Không** dùng trong baseline | Hạn mức request bản miễn phí và điều khoản cấm dùng huấn luyện | Không phụ thuộc API ngoài; chỉ dùng để đối chiếu thủ công nếu được phép |
+| Phần mềm | GitHub (repo, Issues, Project #3) | Miễn phí | Tệp > 100 MB bị chặn; không đẩy dataset/model lớn lên repo | Lưu dataset/model ngoài repo (Drive), chỉ commit script và mô tả nguồn |
+| Phần mềm | Python ≥ 3.10, Pandas, Scikit-learn, PyTorch (tùy chọn), BeautifulSoup, FastAPI | Miễn phí, mã nguồn mở | Khác phiên bản giữa các máy gây lỗi tái tạo | Ghim phiên bản trong `requirements.txt` (WBS 4.1.1) |
+| Phần mềm | Node.js ≥ 18.x / HTML-CSS-JS hoặc React/Next.js | Miễn phí | Chỉ cần nếu chốt Web UI | Demo bằng Swagger UI/CLI (phương án trong WBS 4.3.1) |
+| Phần mềm | VS Code, Excel, Draw.io/Mermaid | Miễn phí / bản sinh viên | Excel cần bản quyền của trường hoặc dùng bản web | Google Sheets / LibreOffice Calc |
+
+> **Ràng buộc hủy thí nghiệm:** Nếu đến hết WBS 3.1.1 nhóm không tìm được dataset có giấy phép rõ ràng đủ ≥ 10.000 mẫu có nhãn, thí nghiệm huấn luyện tương ứng (3.3.x) phải dừng và trình Change Request; nhóm **không tự kết luận dự án khả thi** khi chưa có bằng chứng giấy phép. Tương tự, nếu thu thập HTML (3.2.2) vi phạm điều khoản của website thì loại bỏ nhóm đặc trưng HTML, chỉ giữ đặc trưng URL.
+
 ## 6. Ngân sách và quỹ dự phòng
 
 Ràng buộc ngân sách của hồ sơ phạm vi là **0 VNĐ**; phương án cơ sở chỉ sử dụng phần mềm mã nguồn mở, máy cá nhân và dịch vụ miễn phí.
@@ -109,7 +222,7 @@ Quỹ giờ khả dụng không được quy đổi thành chi phí nhân công 
 
 ## 7. Việc cần xác nhận trước khi khóa baseline
 
-1. Mỗi thành viên xác nhận lại 6 giờ rảnh/tuần, lịch thi và tuần có lịch bận; điều chỉnh capacity nếu thực tế khác giả định.
+1. Mỗi thành viên xác nhận lại 16 giờ rảnh/tuần, lịch thi và tuần có lịch bận; điều chỉnh capacity nếu thực tế khác giả định.
 2. Từng thành viên cung cấp cấu hình CPU/RAM/GPU/hệ điều hành và dung lượng trống đủ để đánh giá khả năng xử lý dataset.
 3. Xác nhận tài khoản/quota Colab hoặc Kaggle và những công cụ thực tế đã cài; không ghi quota GPU như tài nguyên chắc chắn khi chưa kiểm tra.
 4. Thành viên tự chấm Skill Matrix kèm minh chứng; nhóm chỉ định backup cho ML/data, API, UI và QA.

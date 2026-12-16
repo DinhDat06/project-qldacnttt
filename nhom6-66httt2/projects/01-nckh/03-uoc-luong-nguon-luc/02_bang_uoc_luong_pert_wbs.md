@@ -10,10 +10,21 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 
 **Lưu ý đối chiếu:** ma trận Task 02 hiện lưu trong repository ghi nhận 25/38 Issue, còn danh sách GitHub Issues hiện tại có 38 Issue WBS (#1–#3 và #5–#39; #4 là CR-01). Bảng dưới đây đối chiếu lại danh sách hiện tại theo mã WBS trong tiêu đề Issue; nhóm cần đồng bộ lại ma trận Task 02 trước khi nộp để tránh hai tài liệu mâu thuẫn.
 
-## 2. Quy tắc tính
+## 2. Quy tắc tính và ngưỡng cảnh báo (Quy ước PERT)
 
-- PERT: `E = (O + 4M + P) / 6`; `sigma = (P - O) / 6`.
-- Kiểm tra từng dòng: `O <= M <= P`; giữ E và sigma đến hai chữ số thập phân.
+- **Công thức PERT 3 điểm** (đơn vị: giờ công / `person-hours`, thỏa mãn $0 < O \le M \le P$):
+  - Giá trị kỳ vọng: $E_i = \frac{O_i + 4M_i + P_i}{6}$
+  - Độ lệch chuẩn: $\sigma_i = \frac{P_i - O_i}{6}$
+  - Phương sai: $V_i = \sigma_i^2 = \left(\frac{P_i - O_i}{6}\right)^2$
+- **Tổng hợp Bottom-Up & Khoảng tin cậy:**
+  - Tổng nỗ lực cơ sở: $E_{\text{tổng}} = \sum_{i=1}^{n} E_i$
+  - Độ lệch chuẩn hợp nhất: $\sigma_{\text{tổng}} = \sqrt{\sum_{i=1}^{n} V_i}$ *(cộng phương sai trước khi khai căn, không cộng tuyến tính $\sigma_i$)*.
+  - Khoảng tin cậy: `68.26%` ($E_{\text{tổng}} \pm 1\sigma_{\text{tổng}}$), `95.45%` ($E_{\text{tổng}} \pm 2\sigma_{\text{tổng}}$), `99.73%` ($E_{\text{tổng}} \pm 3\sigma_{\text{tổng}}$).
+- **Quy tắc làm tròn:** Giữ tối thiểu **2 chữ số thập phân** trong bảng PERT; khi đồng bộ lên trường `Estimate` của GitHub Projects giữ nguyên 2 chữ số thập phân (hoặc làm tròn 0.5h nếu cần và ghi chú rõ).
+- **Ngưỡng cảnh báo rủi ro:**
+  - **Cao:** $\sigma_i \ge 2.00$ giờ hoặc $P_i - O_i \ge 12$ giờ.
+  - **Trung bình:** $1.33 \le \sigma_i < 2.00$ giờ.
+  - **Thấp:** $\sigma_i < 1.33$ giờ.
 - Các Estimate hiện có trong mô tả Issue được dùng làm M khi có đơn vị giờ; không đồng nghĩa Estimate field trên GitHub Project đã được cập nhật.
 - Ước lượng gồm toàn bộ effort thực hiện gói, kể cả Issue đã đóng; không phải effort còn lại.
 - Công việc ẩn được bao gồm trong gói phù hợp, không tạo thêm WBS/Issue: họp và điều phối ở 1.3.3; làm sạch dữ liệu ở 3.1.2; tích hợp ở 4.3.2; kiểm thử ở 5.1–5.2; sửa lỗi và kiểm thử lại ở 5.3.1; báo cáo ở 6.1.1; slide/demo ở 6.2.1.
@@ -21,17 +32,17 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 
 ## 3. Ước lượng Bottom-Up theo WBS cấp 3
 
-| WBS | Issue | Gói công việc / cơ sở ước lượng (BoE) | Người phụ trách (phân công PERT đề xuất) | O | M | P | E (giờ) | sigma (giờ) |
-|---|---:|---|---|---:|---:|---:|---:|---:|
-| 1.1.1 | [#1](https://github.com/DinhDat06/project-qldacnttt/issues/1) | Nhánh, thư mục nhóm và danh sách 4 thành viên; kiểm tra trường bắt buộc. | `SonKhuat080706` | 2 | 3 | 5 | 3.17 | 0.50 |
-| 1.1.2 | [#3](https://github.com/DinhDat06/project-qldacnttt/issues/3) | Một tài liệu tổng quan; bối cảnh, SMART, phạm vi và mốc đo cần đối chiếu. | `DinhDat06` | 3 | 5 | 8 | 5.17 | 0.83 |
-| 1.1.3 | [#5](https://github.com/DinhDat06/project-qldacnttt/issues/5) | Bốn nhóm stakeholder; ghi ảnh hưởng và cách phối hợp trong tài liệu tổng quan. | `DinhDat06` | 2 | 3 | 5 | 3.17 | 0.50 |
-| 1.2.1 | [#2](https://github.com/DinhDat06/project-qldacnttt/issues/2) | Scope statement gồm deliverables, acceptance, In/Out-of-Scope, giả định và ràng buộc. | `SonKhuat080706` | 4 | 6 | 10 | 6.33 | 1.00 |
-| 1.2.2 | [#6](https://github.com/DinhDat06/project-qldacnttt/issues/6) | Phân rã và từ điển cho 38 mã cấp 3, kiểm tra đủ trường bàn giao/tiêu chí. | `minhhihi01` | 8 | 12 | 18 | 12.33 | 1.67 |
-| 1.2.3 | [#7](https://github.com/DinhDat06/project-qldacnttt/issues/7) | Ma trận RACI cho 38 gói cùng quy trình CR, quyền phê duyệt và lưu vết. | `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 |
-| 1.3.1 | [#8](https://github.com/DinhDat06/project-qldacnttt/issues/8) | Lập lịch và phân bổ gói WBS theo mốc dự án; rà dependencies và ngày. | `DinhDat06` | 6 | 8 | 12 | 8.33 | 1.00 |
-| 1.3.2 | [#9](https://github.com/DinhDat06/project-qldacnttt/issues/9) | Risk register: nhận diện, chấm xác suất/tác động, ứng phó và người theo dõi. | `glitchez1761` | 4 | 6 | 10 | 6.33 | 1.00 |
-| 1.3.3 | [#10](https://github.com/DinhDat06/project-qldacnttt/issues/10) | Họp nhóm hàng tuần trong 8 tuần, ghi quyết định/change log và báo cáo GVHD. | `DinhDat06` | 8 | 12 | 20 | 12.67 | 2.00 |
+| WBS | Issue | Gói công việc / cơ sở ước lượng (BoE) | Người phụ trách (phân công PERT đề xuất) | O | M | P | E (giờ) | sigma (giờ) | V = sigma^2 | Cảnh báo rủi ro |
+|---|---:|---|---|---:|---:|---:|---:|---:|---:| :---: |
+| 1.1.1 | [#1](https://github.com/DinhDat06/project-qldacnttt/issues/1) | Tạo nhánh, cấu trúc thư mục và điền `danhsachnhom.md` (4 thành viên, 1 vòng review). | `SonKhuat080706` | 2 | 3 | 5 | 3.17 | 0.50 | 0.25 | Thấp |
+| 1.1.2 | [#3](https://github.com/DinhDat06/project-qldacnttt/issues/3) | Soạn `01_tong_quan_va_muc_tieu.md` (6 mục, bảng SMART, 2 vòng rà soát đồng bộ). | `DinhDat06` | 3 | 5 | 8 | 5.17 | 0.83 | 0.69 | Thấp |
+| 1.1.3 | [#5](https://github.com/DinhDat06/project-qldacnttt/issues/5) | Phân tích 4 nhóm Stakeholders, mức ảnh hưởng & cơ chế phối hợp (1 bảng, 1 lần duyệt). | `DinhDat06` | 2 | 3 | 5 | 3.17 | 0.50 | 0.25 | Thấp |
+| 1.2.1 | [#2](https://github.com/DinhDat06/project-qldacnttt/issues/2) | Soạn `02_tuyen_bo_pham_vi.md` (6 deliverables, 4 nhóm AC, 5 In/Out-of-Scope, 2 vòng duyệt). | `SonKhuat080706` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
+| 1.2.2 | [#6](https://github.com/DinhDat06/project-qldacnttt/issues/6) | Xây dựng cây WBS 3 cấp & Từ điển WBS cho 38 gói cấp 3 (2 vòng kiểm tra chéo). | `minhhihi01` | 8 | 12 | 18 | 12.33 | 1.67 | 2.79 | Trung bình |
+| 1.2.3 | [#7](https://github.com/DinhDat06/project-qldacnttt/issues/7) | Lập ma trận RACI 38 gói WBS + quy trình Change Request (5 bước, 2 vòng duyệt). | `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
+| 1.3.1 | [#8](https://github.com/DinhDat06/project-qldacnttt/issues/8) | Lập lịch 8 tuần (4 mốc), phân bổ 38 gói WBS & rà phụ thuộc trên GitHub Project. | `DinhDat06` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
+| 1.3.2 | [#9](https://github.com/DinhDat06/project-qldacnttt/issues/9) | Lập Risk Register (6–8 rủi ro kỹ thuật/dữ liệu/tiến độ, ma trận tác động & ứng phó). | `glitchez1761` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
+| 1.3.3 | [#10](https://github.com/DinhDat06/project-qldacnttt/issues/10) | 8 buổi họp tuần (1h/tuần), ghi biên bản/Change Log và 4 lần báo cáo GVHD. | `DinhDat06` | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | **Cao** |
 | 2.1.1 | [#11](https://github.com/DinhDat06/project-qldacnttt/issues/11) | Khảo sát bài toán, hạn chế phương pháp hiện có và tổng hợp nguồn học thuật. | `SonKhuat080706` | 8 | 12 | 18 | 12.33 | 1.67 |
 | 2.1.2 | [#12](https://github.com/DinhDat06/project-qldacnttt/issues/12) | So sánh mô hình theo dữ liệu, đặc trưng, phần cứng và khả năng triển khai. | `DinhDat06` | 6 | 8 | 14 | 8.67 | 1.33 |
 | 2.2.1 | [#13](https://github.com/DinhDat06/project-qldacnttt/issues/13) | Đặc tả tiếp nhận URL, dự đoán và luồng xử lý đầu vào/lỗi. | `SonKhuat080706` | 6 | 8 | 12 | 8.33 | 1.00 |
@@ -57,10 +68,10 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 | 5.2.2 | [#33](https://github.com/DinhDat06/project-qldacnttt/issues/33) | Đo latency và metrics trên tập đánh giá; M=8 giờ theo Issue. | `DinhDat06` | 6 | 8 | 16 | 9.00 | 1.67 |
 | 5.3.1 | [#34](https://github.com/DinhDat06/project-qldacnttt/issues/34) | Ghi nhận/ưu tiên lỗi, sửa và chạy lại ca bị ảnh hưởng; M=12 giờ theo Issue. | `glitchez1761`, `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
 | 5.3.2 | [#35](https://github.com/DinhDat06/project-qldacnttt/issues/35) | Tổng hợp báo cáo kiểm thử và bằng chứng; M=8 giờ theo Issue. | `glitchez1761` | 6 | 8 | 14 | 8.67 | 1.33 |
-| 6.1.1 | [#39](https://github.com/DinhDat06/project-qldacnttt/issues/39) | Issue ghi README; M sơ bộ 6 giờ cho hướng dẫn mục đích/cài đặt/chạy/sử dụng. Cần đối chiếu tên gói WBS trước khi chốt. | `DinhDat06` | 4 | 6 | 10 | 6.33 | 1.00 |
-| 6.1.2 | [#36](https://github.com/DinhDat06/project-qldacnttt/issues/36) | Tài liệu cài đặt/sử dụng D07 và kiểm chứng chạy độc lập; M=8 giờ theo Issue. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 |
-| 6.2.1 | [#37](https://github.com/DinhDat06/project-qldacnttt/issues/37) | Slide và kịch bản demo end-to-end theo AC09; M=8 giờ theo Issue. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 |
-| 6.2.2 | [#38](https://github.com/DinhDat06/project-qldacnttt/issues/38) | Rà checklist, kiểm tra deliverables và chuẩn bị PR bàn giao; M=8 giờ theo Issue. | `DinhDat06`, `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 |
+| 6.1.1 | [#39](https://github.com/DinhDat06/project-qldacnttt/issues/39) | Tổng hợp báo cáo tổng kết / README (15–20 trang, đối chiếu số liệu D06, 2 vòng rà soát). | `DinhDat06` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
+| 6.1.2 | [#36](https://github.com/DinhDat06/project-qldacnttt/issues/36) | Tài liệu cài đặt & sử dụng D07 (Python ≥ 3.10, FastAPI, Web UI) + 1 lượt chạy thử độc lập. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.77 | Trung bình |
+| 6.2.1 | [#37](https://github.com/DinhDat06/project-qldacnttt/issues/37) | Bộ slide 12–15 trang và kịch bản demo end-to-end 3–5 phút (kèm phương án dự phòng). | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.77 | Trung bình |
+| 6.2.2 | [#38](https://github.com/DinhDat06/project-qldacnttt/issues/38) | Rà 7/7 tiêu chí checklist `README.md`, kiểm tra D01–D07 và mở Pull Request nộp GVHD. | `DinhDat06`, `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
 
 ## 4. Tổng hợp Bottom-Up
 

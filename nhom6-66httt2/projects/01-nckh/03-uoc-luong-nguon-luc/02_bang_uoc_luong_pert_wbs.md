@@ -49,19 +49,19 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 | 2.2.2 | [#14](https://github.com/DinhDat06/project-qldacnttt/issues/14) | Danh mục NFR: 4 nhóm chỉ số đo được (Accuracy, F1, FPR, thời gian phản hồi), timeout và 4 nguyên tắc an toàn/quyền riêng tư (1 vòng duyệt với QA). | `SonKhuat080706` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
 | 2.3.1 | [#15](https://github.com/DinhDat06/project-qldacnttt/issues/15) | 1 sơ đồ kiến trúc Mermaid và bảng ranh giới 6 thành phần (Web UI, FastAPI, validator, feature, passive fetch, model) trong tài liệu `05`, 2 vòng rà soát. | `SonKhuat080706` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
 | 2.3.2 | [#16](https://github.com/DinhDat06/project-qldacnttt/issues/16) | Hợp đồng 1 endpoint `POST /api/v1/predictions` (8 trường response, 6 tình huống lỗi/fallback) và 1 sơ đồ sequence; M là đánh giá sơ bộ, không đổi 4 ngày lịch thành giờ. | `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
-| 3.1.1 | [#17](https://github.com/DinhDat06/project-qldacnttt/issues/17) | Khảo sát nguồn, nhãn, điều khoản và ghi xuất xứ; M=8 giờ theo Issue. | `SonKhuat080706` | 6 | 8 | 14 | 8.67 | 1.33 |
-| 3.1.2 | [#18](https://github.com/DinhDat06/project-qldacnttt/issues/18) | Làm sạch, loại trùng, xử lý mất cân bằng và chia train/validation/test độc lập; M=8 giờ theo Issue. | `glitchez1761` | 6 | 8 | 16 | 9.00 | 1.67 |
-| 3.2.1 | [#19](https://github.com/DinhDat06/project-qldacnttt/issues/19) | Đặc trưng lexical/domain/host và kiểm tra tính nhất quán; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
-| 3.2.2 | [#20](https://github.com/DinhDat06/project-qldacnttt/issues/20) | Thu thập metadata thụ động có timeout/giới hạn và URL fallback; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 24 | 13.33 | 2.67 |
-| 3.3.1 | [#21](https://github.com/DinhDat06/project-qldacnttt/issues/21) | Pipeline baseline, cấu hình/seed, lưu và nạp lại mô hình; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
-| 3.3.2 | [#22](https://github.com/DinhDat06/project-qldacnttt/issues/22) | So sánh mô hình trên cùng cách chia dữ liệu và ghi căn cứ chọn; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 24 | 13.33 | 2.67 |
-| 3.3.3 | [#23](https://github.com/DinhDat06/project-qldacnttt/issues/23) | Đánh giá tập độc lập, tính metrics và đóng gói; M=8 giờ theo Issue. | `glitchez1761` | 6 | 8 | 16 | 9.00 | 1.67 |
-| 4.1.1 | [#24](https://github.com/DinhDat06/project-qldacnttt/issues/24) | Cài Python và thư viện theo lựa chọn của nhóm, kiểm tra tái tạo môi trường; M sơ bộ. | `glitchez1761` | 4 | 6 | 10 | 6.33 | 1.00 |
-| 4.1.2 | [#25](https://github.com/DinhDat06/project-qldacnttt/issues/25) | Cấu trúc mã nguồn trong thư mục nhóm, .gitignore và hướng dẫn Git; M sơ bộ. | `glitchez1761` | 3 | 4 | 8 | 4.50 | 0.83 |
-| 4.2.1 | [#26](https://github.com/DinhDat06/project-qldacnttt/issues/26) | Kiểm tra URL rỗng/sai/thiếu scheme, gọi feature extractor và xử lý lỗi; M sơ bộ. | `DinhDat06` | 6 | 10 | 16 | 10.33 | 1.67 |
-| 4.2.2 | [#27](https://github.com/DinhDat06/project-qldacnttt/issues/27) | Adapter nạp model, endpoint/giao diện gọi, response và lỗi; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
+| 3.1.1 | [#17](https://github.com/DinhDat06/project-qldacnttt/issues/17) | Chọn 1 bộ dữ liệu URL có nhãn Phishing/Legitimate; kiểm tra nguồn, điều khoản/chi phí và ghi 1 bảng xuất xứ. BoE M=8h: rà nguồn 3h + xác minh nhãn/điều khoản 2h + lập hồ sơ nguồn 3h (M theo Issue). | `SonKhuat080706` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
+| 3.1.2 | [#18](https://github.com/DinhDat06/project-qldacnttt/issues/18) | Làm sạch URL, xử lý thiếu/trùng và mất cân bằng; tạo 3 tập Train/Validation/Test độc lập, kiểm tra rò rỉ. BoE M=8h: rà/làm sạch 2h + cân bằng nhãn 2h + chia tập 2h + kiểm tra/ghi nhận 2h (M theo Issue). | `glitchez1761` | 6 | 8 | 16 | 9.00 | 1.67 | 2.78 | Trung bình |
+| 3.2.1 | [#19](https://github.com/DinhDat06/project-qldacnttt/issues/19) | Xây 3 nhóm đặc trưng lexical/domain/host, tạo danh mục trường và kiểm tra cùng schema khi huấn luyện/dự đoán. BoE M=12h: lexical 4h + domain 4h + host 2h + kiểm tra nhất quán 2h (M theo Issue). | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | **Cao** |
+| 3.2.2 | [#20](https://github.com/DinhDat06/project-qldacnttt/issues/20) | Thu thập metadata công khai theo giới hạn, có timeout và fallback về đặc trưng URL; không đăng nhập, gửi form hoặc tải tệp. BoE M=12h: lấy metadata 4h + timeout/lỗi 3h + fallback 3h + kiểm tra 2h (M theo Issue). | `minhhihi01` | 8 | 12 | 24 | 13.33 | 2.67 | 7.11 | **Cao** |
+| 3.3.1 | [#21](https://github.com/DinhDat06/project-qldacnttt/issues/21) | Tạo 1 pipeline baseline có cấu hình/seed, lưu mô hình và nạp lại để dự đoán tái lập. BoE M=12h: pipeline 3h + huấn luyện/cấu hình 4h + lưu/nạp lại 3h + kiểm tra tái lập 2h (M theo Issue). | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | **Cao** |
+| 3.3.2 | [#22](https://github.com/DinhDat06/project-qldacnttt/issues/22) | So sánh tối thiểu 2 mô hình trên cùng cách chia dữ liệu; lập bảng chỉ số và nêu căn cứ chọn mô hình. BoE M=12h: chuẩn bị cấu hình chung 2h + chạy/ghi kết quả 2 mô hình 4h + so sánh 3h + kết luận 3h (M theo Issue). | `minhhihi01` | 8 | 12 | 24 | 13.33 | 2.67 | 7.11 | **Cao** |
+| 3.3.3 | [#23](https://github.com/DinhDat06/project-qldacnttt/issues/23) | Đánh giá mô hình đã chọn trên 1 tập độc lập, báo cáo Accuracy/Precision/Recall/F1/FPR và đóng gói. BoE M=8h: chuẩn bị tập 1h + tính 5 chỉ số 3h + đối chiếu ngưỡng 2h + đóng gói/báo cáo 2h (M theo Issue). | `glitchez1761` | 6 | 8 | 16 | 9.00 | 1.67 | 2.78 | Trung bình |
+| 4.1.1 | [#24](https://github.com/DinhDat06/project-qldacnttt/issues/24) | Cài Python >=3.10 và bộ thư viện đã chọn trên 1 môi trường; tạo tệp phụ thuộc và xác nhận cài lại được. BoE M=6h: cài Python/thư viện 2h + cấu hình tệp 2h + thử cài lại/ghi lỗi 2h (M sơ bộ). | `glitchez1761` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
+| 4.1.2 | [#25](https://github.com/DinhDat06/project-qldacnttt/issues/25) | Thiết lập 1 cấu trúc thư mục trong `nhom6-66httt2/`, `.gitignore` và quy ước Git; kiểm tra các mục loại trừ chính. BoE M=4h: thống nhất/tạo cấu trúc 1.5h + `.gitignore` 1h + quy ước/kiểm tra 1.5h (M sơ bộ). | `glitchez1761` | 3 | 4 | 8 | 4.50 | 0.83 | 0.69 | Thấp |
+| 4.2.1 | [#26](https://github.com/DinhDat06/project-qldacnttt/issues/26) | Kiểm tra 4 dạng đầu vào: rỗng, thiếu scheme, sai cú pháp/ký tự; gọi trích xuất đặc trưng, xử lý lỗi truy cập và fallback URL. BoE M=10h: kiểm tra đầu vào 2h + nối extractor 3h + lỗi/fallback 3h + kiểm thử 2h (M sơ bộ). | `DinhDat06` | 6 | 10 | 16 | 10.33 | 1.67 | 2.78 | Trung bình |
+| 4.2.2 | [#27](https://github.com/DinhDat06/project-qldacnttt/issues/27) | Tích hợp 1 mô hình đã lưu qua API FastAPI hoặc giao diện gọi; trả kết quả dự đoán và lỗi đầu vào rõ ràng. BoE M=12h: nạp mô hình 3h + endpoint/gọi mô hình 4h + response/lỗi 3h + kiểm tra 2h (M theo Issue). | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | **Cao** |
 | 4.3.1 | [#28](https://github.com/DinhDat06/project-qldacnttt/issues/28) | Demo 1 màn hình nhập URL, gọi 1 endpoint dự đoán, hiển thị 3 trạng thái kết quả và thông báo lỗi; thay bằng API/CLI nếu Web UI trễ. M=12 giờ theo Issue; P=20 do công nghệ UI chưa chốt. | `SonKhuat080706` | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | **Cao** |
-| 4.3.2 | [#29](https://github.com/DinhDat06/project-qldacnttt/issues/29) | Tích hợp đầu-cuối URL → xử lý → dự đoán → hiển thị và xử lý lỗi; M=8 giờ theo Issue. | `glitchez1761` | 6 | 8 | 16 | 9.00 | 1.67 |
+| 4.3.2 | [#29](https://github.com/DinhDat06/project-qldacnttt/issues/29) | Tích hợp 1 luồng URL → xử lý → dự đoán → hiển thị; kiểm tra kết quả và nhánh lỗi định dạng/truy cập. BoE M=8h: nối các bước 2h + xử lý lỗi 2h + chạy thử luồng 2h + ghi bằng chứng 2h (M theo Issue). | `glitchez1761` | 6 | 8 | 16 | 9.00 | 1.67 | 2.78 | Trung bình |
 | 5.1.1 | [#30](https://github.com/DinhDat06/project-qldacnttt/issues/30) | Kế hoạch kiểm thử và ma trận đối chiếu AC01–AC09; M=8 giờ theo Issue. | `DinhDat06` | 6 | 8 | 12 | 8.33 | 1.00 |
 | 5.1.2 | [#31](https://github.com/DinhDat06/project-qldacnttt/issues/31) | Ca Phishing/Legitimate, URL lỗi/rỗng và website không truy cập; M=8 giờ theo Issue. | `SonKhuat080706`, `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 |
 | 5.2.1 | [#32](https://github.com/DinhDat06/project-qldacnttt/issues/32) | Thực thi ca chức năng, lưu kết quả và lỗi; M=12 giờ theo Issue. | `DinhDat06`, `SonKhuat080706` | 8 | 12 | 18 | 12.33 | 1.67 |
@@ -79,26 +79,26 @@ Sigma cấp 2 được gộp theo căn bậc hai tổng bình phương (`sqrt(su
 
 Tổng E được tính từ O/M/P chưa làm tròn của từng gói rồi mới hiển thị đến hai chữ số; vì vậy cộng các E đã hiển thị có thể lệch 0.01 giờ.
 
-| WBS cấp 2 | Số gói | Tổng O | Tổng M | Tổng P | Tổng E (giờ) | Sigma gộp (giờ) |
-|---|---:|---:|---:|---:|---:|---:|
-| 1.1 Khởi tạo dự án và tổ chức nhóm | 3 | 7 | 11 | 18 | 11.50 | 1.09 |
-| 1.2 Hoạch định và kiểm soát phạm vi | 3 | 18 | 26 | 40 | 27.00 | 2.19 |
-| 1.3 Quản lý tiến độ, rủi ro và điều phối | 3 | 18 | 26 | 42 | 27.33 | 2.45 |
-| 2.1 Khảo sát và nghiên cứu AI | 2 | 14 | 20 | 32 | 21.00 | 2.13 |
-| 2.2 Phân tích yêu cầu và ràng buộc | 2 | 12 | 16 | 24 | 16.67 | 1.41 |
-| 2.3 Thiết kế kiến trúc nguyên mẫu | 2 | 12 | 16 | 26 | 17.00 | 1.67 |
-| 3.1 Thu thập và chuẩn bị dữ liệu | 2 | 12 | 16 | 30 | 17.67 | 2.13 |
-| 3.2 Phân tích và trích xuất đặc trưng | 2 | 16 | 24 | 44 | 26.00 | 3.33 |
-| 3.3 Huấn luyện và đánh giá mô hình | 3 | 22 | 32 | 60 | 35.00 | 3.73 |
-| 4.1 Môi trường và cấu trúc mã nguồn | 2 | 7 | 10 | 18 | 10.83 | 1.30 |
-| 4.2 Thành phần xử lý và dự đoán | 2 | 14 | 22 | 36 | 23.00 | 2.60 |
-| 4.3 Giao diện và tích hợp demo | 2 | 14 | 20 | 36 | 21.67 | 2.60 |
-| 5.1 Kế hoạch và bộ kịch bản kiểm thử | 2 | 12 | 16 | 24 | 16.67 | 1.41 |
-| 5.2 Thực thi kiểm thử hệ thống | 2 | 14 | 20 | 34 | 21.33 | 2.36 |
-| 5.3 Xử lý lỗi và nghiệm thu | 2 | 14 | 20 | 34 | 21.33 | 2.40 |
-| 6.1 Tài liệu và hướng dẫn | 2 | 10 | 14 | 24 | 15.00 | 1.67 |
-| 6.2 Trình diễn và bàn giao | 2 | 12 | 16 | 26 | 17.00 | 1.67 |
-| **Tổng trước dự phòng** | **38** | **228** | **325** | **548** | **346.00** | **9.22** |
+| WBS cấp 2 | Số gói | Tổng O | Tổng M | Tổng P | Tổng E (giờ) | ΣV (giờ²) | σ gộp = √ΣV (giờ) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1.1 Khởi tạo dự án và tổ chức nhóm | 3 | 7 | 11 | 18 | 11.50 | 1.19 | 1.09 |
+| 1.2 Hoạch định và kiểm soát phạm vi | 3 | 18 | 26 | 40 | 27.00 | 4.78 | 2.19 |
+| 1.3 Quản lý tiến độ, rủi ro và điều phối | 3 | 18 | 26 | 42 | 27.33 | 6.00 | 2.45 |
+| 2.1 Khảo sát và nghiên cứu AI | 2 | 14 | 20 | 32 | 21.00 | 4.56 | 2.13 |
+| 2.2 Phân tích yêu cầu và ràng buộc | 2 | 12 | 16 | 24 | 16.67 | 2.00 | 1.41 |
+| 2.3 Thiết kế kiến trúc nguyên mẫu | 2 | 12 | 16 | 26 | 17.00 | 2.78 | 1.67 |
+| 3.1 Thu thập và chuẩn bị dữ liệu | 2 | 12 | 16 | 30 | 17.67 | 4.56 | 2.13 |
+| 3.2 Phân tích và trích xuất đặc trưng | 2 | 16 | 24 | 44 | 26.00 | 11.11 | 3.33 |
+| 3.3 Huấn luyện và đánh giá mô hình | 3 | 22 | 32 | 60 | 35.00 | 13.89 | 3.73 |
+| 4.1 Môi trường và cấu trúc mã nguồn | 2 | 7 | 10 | 18 | 10.83 | 1.69 | 1.30 |
+| 4.2 Thành phần xử lý và dự đoán | 2 | 14 | 22 | 36 | 23.00 | 6.78 | 2.60 |
+| 4.3 Giao diện và tích hợp demo | 2 | 14 | 20 | 36 | 21.67 | 6.78 | 2.60 |
+| 5.1 Kế hoạch và bộ kịch bản kiểm thử | 2 | 12 | 16 | 24 | 16.67 | 2.00 | 1.41 |
+| 5.2 Thực thi kiểm thử hệ thống | 2 | 14 | 20 | 34 | 21.33 | 5.56 | 2.36 |
+| 5.3 Xử lý lỗi và nghiệm thu | 2 | 14 | 20 | 34 | 21.33 | 5.78 | 2.40 |
+| 6.1 Tài liệu và hướng dẫn | 2 | 10 | 14 | 24 | 15.00 | 2.78 | 1.67 |
+| 6.2 Trình diễn và bàn giao | 2 | 12 | 16 | 26 | 17.00 | 2.78 | 1.67 |
+| **Tổng trước dự phòng** | **38** | **228** | **325** | **548** | **346.00** | **85.00** | **9.22** |
 
 ### Khoảng tin cậy thống kê và đối chiếu Available Hours
 
@@ -118,8 +118,15 @@ Tổng E được tính từ O/M/P chưa làm tròn của từng gói rồi mớ
 ### Dự phòng
 
 - Chọn **Contingency Reserve = 15%** tổng E, nằm trong khoảng 10%–20% của hướng dẫn; áp dụng cho bất định kỹ thuật, dữ liệu và tích hợp.
-- Dự phòng effort: `346.00 × 15% = 51.90 giờ`.
-- Tổng effort kế hoạch gồm dự phòng: `346.00 + 51.90 = 397.90 giờ`.
+- σ tổng của 38 gói: `√85.00 = 9.22 giờ` (giả định bất định các gói độc lập).
+- Tổng hợp dự phòng và kế hoạch:
+
+| Hạng mục | Effort (giờ) | Cách tính |
+|---|---:|---|
+| Tổng cơ sở trước dự phòng | 346.00 | `ΣE_i` |
+| **Dự phòng 15%** | **51.90** | `346.00 × 15%` |
+| **Tổng kế hoạch** | **397.90** | `346.00 + 51.90` |
+
 - 51.90 giờ là dự phòng thời gian/effort, không phải một gói WBS hay chi phí tiền mặt; không phân bổ ngược thành Estimate của các Issue.
 
 ## 5. Nguồn lực phi nhân sự và dự toán ngân sách sơ bộ

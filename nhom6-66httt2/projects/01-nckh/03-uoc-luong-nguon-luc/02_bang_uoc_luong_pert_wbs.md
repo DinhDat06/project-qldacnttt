@@ -158,7 +158,18 @@ Ràng buộc tại Tuyên bố phạm vi là ngân sách tiền mặt 0 VNĐ, ư
 | **Tổng ngân sách tiền mặt baseline** | | **0 VNĐ** | Phù hợp ràng buộc ngân sách trong scope; chưa bao gồm giá trị giờ công. | Mọi khoản chi thực tế cần CR/phê duyệt và cập nhật dự toán. |
 | **Dự phòng rủi ro tiền mặt** | `15% × 0 VNĐ` | **0 VNĐ** | Tách riêng với dự phòng effort; không tự tạo nguồn tiền khi baseline bằng 0. | Nếu phát sinh chi phí, trình Change Request thay vì coi dự phòng tiền mặt đã được cấp. |
 
-Không quy đổi giờ công sang VNĐ vì chưa có đơn giá nhân công được nhóm thống nhất. Các giả định 0 VNĐ chỉ đúng nếu dùng tài nguyên sẵn có hoặc miễn phí; giới hạn miễn phí và khả năng truy cập phải được kiểm tra lại trong lúc triển khai.
+### Dự toán nhân công quy đổi giả định (VNĐ)
+
+Để phục vụ thực hành lập dự toán CNTT theo chuẩn học phần, nhóm quy đổi giờ công sang VNĐ dựa trên mức lương Gross **Fresher IT tại Việt Nam (`50.000 – 80.000 VNĐ/giờ` theo báo cáo ITviec/TopDev)**, chọn đơn giá trung bình **`60.000 VNĐ/giờ`**:
+
+| Hạng mục | Số giờ công | Đơn giá giả định | Thành tiền quy đổi (VNĐ) | Ghi chú |
+|---|---:|---:|---:|---|
+| Chi phí nhân công cơ sở (Baseline `E`) | 346.00 | 60.000 VNĐ/h | **20.760.000 VNĐ** | Giá trị quy đổi giả định (không phải tiền mặt chi trả) |
+| Quỹ dự phòng rủi ro (`15%`) | 51.90 | 60.000 VNĐ/h | **3.114.000 VNĐ** | Tách riêng theo Contingency Reserve 15% |
+| **Tổng dự toán nhân công quy đổi** | **397.90** | — | **23.874.000 VNĐ** | Phục vụ đối chiếu quy mô dự toán CNTT |
+
+- **Chi phí tiền mặt thực chi (Out-of-Pocket):** Vẫn giữ nguyên **`0 VNĐ`** theo ràng buộc ngân sách.
+- **Kịch bản Fallback:** Khi demo hoặc gặp giới hạn Free Tier (Google Colab / mạng), hệ thống chạy **cục bộ hoàn toàn trên CPU** với mô hình Scikit-learn đóng gói sẵn và FastAPI local.
 
 ## 7. Việc cần xác nhận trước khi đồng bộ GitHub Project
 

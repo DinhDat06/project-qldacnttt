@@ -43,12 +43,12 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 | 1.3.1 | [#8](https://github.com/DinhDat06/project-qldacnttt/issues/8) | Lập lịch 8 tuần (4 mốc), phân bổ 38 gói WBS & rà phụ thuộc trên GitHub Project. | `DinhDat06` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
 | 1.3.2 | [#9](https://github.com/DinhDat06/project-qldacnttt/issues/9) | Lập Risk Register (6–8 rủi ro kỹ thuật/dữ liệu/tiến độ, ma trận tác động & ứng phó). | `glitchez1761` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
 | 1.3.3 | [#10](https://github.com/DinhDat06/project-qldacnttt/issues/10) | 8 buổi họp tuần (1h/tuần), ghi biên bản/Change Log và 4 lần báo cáo GVHD. | `DinhDat06` | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | **Cao** |
-| 2.1.1 | [#11](https://github.com/DinhDat06/project-qldacnttt/issues/11) | Khảo sát bài toán, hạn chế phương pháp hiện có và tổng hợp nguồn học thuật. | `SonKhuat080706` | 8 | 12 | 18 | 12.33 | 1.67 |
-| 2.1.2 | [#12](https://github.com/DinhDat06/project-qldacnttt/issues/12) | So sánh mô hình theo dữ liệu, đặc trưng, phần cứng và khả năng triển khai. | `DinhDat06` | 6 | 8 | 14 | 8.67 | 1.33 |
-| 2.2.1 | [#13](https://github.com/DinhDat06/project-qldacnttt/issues/13) | Đặc tả tiếp nhận URL, dự đoán và luồng xử lý đầu vào/lỗi. | `SonKhuat080706` | 6 | 8 | 12 | 8.33 | 1.00 |
-| 2.2.2 | [#14](https://github.com/DinhDat06/project-qldacnttt/issues/14) | NFR, ngưỡng đo lường, timeout và giới hạn an toàn/quyền riêng tư. | `SonKhuat080706` | 6 | 8 | 12 | 8.33 | 1.00 |
-| 2.3.1 | [#15](https://github.com/DinhDat06/project-qldacnttt/issues/15) | Sơ đồ kiến trúc cùng ranh giới/trách nhiệm các thành phần UI, API, feature, model. | `SonKhuat080706` | 6 | 8 | 14 | 8.67 | 1.33 |
-| 2.3.2 | [#16](https://github.com/DinhDat06/project-qldacnttt/issues/16) | Hợp đồng dữ liệu/API, response, lỗi và fallback; effort là đánh giá sơ bộ, không đổi 4 ngày lịch thành giờ. | `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 |
+| 2.1.1 | [#11](https://github.com/DinhDat06/project-qldacnttt/issues/11) | Khảo sát bài toán Phishing và hạn chế phương pháp hiện có (đọc sâu 2 bài báo gốc `1701.07179`, `2205.07411`, 1 tài liệu tổng quan có trích dẫn, 2 vòng rà soát). | `SonKhuat080706` | 8 | 12 | 18 | 12.33 | 1.67 | 2.78 | Trung bình |
+| 2.1.2 | [#12](https://github.com/DinhDat06/project-qldacnttt/issues/12) | So sánh 4 mô hình ứng viên (Random Forest, XGBoost, LightGBM, Neural Network) theo 3 tiêu chí dữ liệu/phần cứng/thời gian (1 bảng so sánh, 1 đề xuất, 1 lần duyệt). | `DinhDat06` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
+| 2.2.1 | [#13](https://github.com/DinhDat06/project-qldacnttt/issues/13) | Đặc tả yêu cầu chức năng phủ 4 AC (AC04, AC05, AC06, AC08), 4 dạng URL lỗi (rỗng/thiếu giao thức/sai định dạng/ký tự lạ) và 1 luồng fallback (2 vòng duyệt). | `SonKhuat080706` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
+| 2.2.2 | [#14](https://github.com/DinhDat06/project-qldacnttt/issues/14) | Danh mục NFR: 4 nhóm chỉ số đo được (Accuracy, F1, FPR, thời gian phản hồi), timeout và 4 nguyên tắc an toàn/quyền riêng tư (1 vòng duyệt với QA). | `SonKhuat080706` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
+| 2.3.1 | [#15](https://github.com/DinhDat06/project-qldacnttt/issues/15) | 1 sơ đồ kiến trúc Mermaid và bảng ranh giới 6 thành phần (Web UI, FastAPI, validator, feature, passive fetch, model) trong tài liệu `05`, 2 vòng rà soát. | `SonKhuat080706` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
+| 2.3.2 | [#16](https://github.com/DinhDat06/project-qldacnttt/issues/16) | Hợp đồng 1 endpoint `POST /api/v1/predictions` (8 trường response, 6 tình huống lỗi/fallback) và 1 sơ đồ sequence; M là đánh giá sơ bộ, không đổi 4 ngày lịch thành giờ. | `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
 | 3.1.1 | [#17](https://github.com/DinhDat06/project-qldacnttt/issues/17) | Khảo sát nguồn, nhãn, điều khoản và ghi xuất xứ; M=8 giờ theo Issue. | `SonKhuat080706` | 6 | 8 | 14 | 8.67 | 1.33 |
 | 3.1.2 | [#18](https://github.com/DinhDat06/project-qldacnttt/issues/18) | Làm sạch, loại trùng, xử lý mất cân bằng và chia train/validation/test độc lập; M=8 giờ theo Issue. | `glitchez1761` | 6 | 8 | 16 | 9.00 | 1.67 |
 | 3.2.1 | [#19](https://github.com/DinhDat06/project-qldacnttt/issues/19) | Đặc trưng lexical/domain/host và kiểm tra tính nhất quán; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
@@ -60,7 +60,7 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 | 4.1.2 | [#25](https://github.com/DinhDat06/project-qldacnttt/issues/25) | Cấu trúc mã nguồn trong thư mục nhóm, .gitignore và hướng dẫn Git; M sơ bộ. | `glitchez1761` | 3 | 4 | 8 | 4.50 | 0.83 |
 | 4.2.1 | [#26](https://github.com/DinhDat06/project-qldacnttt/issues/26) | Kiểm tra URL rỗng/sai/thiếu scheme, gọi feature extractor và xử lý lỗi; M sơ bộ. | `DinhDat06` | 6 | 10 | 16 | 10.33 | 1.67 |
 | 4.2.2 | [#27](https://github.com/DinhDat06/project-qldacnttt/issues/27) | Adapter nạp model, endpoint/giao diện gọi, response và lỗi; M=12 giờ theo Issue. | `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
-| 4.3.1 | [#28](https://github.com/DinhDat06/project-qldacnttt/issues/28) | Demo web hoặc kịch bản API/CLI theo phương án nhóm; M=12 giờ theo Issue. | `SonKhuat080706` | 8 | 12 | 20 | 12.67 | 2.00 |
+| 4.3.1 | [#28](https://github.com/DinhDat06/project-qldacnttt/issues/28) | Demo 1 màn hình nhập URL, gọi 1 endpoint dự đoán, hiển thị 3 trạng thái kết quả và thông báo lỗi; thay bằng API/CLI nếu Web UI trễ. M=12 giờ theo Issue; P=20 do công nghệ UI chưa chốt. | `SonKhuat080706` | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | **Cao** |
 | 4.3.2 | [#29](https://github.com/DinhDat06/project-qldacnttt/issues/29) | Tích hợp đầu-cuối URL → xử lý → dự đoán → hiển thị và xử lý lỗi; M=8 giờ theo Issue. | `glitchez1761` | 6 | 8 | 16 | 9.00 | 1.67 |
 | 5.1.1 | [#30](https://github.com/DinhDat06/project-qldacnttt/issues/30) | Kế hoạch kiểm thử và ma trận đối chiếu AC01–AC09; M=8 giờ theo Issue. | `DinhDat06` | 6 | 8 | 12 | 8.33 | 1.00 |
 | 5.1.2 | [#31](https://github.com/DinhDat06/project-qldacnttt/issues/31) | Ca Phishing/Legitimate, URL lỗi/rỗng và website không truy cập; M=8 giờ theo Issue. | `SonKhuat080706`, `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 |
@@ -99,6 +99,21 @@ Tổng E được tính từ O/M/P chưa làm tròn của từng gói rồi mớ
 | 6.1 Tài liệu và hướng dẫn | 2 | 10 | 14 | 24 | 15.00 | 1.67 |
 | 6.2 Trình diễn và bàn giao | 2 | 12 | 16 | 26 | 17.00 | 1.67 |
 | **Tổng trước dự phòng** | **38** | **228** | **325** | **548** | **346.00** | **9.22** |
+
+### Khoảng tin cậy thống kê và đối chiếu Available Hours
+
+Đầu vào: `E tổng = 346.00 giờ`; `V tổng = 85.00 giờ²` (cộng V chưa làm tròn của 38 gói); `σ tổng = sqrt(85.00) = 9.22 giờ`; `Available Hours = 4 × 96 = 384 giờ` theo [mục 4 của file 01](./01_co_cau_va_nang_luc_nguon_luc.md).
+
+| Mức tin cậy | Khoảng | Biên độ (giờ) | Cận dưới (giờ) | Cận trên (giờ) | Giờ còn lại so với 384 | Cận trên / 384 | Đối chiếu |
+|---|---|---:|---:|---:|---:|---:|---|
+| 68.26% | E ± 1σ | ±9.22 | 336.78 | 355.22 | 28.78 | 92.51% | Đạt (cận trên < 384) |
+| 95.45% | E ± 2σ | ±18.44 | 327.56 | 364.44 | 19.56 | 94.91% | Đạt (cận trên < 384) |
+| 99.73% | E ± 3σ | ±27.66 | 318.34 | 373.66 | 10.34 | 97.31% | Đạt (cận trên < 384) |
+
+- **Effort 38 gói WBS nằm trong quỹ giờ ở cả ba mức.** Quỹ 384 giờ cao hơn E tổng `38.00 giờ`, tương đương `4.12σ`.
+- **Khi cộng thêm 26 giờ đào tạo/Pair Work** (file 01, mục 3.2, chưa nằm trong E), cận trên là `381.22` / `390.44` / `399.66` giờ: chỉ mức 68.26% còn trong quỹ; mức 95.45% và 99.73% vượt lần lượt `6.44` và `15.66` giờ.
+- **Nếu dùng hết dự phòng 15%**, tổng kế hoạch `397.90 giờ` vượt quỹ `13.90 giờ`; khi đó cần giãn Target Date hoặc điều chỉnh phạm vi qua Change Request.
+- **Giới hạn:** các khoảng trên giả định tổng effort xấp xỉ phân phối chuẩn và các gói độc lập. O/M/P là đánh giá chuyên gia, 384 giờ là capacity giả định; nếu các gói trễ cùng nguyên nhân, độ bất định thực tế sẽ lớn hơn.
 
 ### Dự phòng
 

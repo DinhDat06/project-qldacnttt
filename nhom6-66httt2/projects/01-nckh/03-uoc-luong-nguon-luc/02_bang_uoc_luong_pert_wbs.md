@@ -38,7 +38,7 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 | 1.1.2 | [#3](https://github.com/DinhDat06/project-qldacnttt/issues/3) | Soạn `01_tong_quan_va_muc_tieu.md` (6 mục, bảng SMART, 2 vòng rà soát đồng bộ). | `DinhDat06` | 3 | 5 | 8 | 5.17 | 0.83 | 0.69 | Thấp |
 | 1.1.3 | [#5](https://github.com/DinhDat06/project-qldacnttt/issues/5) | Phân tích 4 nhóm Stakeholders, mức ảnh hưởng & cơ chế phối hợp (1 bảng, 1 lần duyệt). | `DinhDat06` | 2 | 3 | 5 | 3.17 | 0.50 | 0.25 | Thấp |
 | 1.2.1 | [#2](https://github.com/DinhDat06/project-qldacnttt/issues/2) | Soạn `02_tuyen_bo_pham_vi.md` (6 deliverables, 4 nhóm AC, 5 In/Out-of-Scope, 2 vòng duyệt). | `SonKhuat080706` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
-| 1.2.2 | [#6](https://github.com/DinhDat06/project-qldacnttt/issues/6) | Xây dựng cây WBS 3 cấp & Từ điển WBS cho 38 gói cấp 3 (2 vòng kiểm tra chéo). | `minhhihi01` | 8 | 12 | 18 | 12.33 | 1.67 | 2.79 | Trung bình |
+| 1.2.2 | [#6](https://github.com/DinhDat06/project-qldacnttt/issues/6) | Xây dựng cây WBS 3 cấp & Từ điển WBS cho 38 gói cấp 3 (2 vòng kiểm tra chéo). | `minhhihi01` | 8 | 12 | 18 | 12.33 | 1.67 | 2.78 | Trung bình |
 | 1.2.3 | [#7](https://github.com/DinhDat06/project-qldacnttt/issues/7) | Lập ma trận RACI 38 gói WBS + quy trình Change Request (5 bước, 2 vòng duyệt). | `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
 | 1.3.1 | [#8](https://github.com/DinhDat06/project-qldacnttt/issues/8) | Lập lịch 8 tuần (4 mốc), phân bổ 38 gói WBS & rà phụ thuộc trên GitHub Project. | `DinhDat06` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
 | 1.3.2 | [#9](https://github.com/DinhDat06/project-qldacnttt/issues/9) | Lập Risk Register (6–8 rủi ro kỹ thuật/dữ liệu/tiến độ, ma trận tác động & ứng phó). | `glitchez1761` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
@@ -69,8 +69,8 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 | 5.3.1 | [#34](https://github.com/DinhDat06/project-qldacnttt/issues/34) | Ghi nhận/ưu tiên lỗi, sửa và chạy lại ca bị ảnh hưởng; M=12 giờ theo Issue. | `glitchez1761`, `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 |
 | 5.3.2 | [#35](https://github.com/DinhDat06/project-qldacnttt/issues/35) | Tổng hợp báo cáo kiểm thử và bằng chứng; M=8 giờ theo Issue. | `glitchez1761` | 6 | 8 | 14 | 8.67 | 1.33 |
 | 6.1.1 | [#39](https://github.com/DinhDat06/project-qldacnttt/issues/39) | Tổng hợp báo cáo tổng kết / README (15–20 trang, đối chiếu số liệu D06, 2 vòng rà soát). | `DinhDat06` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
-| 6.1.2 | [#36](https://github.com/DinhDat06/project-qldacnttt/issues/36) | Tài liệu cài đặt & sử dụng D07 (Python ≥ 3.10, FastAPI, Web UI) + 1 lượt chạy thử độc lập. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.77 | Trung bình |
-| 6.2.1 | [#37](https://github.com/DinhDat06/project-qldacnttt/issues/37) | Bộ slide 12–15 trang và kịch bản demo end-to-end 3–5 phút (kèm phương án dự phòng). | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.77 | Trung bình |
+| 6.1.2 | [#36](https://github.com/DinhDat06/project-qldacnttt/issues/36) | Tài liệu cài đặt & sử dụng D07 (Python ≥ 3.10, FastAPI, Web UI) + 1 lượt chạy thử độc lập. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
+| 6.2.1 | [#37](https://github.com/DinhDat06/project-qldacnttt/issues/37) | Bộ slide 12–15 trang và kịch bản demo end-to-end 3–5 phút (kèm phương án dự phòng). | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
 | 6.2.2 | [#38](https://github.com/DinhDat06/project-qldacnttt/issues/38) | Rà 7/7 tiêu chí checklist `README.md`, kiểm tra D01–D07 và mở Pull Request nộp GVHD. | `DinhDat06`, `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
 
 ## 4. Tổng hợp Bottom-Up

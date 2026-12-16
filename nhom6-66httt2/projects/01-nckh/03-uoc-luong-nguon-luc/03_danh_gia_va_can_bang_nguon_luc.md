@@ -15,17 +15,17 @@
 Demand dưới đây phân bổ E theo phân công trước Resource Smoothing. Với gói có nhiều người phụ trách, E của gói được chia đều giữa các tên để không đếm trùng tổng effort. Đây là cách phân bổ phân tích; E là effort toàn gói, không phải estimate đã nhập trên Project.
 
 | Thành viên | Vai trò | Available Hours | E được giao trước cân bằng | Utilization | Trạng thái |
-|---|---|---:|---:|---:|---|
+| --- | --- | ---: | ---: | ---: | --- |
 | Nguyễn Đình Đạt (`DinhDat06`) | PM | 96 | 63.33 | 65.97% | Tối ưu |
 | Khuất Duy Sơn (`SonKhuat080706`) | BA | 96 | 70.16 | 73.08% | Tối ưu |
 | Chu Văn Minh (`minhhihi01`) | Dev/AI | 96 | 178.67 | 186.11% | **Quá tải** |
 | Đỗ Mạnh Hùng (`glitchez1761`) | QA/PMO | 96 | 33.83 | 35.24% | Dư tải |
-| **Tổng nhóm** |  | **384** | **345.99\*** | **90.10%\*** | **Cần cân bằng tải (Minh > 100%)** |
+| **Tổng nhóm** | | **384** | **345.99\*** | **90.10%\*** | **Cần cân bằng tải (Minh > 100%)** |
 
 `Utilization = E được giao / Available Hours × 100%`. Mức `35.24%` thuộc Dư tải (`< 60%`); `65.97%` và `73.08%` thuộc Tối ưu (`60%–85%`); `186.11%` thuộc Quá tải (`> 100%`). Tổng từng người có thể lệch `0.01 giờ` so với `346.00` do cộng các E đã làm tròn hai chữ số trong bảng PERT.
 
 | Kiểm tra giới hạn | Kết quả |
-|---|---:|
+| --- | ---: |
 | Capacity nhóm trong 8 tuần (`16 giờ/tuần/người`) | 384.00 giờ |
 | Demand E trước dự phòng | 346.00 giờ |
 | Chênh lệch capacity trước dự phòng | **+38.00 giờ (Đủ tải)** |
@@ -49,12 +49,12 @@ Demand dưới đây phân bổ E theo phân công trước Resource Smoothing. 
 Phân công trước đây khớp với PERT trước khi thay đổi; phân công “sau” là kế hoạch tính toán. E của các gói có nhiều người phụ trách được chia đều giữa assignees để tổng E không bị đếm trùng. Đây là giả định phân bổ cần nhóm duyệt.
 
 | Thành viên | Vai trò | Available Hours | E trước (giờ) | Utilization trước | **E sau cân bằng (giờ)** | **Utilization sau** | Trạng thái sau |
-|---|---|---:|---:|---:|---:|---:|---|
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | Nguyễn Đình Đạt (`DinhDat06`) | PM | 96 | 63.33 | 65.97% | **82.33** | **85.76%** | Cận biên (Đạt ≤ 100%) |
 | Khuất Duy Sơn (`SonKhuat080706`) | BA | 96 | 70.16 | 73.08% | **87.50** | **91.15%** | Cận biên (Đạt ≤ 100%) |
 | Chu Văn Minh (`minhhihi01`) | Dev/AI | 96 | 178.67 | 186.11% | **92.00** | **95.83%** | Cận biên (Đạt ≤ 100%) |
 | Đỗ Mạnh Hùng (`glitchez1761`) | QA/PMO | 96 | 33.83 | 35.24% | **84.16** | **87.67%** | Cận biên (Đạt ≤ 100%) |
-| **Tổng nhóm** |  | **384** | **345.99\*** | **90.10%\*** | **345.99\*** | **90.10%\*** | **Kế hoạch đề xuất; cần duyệt và đồng bộ** |
+| **Tổng nhóm** | | **384** | **345.99\*** | **90.10%\*** | **345.99\*** | **90.10%\*** | **Kế hoạch đề xuất; cần duyệt và đồng bộ** |
 
 > **Kết quả tính toán:** Với E baseline chưa gồm dự phòng, không thành viên nào vượt 100%; mức cao nhất `95.83%`, thấp nhất `85.76%`, chênh lệch **10.07 điểm phần trăm** (đạt khuyến nghị `≤ 20` điểm). Đây chưa phải xác nhận phân công thực tế vì RACI và Project assignees còn phải đồng bộ.
 
@@ -63,7 +63,7 @@ Phân công trước đây khớp với PERT trước khi thay đổi; phân cô
 ## 4. Skill Gap, SPOF và phương án dự phòng
 
 | WBS / năng lực trọng yếu | Bằng chứng kỹ năng hiện có | Skill Gap / SPOF cần quản lý | Phương án dự phòng |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 2.1.2, 4.2.1: lựa chọn thuật toán và xử lý URL | Đạt được chấm 2 ở Python/ML và hệ thống; Minh được chấm 4 ở các lĩnh vực này. | Skill gap nếu Đạt thực hiện độc lập phần kỹ thuật. | Pair Work Đạt–Minh; rà soát cách chạy và tiêu chí kỹ thuật trước khi nhận hoàn toàn. |
 | 2.3.1, 3.1.1: kiến trúc và thu thập dữ liệu | Sơn được chấm 2 về hệ thống, 3 về dữ liệu; Minh được chấm 4 ở hệ thống/dữ liệu. | Cần hỗ trợ ở thiết kế kiến trúc; dữ liệu vẫn phụ thuộc license/nguồn hợp pháp. | Pair review Sơn–Minh cho kiến trúc; Sơn xác minh nguồn/giấy phép cùng QA trước thu thập. |
 | 2.3.2, 3.1.2, 3.3.3, 4.1.1, 4.3.2: thiết kế, dữ liệu, đánh giá ML, môi trường và tích hợp | Hùng được chấm 2 về hệ thống, dữ liệu và Python/ML; Minh được chấm 4 ở các kỹ năng kỹ thuật liên quan. | Phân công đề xuất hiện giao các gói kỹ thuật cho thành viên có điểm sơ bộ thấp hơn yêu cầu; nếu không có Pair Work, đây là skill gap. Minh vẫn là SPOF cho huấn luyện/so sánh mô hình `3.3.1–3.3.2` và API `4.2.2`. | Pair Work Hùng–Minh theo từng WBS; hướng dẫn chạy, review chéo, backup thực hiện lại pipeline/API trước nghiệm thu. |
@@ -76,7 +76,7 @@ Phân công trước đây khớp với PERT trước khi thay đổi; phân cô
 ## 5. Đánh giá tính khả thi
 
 | Hạng mục cần đánh giá | Kết luận hiện tại | Minh chứng và điều kiện |
-|---|---|---|
+| --- | --- | --- |
 | Nguồn dataset, quyền tải và giấy phép | **Chưa đủ minh chứng để kết luận.** | Tài liệu phạm vi liệt kê các nguồn dự kiến và mục tiêu tối thiểu 10.000 mẫu; chưa ghi dataset/phiên bản đã chọn, số mẫu tải được hay giấy phép cụ thể. Chỉ xác nhận khả thi sau khi lưu URL nguồn, ngày truy cập, điều khoản và số mẫu có nhãn. |
 | Số mẫu có nhãn và công sức chuẩn bị | **Chưa xác nhận.** | Đối chiếu kết quả WBS 3.1.1–3.1.2/Issue #17–#18; repository chưa có bằng chứng về số mẫu thực thu thập, tỷ lệ nhãn, trùng lặp hoặc khối lượng làm sạch hoàn tất. |
 | Máy tính, RAM/GPU/VRAM và huấn luyện | **Khả thi có điều kiện, chưa xác minh.** | Chưa có cấu hình máy của thành viên hay log benchmark. Ưu tiên chạy thử pipeline Scikit-learn trên CPU; Colab/Kaggle miễn phí chỉ là dự phòng đến khi xác minh quota, thời lượng và VRAM. |

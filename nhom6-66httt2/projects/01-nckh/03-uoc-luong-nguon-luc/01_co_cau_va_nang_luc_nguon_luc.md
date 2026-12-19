@@ -8,14 +8,14 @@
 - **Thành viên:** lấy theo `danhsachnhom.md`. Tên “Chu Minh” được chuẩn hóa thành **Chu Văn Minh** theo hồ sơ nhóm.
 - **Căn cứ:** hồ sơ thành viên, tuyên bố phạm vi, WBS, RACI và tài liệu cấu hình GitHub Project của Task 01/02.
 
-> **Trạng thái số liệu:** Vai trò và phạm vi dự án được lấy từ hồ sơ. Mức 16 giờ rảnh/tuần/người do nhóm thống nhất tạm thời (xem C09 trong file 04); chưa có thời khóa biểu, lịch thi, cấu hình thiết bị, tài khoản Cloud hay kết quả tự chấm kỹ năng để đối chứng. Vì vậy, bảng giờ dưới đây là **giả định lập kế hoạch đồng đều**, còn Skill Matrix là **đánh giá sơ bộ theo vai trò được giao**, không phải kết quả kiểm tra hoặc xác nhận năng lực cá nhân. Cần các thành viên rà soát trước khi dùng làm baseline chính thức.
+> **Trạng thái số liệu:** Vai trò và phạm vi dự án được lấy từ hồ sơ. Mức 16 giờ rảnh/tuần/người do nhóm thống nhất tạm thời (xem C09 trong file 04); phần diễn giải giờ theo tuần (mục 4.1) và cấu hình máy (mục 5.1) là **số liệu giả định phục vụ bài thực hành**, không phải thời khóa biểu hay kết quả kiểm kê thực tế. Bảng giờ dưới đây là **giả định lập kế hoạch đồng đều**, còn Skill Matrix là **đánh giá sơ bộ theo vai trò được giao**, không phải kết quả kiểm tra hoặc xác nhận năng lực cá nhân. Cần các thành viên rà soát trước khi dùng làm baseline chính thức.
 
 ## 2. RBS — Cấu trúc phân rã nguồn lực
 
 | Mã RBS | Nhóm nguồn lực | Nguồn lực cần cho dự án | Đơn vị / cách theo dõi | Trạng thái và lưu ý |
 |---|---|---|---|---|
 | 1 | **Nhân lực** | 4 thành viên: PM (Nguyễn Đình Đạt), BA (Khuất Duy Sơn), Dev/AI (Chu Văn Minh), QA/PMO (Đỗ Mạnh Hùng). Cả nhóm phối hợp họp, rà soát và tích hợp; phân công chi tiết theo WBS/RACI. | Person-hours theo WBS và từng thành viên. | Danh tính, vai trò có trong hồ sơ; phân bổ giờ khả dụng bên dưới là giả định đều nhau. |
-| 2 | **Hạ tầng tính toán & thiết bị** | Máy tính cá nhân để soạn tài liệu, lập trình, xử lý dữ liệu và chạy thử; GPU/CPU máy cá nhân nếu phù hợp; Colab miễn phí dự phòng cho notebook/huấn luyện; Kaggle có thể dùng làm nguồn dữ liệu công khai. | CPU/RAM/GPU và dung lượng máy; giờ GPU; dung lượng dữ liệu (GB); tài khoản/nền tảng. | Chưa có cấu hình máy của thành viên và chưa xác nhận quyền truy cập/tài nguyên Cloud. Không giả định có GPU rời, VPS, database hosting hay thiết bị thu thập riêng. |
+| 2 | **Hạ tầng tính toán & thiết bị** | Máy tính cá nhân để soạn tài liệu, lập trình, xử lý dữ liệu và chạy thử; GPU/CPU máy cá nhân nếu phù hợp; Colab miễn phí dự phòng cho notebook/huấn luyện; Kaggle có thể dùng làm nguồn dữ liệu công khai. | CPU/RAM/GPU và dung lượng máy; giờ GPU; dung lượng dữ liệu (GB); tài khoản/nền tảng. | Cấu hình máy dùng mức giả định tại mục 5.1; chưa xác nhận quyền truy cập/tài nguyên Cloud. Không giả định có GPU rời, VPS, database hosting hay thiết bị thu thập riêng. |
 | 3 | **Phần mềm, API & dữ liệu** | GitHub repository/Project #3; công cụ tài liệu và sơ đồ; Python và thư viện xử lý dữ liệu/ML; FastAPI; Web UI theo phạm vi; các nguồn URL Phishing/Legitimate công khai. | Tài khoản; phiên bản/phạm vi sử dụng; số mẫu và dung lượng dataset; API/token nếu phát sinh. | Hồ sơ nêu GitHub, Markdown, VS Code, Excel, Draw.io/Mermaid; Python ≥ 3.10, Scikit-learn/PyTorch, Pandas, BeautifulSoup, FastAPI và HTML/CSS/JS hoặc React/Next.js. Chưa xác nhận cài đặt thực tế, lựa chọn frontend/model cuối cùng hoặc API trả phí. |
 | 4 | **Ngân sách & dự phòng** | Chi phí trực tiếp Cloud/API/hosting/tên miền/khảo sát/in ấn; giá trị quy đổi nhân công nếu nhóm và giảng viên thống nhất; dự phòng rủi ro. | VNĐ; cập nhật khi có khoản chi hoặc thay đổi phạm vi được duyệt. | Ràng buộc Task 01 là **chi phí tiền mặt 0 VNĐ**, dùng phần mềm mã nguồn mở và hạ tầng miễn phí. Dự phòng được lập 15% chi phí trực tiếp cơ sở; với cơ sở hiện tại bằng 0 VNĐ thì dự phòng tính ra 0 VNĐ, không phải nguồn tiền đã được cấp. Nhân công quy đổi theo đơn giá giả định 60.000 VNĐ/giờ tại mục 6 của file 02, chỉ để tham khảo, không phải tiền chi ra. |
 
@@ -45,7 +45,7 @@ Phân công theo vai trò không thay thế bảng effort theo từng gói WBS c
 | 3.1 | GitHub repository + Project #3 | Nhánh, Issues, custom fields | Toàn bộ | PM |
 | 3.2 | Python ≥ 3.10, Pandas, Scikit-learn, (PyTorch tùy chọn), BeautifulSoup, FastAPI | Phiên bản ghim trong `requirements.txt` | 3.x, 4.x | Dev/AI; QA kiểm tra tái tạo |
 | 3.3 | Node.js ≥ 18.x / HTML-CSS-JS (nếu làm Web UI) | Phiên bản, `package.json` | 4.3.1 | BA |
-| 3.4 | Dataset URL công khai (PhishTank, OpenPhish, Tranco, Kaggle) | Nguồn, ngày tải, giấy phép, số mẫu, dung lượng | 3.1.x, 3.2.x | BA; QA kiểm tra giấy phép |
+| 3.4 | Dataset URL công khai (PhiUSIIL – UCI, PhishTank, OpenPhish, Tranco, Kaggle) | Nguồn, ngày tải, giấy phép, số mẫu, dung lượng | 3.1.x, 3.2.x | BA; QA kiểm tra giấy phép |
 | 3.5 | VS Code, Markdown, Excel, Draw.io/Mermaid | Tài khoản/phiên bản | 1.x, 2.x, 6.x | Từng thành viên |
 | 4.1 | Ngân sách tiền mặt | VNĐ (baseline 0 VNĐ) | Toàn bộ | PM |
 | 4.2 | Contingency Reserve (effort) | 15% × ΣE = 51.90 giờ | Dùng cho rủi ro, đào tạo/Pair Work | PM |
@@ -139,13 +139,24 @@ Do chưa có lịch học/thi và lịch bận cá nhân theo từng người, n
 
 | Thành viên | Vai trò | Giờ rảnh/tuần | Focus Factor | Số tuần | Giờ trước Focus Factor | Available Hours | Căn cứ giờ rảnh |
 |---|---|---:|---:|---:|---:|---:|---|
-| Nguyễn Đình Đạt | PM | 16 | 0.75 | 8 | 128 | 96 | Đã trừ lịch học/thi theo thống nhất nhóm; chờ xác nhận thời khóa biểu |
-| Khuất Duy Sơn | BA | 16 | 0.75 | 8 | 128 | 96 | Đã trừ lịch học/thi theo thống nhất nhóm; chờ xác nhận thời khóa biểu |
-| Chu Văn Minh | Dev/AI | 16 | 0.75 | 8 | 128 | 96 | Đã trừ lịch học/thi theo thống nhất nhóm; chờ xác nhận thời khóa biểu |
-| Đỗ Mạnh Hùng | QA/PMO | 16 | 0.75 | 8 | 128 | 96 | Đã trừ lịch học/thi theo thống nhất nhóm; chờ xác nhận thời khóa biểu |
+| Nguyễn Đình Đạt | PM | 16 | 0.75 | 8 | 128 | 96 | Giả định; diễn giải ở bảng dưới |
+| Khuất Duy Sơn | BA | 16 | 0.75 | 8 | 128 | 96 | Giả định; diễn giải ở bảng dưới |
+| Chu Văn Minh | Dev/AI | 16 | 0.75 | 8 | 128 | 96 | Giả định; diễn giải ở bảng dưới |
+| Đỗ Mạnh Hùng | QA/PMO | 16 | 0.75 | 8 | 128 | 96 | Giả định; diễn giải ở bảng dưới |
 | **Tổng nhóm** |  | **64** | **0.75** | **8** | **512** | **384** |  |
 
 Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 16 × 0.75 × 8 = 96 giờ`. Số liệu này khớp với capacity dùng trong [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md).
+
+**Diễn giải giờ rảnh/tuần (giả định, bình quân 8 tuần):**
+
+| Thành viên | Quỹ giờ học tập và làm việc/tuần | Trừ lịch học trên lớp | Trừ tự học và ôn thi môn khác | Trừ việc cá nhân | Giờ rảnh cho dự án/tuần |
+|---|---:|---:|---:|---:|---:|
+| Nguyễn Đình Đạt | 54 | 20 | 10 | 8 | **16** |
+| Khuất Duy Sơn | 52 | 20 | 10 | 6 | **16** |
+| Chu Văn Minh | 56 | 22 | 10 | 8 | **16** |
+| Đỗ Mạnh Hùng | 52 | 18 | 10 | 8 | **16** |
+
+Cách tính: `Giờ rảnh = Quỹ giờ − Lịch học − Tự học/ôn thi − Việc cá nhân`. Giờ ôn thi được dàn đều ra 8 tuần; tuần thi thực tế có thể ít giờ hơn mức 16 giờ và cần bù ở tuần khác.
 
 ### 4.2. Đối chiếu Capacity – Demand tổng nhóm
 
@@ -167,10 +178,21 @@ Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 
 
 | Tài nguyên | Nhu cầu dự kiến | Hiện trạng xác minh | Phương án dự phòng |
 |---|---|---|---|
-| Máy cá nhân của 4 thành viên | Chạy IDE, Python, xử lý CSV và kiểm thử API/Web ở quy mô prototype. | Chưa thu thập CPU, RAM, GPU, hệ điều hành hoặc dung lượng trống; không thể kết luận cấu hình có đáp ứng huấn luyện hay không. | Dùng mô hình ML nhẹ và xử lý theo batch; đánh giá dữ liệu/mô hình trên máy trước khi chọn phương án GPU. |
+| Máy cá nhân của 4 thành viên | Chạy IDE, Python, xử lý CSV và kiểm thử API/Web ở quy mô prototype. | Dùng cấu hình giả định ở bảng dưới; cần chạy thử pipeline để xác nhận đủ cho huấn luyện. | Dùng mô hình ML nhẹ và xử lý theo batch; đánh giá dữ liệu/mô hình trên máy trước khi chọn phương án GPU. |
 | Google Colab | Có thể dùng notebook và GPU miễn phí khi tác vụ cần tăng tốc. | Hồ sơ dự án cho phép dùng hạ tầng miễn phí; tài khoản, hạn mức và GPU hiện có chưa được xác minh. Không cam kết loại GPU hoặc thời lượng runtime. | CPU máy cá nhân hoặc mô hình nhẹ; giảm batch/độ phức tạp. |
 | Kaggle | Có thể khai thác dataset công khai; compute chỉ dùng nếu thành viên xác nhận quyền truy cập và hạn mức hiện hành. | Chưa xác nhận tài khoản hoặc quota compute. | Tải dataset công khai phù hợp về môi trường được phép sử dụng; tuân thủ điều khoản nguồn. |
 | VPS/hosting/database/thiết bị đo riêng | Không bắt buộc cho prototype theo phạm vi hiện tại. | Chưa có thông tin về tài nguyên sẵn dùng. | Demo cục bộ/hosting miễn phí nếu cần và nếu phù hợp chính sách; không mua dịch vụ khi chưa có phê duyệt thay đổi ngân sách. |
+
+**Cấu hình máy giả định (không phải kết quả kiểm kê):**
+
+| Thành viên | CPU | RAM | GPU/VRAM | Dung lượng trống | Hệ điều hành | Việc dự kiến chạy trên máy |
+|---|---|---:|---|---:|---|---|
+| Nguyễn Đình Đạt | 4 nhân / 8 luồng | 8 GB | Tích hợp, không có VRAM riêng | 80 GB | Windows 11 | Tài liệu, xử lý đầu vào URL (4.2.1) |
+| Khuất Duy Sơn | 4 nhân / 8 luồng | 8 GB | Tích hợp, không có VRAM riêng | 80 GB | Windows 11 | Tài liệu, thu thập dữ liệu (3.1.1), giao diện (4.3.1) |
+| Chu Văn Minh | 6 nhân / 12 luồng | 16 GB | Tích hợp, không có VRAM riêng | 120 GB | Windows 11 | Trích xuất đặc trưng, huấn luyện trên CPU (3.2–3.3), API (4.2.2) |
+| Đỗ Mạnh Hùng | 4 nhân / 8 luồng | 8 GB | Tích hợp, không có VRAM riêng | 80 GB | Windows 11 | Làm sạch dữ liệu (3.1.2), tích hợp, kiểm thử (4.3.2, 5.x) |
+
+Với giả định này, nhóm ưu tiên mô hình Scikit-learn chạy CPU và giao phần huấn luyện cho máy 16 GB RAM. Nếu thử PyTorch thì dùng Colab/Kaggle.
 
 ### 5.2. Phần mềm, API và dữ liệu
 
@@ -180,7 +202,7 @@ Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 
 | Soạn thảo/thiết kế | VS Code, Markdown, Excel, Draw.io/Mermaid. | Được liệt kê là công cụ dự kiến trong `danhsachnhom.md`; chưa kiểm kê cài đặt theo từng máy. |
 | Môi trường và thư viện | Python ≥ 3.10; Scikit-learn và/hoặc PyTorch; Pandas; BeautifulSoup; FastAPI; Node.js ≥ 18.x nếu chọn UI cần Node; HTML/CSS/JS hoặc React/Next.js. | Là lựa chọn theo hồ sơ phạm vi, chưa xác nhận tất cả đã cài hoặc chốt framework/model. Ưu tiên thư viện mã nguồn mở, ghim phiên bản trong môi trường dự án sau khi lựa chọn. |
 | API bên thứ ba | Không có API trả phí được yêu cầu trong baseline hiện tại. | Chưa có tài khoản, token, quota hay chi phí API được xác nhận. Không đưa API trả phí vào thiết kế nếu chưa có phê duyệt ngân sách và phương án thay thế. |
-| Dữ liệu | PhishTank, OpenPhish, Tranco/Alexa và/hoặc dataset Kaggle công khai; URL Phishing/Legitimate, mục tiêu tối thiểu 10.000 mẫu theo hồ sơ phạm vi. | Chưa chốt nguồn cụ thể, phiên bản, điều khoản sử dụng, dung lượng tải hoặc công sức gán nhãn. Ưu tiên dataset có nhãn sẵn và lưu lại nguồn/ngày tải/giấy phép; chỉ thu thập HTML thụ động trong giới hạn pháp lý và chính sách dự án. |
+| Dữ liệu | Nguồn chính dự kiến: [PhiUSIIL Phishing URL (UCI)](https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset). Nguồn bổ sung/thay thế: PhishTank, OpenPhish, Tranco/Alexa, dataset Kaggle công khai; URL Phishing/Legitimate, mục tiêu tối thiểu 10.000 mẫu theo hồ sơ phạm vi. | PhiUSIIL có sẵn nhãn và giấy phép CC BY 4.0 (chi tiết ở mục 5.3), nên không cần gán nhãn thủ công. Khi tải phải lưu lại nguồn/ngày tải/giấy phép; chỉ thu thập HTML thụ động trong giới hạn pháp lý và chính sách dự án. |
 
 ### 5.3. Bảng hạ tầng, công cụ và dữ liệu (theo mẫu TH3)
 
@@ -188,10 +210,11 @@ Hạn mức của dịch vụ miễn phí do nhà cung cấp quy định và có
 
 | Loại nguồn lực | Chi tiết | Khả năng cung ứng | Giới hạn | Rủi ro khi hết hạn mức / phương án thay thế |
 |---|---|---|---|---|
-| Máy tính/GPU | 4 máy cá nhân; cần ghi CPU, RAM, GPU/VRAM, dung lượng trống của từng máy | **Có** (theo giả định của Tuyên bố phạm vi); cấu hình chưa kiểm kê | RAM thấp (≤ 8 GB) có thể chậm khi xử lý ≥ 10.000 URL kèm HTML; không giả định có GPU rời | Dùng mô hình Scikit-learn chạy CPU (Random Forest/LightGBM), xử lý theo batch, lưu đặc trưng ra CSV/Parquet |
+| Máy tính/GPU | 4 máy cá nhân: 3 máy 8 GB RAM, 1 máy 16 GB RAM, GPU tích hợp (giả định, xem mục 5.1) | **Có** (theo giả định của Tuyên bố phạm vi); cấu hình là giả định | RAM thấp (≤ 8 GB) có thể chậm khi xử lý ≥ 10.000 URL kèm HTML; không giả định có GPU rời | Dùng mô hình Scikit-learn chạy CPU (Random Forest/LightGBM), xử lý theo batch, lưu đặc trưng ra CSV/Parquet |
 | Cloud/GPU | Google Colab (miễn phí) | Theo phiên, GPU không được đảm bảo | Phiên có giới hạn thời gian và bị ngắt khi không hoạt động; loại GPU/VRAM thay đổi theo tải | Lưu checkpoint lên Drive; chuyển sang Kaggle hoặc CPU máy cá nhân |
 | Cloud/GPU | Kaggle Notebooks (miễn phí) | Hạn mức giờ GPU theo tuần | Giới hạn giờ GPU/tuần và thời gian mỗi phiên; cần xác minh tài khoản | Ưu tiên chạy CPU; chỉ dùng GPU cho 3.3.2 nếu thử PyTorch |
 | Cloud/VPS | VPS / database hosting | **Không** dùng trong baseline | Ngân sách 0 VNĐ | Demo FastAPI trên localhost; không thuê VPS nếu chưa có CR được duyệt |
+| API/Dữ liệu | **Nguồn chính dự kiến:** [PhiUSIIL Phishing URL (UCI)](https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset), DOI [10.1016/j.cose.2023.103545](https://doi.org/10.1016/j.cose.2023.103545) | 235.795 URL có nhãn (134.850 hợp lệ, 100.945 phishing), 54 đặc trưng; CSV 54,2 MB, tải miễn phí | CC BY 4.0, phải ghi nguồn tác giả. Nhãn `1` = hợp lệ, `0` = phishing, cần đổi nếu nhóm quy ước ngược lại. Truy cập 19/12/2026 | Thay bằng PhishTank/OpenPhish kết hợp Tranco, hoặc dataset Kaggle có giấy phép rõ ràng |
 | API/Dữ liệu | PhishTank (URL phishing đã xác minh) | Bản tải dữ liệu công khai; số bản ghi theo thời điểm tải | Điều khoản sử dụng và yêu cầu ghi nguồn; có thể cần đăng ký khóa ứng dụng | Thay bằng OpenPhish feed hoặc dataset Kaggle đã gán nhãn |
 | API/Dữ liệu | OpenPhish (community feed) | Danh sách URL phishing cập nhật định kỳ | Bản miễn phí giới hạn trường dữ liệu; điều khoản dùng phi thương mại cần xác minh | Thay bằng PhishTank / Kaggle |
 | API/Dữ liệu | Tranco list (URL hợp lệ/Legitimate) | Danh sách top domain, tải miễn phí | Chỉ có domain, cần tự ghép URL đầy đủ; ghi rõ ngày tạo danh sách | Dataset Kaggle có sẵn nhãn Legitimate |
@@ -203,7 +226,7 @@ Hạn mức của dịch vụ miễn phí do nhà cung cấp quy định và có
 | Phần mềm | Node.js ≥ 18.x / HTML-CSS-JS hoặc React/Next.js | Miễn phí | Chỉ cần nếu chốt Web UI | Demo bằng Swagger UI/CLI (phương án trong WBS 4.3.1) |
 | Phần mềm | VS Code, Excel, Draw.io/Mermaid | Miễn phí / bản sinh viên | Excel cần bản quyền của trường hoặc dùng bản web | Google Sheets / LibreOffice Calc |
 
-> **Ràng buộc hủy thí nghiệm:** Nếu đến hết WBS 3.1.1 nhóm không tìm được dataset có giấy phép rõ ràng đủ ≥ 10.000 mẫu có nhãn, thí nghiệm huấn luyện tương ứng (3.3.x) phải dừng và trình Change Request; nhóm **không tự kết luận dự án khả thi** khi chưa có bằng chứng giấy phép. Tương tự, nếu thu thập HTML (3.2.2) vi phạm điều khoản của website thì loại bỏ nhóm đặc trưng HTML, chỉ giữ đặc trưng URL.
+> **Ràng buộc hủy thí nghiệm:** PhiUSIIL hiện đáp ứng điều kiện về số mẫu và giấy phép theo trang UCI. Nếu đến hết WBS 3.1.1 nguồn này không dùng được và nhóm không có dataset thay thế có giấy phép rõ ràng đủ ≥ 10.000 mẫu có nhãn, thí nghiệm huấn luyện tương ứng (3.3.x) phải dừng và trình Change Request; nhóm **không tự kết luận dự án khả thi** khi chưa có bằng chứng giấy phép. Tương tự, nếu thu thập HTML (3.2.2) vi phạm điều khoản của website thì loại bỏ nhóm đặc trưng HTML, chỉ giữ đặc trưng URL.
 
 ## 6. Ngân sách và quỹ dự phòng
 
@@ -223,7 +246,7 @@ Chi phí nhân công không nằm trong bảng trên vì không phải tiền ch
 ## 7. Việc cần xác nhận trước khi khóa baseline
 
 1. Mỗi thành viên xác nhận lại 16 giờ rảnh/tuần, lịch thi và tuần có lịch bận; điều chỉnh capacity nếu thực tế khác giả định.
-2. Từng thành viên cung cấp cấu hình CPU/RAM/GPU/hệ điều hành và dung lượng trống đủ để đánh giá khả năng xử lý dataset.
+2. Thay cấu hình máy giả định ở mục 5.1 bằng cấu hình thật trước khi bắt đầu huấn luyện (WBS 3.3.1).
 3. Xác nhận tài khoản/quota Colab hoặc Kaggle và những công cụ thực tế đã cài; không ghi quota GPU như tài nguyên chắc chắn khi chưa kiểm tra.
 4. Thành viên tự chấm Skill Matrix kèm minh chứng; người backup đề xuất ở mục 3.3 xác nhận đồng ý nhận vai trò.
-5. Chốt dataset, license, kích thước/dung lượng, thư viện, framework UI và model sau khi đối chiếu WBS, phạm vi và hạn mức miễn phí.
+5. Duyệt PhiUSIIL làm dataset chính, tải và kiểm tra dữ liệu tại WBS 3.1.1 (Issue #17); chốt thư viện, framework UI và model sau khi đối chiếu WBS, phạm vi và hạn mức miễn phí.

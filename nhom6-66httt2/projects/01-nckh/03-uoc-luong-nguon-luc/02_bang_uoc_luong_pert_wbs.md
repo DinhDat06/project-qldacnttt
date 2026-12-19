@@ -68,9 +68,9 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 | 5.2.2 | [#33](https://github.com/DinhDat06/project-qldacnttt/issues/33) | Đo latency của luồng dự đoán và tổng hợp 5 chỉ số Accuracy/Precision/Recall/F1/FPR theo phạm vi test đã thống nhất. BoE M=8h: chuẩn bị phép đo 2h + chạy/ghi số liệu 3h + tính/đối chiếu chỉ số 2h + tổng hợp 1h (M theo Issue). | `DinhDat06` | 6 | 8 | 16 | 9.00 | 1.67 | 2.78 | Trung bình |
 | 5.3.1 | [#34](https://github.com/DinhDat06/project-qldacnttt/issues/34) | Ghi nhận, ưu tiên lỗi theo ảnh hưởng AC, sửa lỗi trong phạm vi estimate và chạy lại ca bị ảnh hưởng. BoE M=12h: phân loại/ưu tiên 2h + sửa lỗi ưu tiên 5h + chạy lại ca liên quan 3h + hồi quy/lưu bằng chứng 2h (M theo Issue; số lỗi thực tế chưa xác nhận). | `glitchez1761`, `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | **Cao** |
 | 5.3.2 | [#35](https://github.com/DinhDat06/project-qldacnttt/issues/35) | Tổng hợp báo cáo kiểm thử với truy vết 9 AC, số liệu chỉ số và bằng chứng thực thi. BoE M=8h: tổng hợp kết quả 2h + lập bảng bao phủ/kết luận 2h + sắp xếp liên kết bằng chứng 2h + rà soát/phát hành 2h (M theo Issue). | `glitchez1761` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
-| 6.1.1 | [#39](https://github.com/DinhDat06/project-qldacnttt/issues/39) | Tổng hợp báo cáo tổng kết / README (15–20 trang, đối chiếu số liệu D06, 2 vòng rà soát). | `DinhDat06` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
-| 6.1.2 | [#36](https://github.com/DinhDat06/project-qldacnttt/issues/36) | Tài liệu cài đặt & sử dụng D07 (Python ≥ 3.10, FastAPI, Web UI) + 1 lượt chạy thử độc lập. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.77 | Trung bình |
-| 6.2.1 | [#37](https://github.com/DinhDat06/project-qldacnttt/issues/37) | Bộ slide 12–15 trang và kịch bản demo end-to-end 3–5 phút (kèm phương án dự phòng). | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.77 | Trung bình |
+| 6.1.1 | [#39](https://github.com/DinhDat06/project-qldacnttt/issues/39) | Tổng hợp báo cáo tổng kết (6 giờ để tổng hợp từ tài liệu đã có, không phải viết mới từ đầu; đối chiếu số liệu D6, 2 vòng rà soát). | `DinhDat06` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
+| 6.1.2 | [#36](https://github.com/DinhDat06/project-qldacnttt/issues/36) | Tài liệu cài đặt & sử dụng D07 (Python ≥ 3.10, FastAPI, Web UI) + 1 lượt chạy thử độc lập. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
+| 6.2.1 | [#37](https://github.com/DinhDat06/project-qldacnttt/issues/37) | Bộ slide 12–15 trang và kịch bản demo end-to-end 3–5 phút (kèm phương án dự phòng). | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
 | 6.2.2 | [#38](https://github.com/DinhDat06/project-qldacnttt/issues/38) | Rà 7/7 tiêu chí checklist `README.md`, kiểm tra D01–D07 và mở Pull Request nộp GVHD. | `DinhDat06`, `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
 
 ## 4. Tổng hợp Bottom-Up
@@ -148,19 +148,19 @@ Ngưỡng **Cao** là `sigma >= 2.00 giờ` hoặc `P - O >= 12 giờ`, theo quy
 
 Ràng buộc tại Tuyên bố phạm vi là ngân sách tiền mặt 0 VNĐ, ưu tiên công cụ mã nguồn mở và tài nguyên miễn phí. Năng lực máy cá nhân/GPU, hạn mức cloud và nguồn dataset cụ thể chưa được xác minh; do đó các dòng ghi “cần xác nhận” là điều kiện trước khi chốt tính khả thi, không phải khẳng định nguồn lực đã sẵn sàng.
 
-| Nhóm | Nguồn lực / lượng dự kiến | Dự toán tiền mặt | Căn cứ và giới hạn | Phương án thay thế / việc cần xác nhận |
-| --- | --- | ---: | --- | --- |
-| Compute | 4 máy tính cá nhân (1 máy/thành viên); chạy thử pipeline CPU trước | 0 VNĐ chi phí tăng thêm | RBS ghi nhận 4 máy cho 4 thành viên; CPU/RAM/GPU thực tế chưa có số liệu xác minh. | Kiểm tra cấu hình trước huấn luyện; giảm kích thước thử nghiệm hoặc dùng notebook miễn phí nếu đủ hạn mức. |
-| Compute | Google Colab/Kaggle miễn phí, chỉ dùng khi máy cá nhân không đủ | 0 VNĐ theo baseline | Tài nguyên miễn phí có giới hạn thời gian, GPU/VRAM và phiên; chưa xác nhận tài khoản/hạn mức. | Dùng mô hình Scikit-learn trên CPU; không thuê GPU/VPS nếu chưa có phê duyệt ngân sách. |
-| Dataset | Tối thiểu 10.000 URL có nhãn theo tiêu chí D2 trong scope | 0 VNĐ dự kiến | Chỉ chọn nguồn công khai có thể truy xuất và điều khoản/giấy phép phù hợp; chưa chốt dataset cụ thể. | Chuẩn bị nguồn công khai thay thế; dừng thu thập nguồn nếu giấy phép/điều khoản không rõ. |
-| Phần mềm | Python >=3.10, Scikit-learn, FastAPI, GitHub và công cụ soạn thảo | 0 VNĐ dự kiến | Chọn bản miễn phí/mã nguồn mở; Node.js chỉ cần nếu nhóm chốt Web UI. | Dùng API/CLI theo phương án trong WBS nếu không triển khai Web UI. |
-| Hosting/API trả phí | Không đưa vào baseline | 0 VNĐ | Scope yêu cầu demo cục bộ/server học thuật; chưa có yêu cầu hoặc báo giá dịch vụ trả phí. | Không phát sinh dịch vụ trả phí nếu chưa được nhóm/PM phê duyệt. |
-| **Tổng ngân sách tiền mặt baseline** | | **0 VNĐ** | Phù hợp ràng buộc ngân sách trong scope; chưa bao gồm giá trị giờ công. | Mọi khoản chi thực tế cần CR/phê duyệt và cập nhật dự toán. |
-| **Dự phòng rủi ro tiền mặt** | `15% × 0 VNĐ` | **0 VNĐ** | Tách riêng với dự phòng effort; không tự tạo nguồn tiền khi baseline bằng 0. | Nếu phát sinh chi phí, trình Change Request thay vì coi dự phòng tiền mặt đã được cấp. |
+| Nhóm | Hạng mục | Số lượng | Đơn vị | Chi phí/đơn vị | Tổng VNĐ | Phương án thay thế |
+| --- | --- | ---: | --- | ---: | ---: | --- |
+| Compute | Máy tính cá nhân (chạy thử pipeline CPU trước; cấu hình thực tế chưa xác minh) | 4 | máy | 0 VNĐ | 0 VNĐ | Giảm kích thước thử nghiệm hoặc dùng notebook miễn phí nếu đủ hạn mức. |
+| Compute | Google Colab / Kaggle Free Tier (chỉ dùng khi máy cá nhân không đủ) | 1 | tài khoản/nhóm | 0 VNĐ | 0 VNĐ | Dùng mô hình Scikit-learn trên CPU; không thuê GPU/VPS nếu chưa có CR phê duyệt. |
+| Data | Bộ dữ liệu `PhiUSIIL (UCI)`, 235.795 URL, 54,2 MB, giấy phép `CC BY 4.0` (khớp Mục 5.3 file 01) | 1 | bộ dữ liệu | 0 VNĐ | 0 VNĐ | Chuẩn bị nguồn công khai thay thế nếu nguồn gốc gặp sự cố truy cập. |
+| API | Hosting / API trả phí (không đưa vào baseline; demo cục bộ/server học thuật) | 0 | dịch vụ | 0 VNĐ | 0 VNĐ | Chạy FastAPI local; không phát sinh dịch vụ trả phí nếu chưa có phê duyệt. |
+| Tooling | Python (`>= 3.10`), Scikit-learn, FastAPI, GitHub và công cụ soạn thảo (Node.js nếu chốt Web UI) | 1 | bộ công cụ | 0 VNĐ | 0 VNĐ | Dùng API/CLI theo phương án trong WBS nếu không triển khai Web UI. |
+| **Tổng ngân sách tiền mặt baseline** | — | — | — | — | **0 VNĐ** | Mọi khoản chi thực tế phát sinh phải qua Change Request/phê duyệt. |
+| **Dự phòng rủi ro tiền mặt** | `15% × 0 VNĐ` (tách riêng với dự phòng effort) | — | — | — | **0 VNĐ** | Nếu phát sinh chi phí, trình Change Request thay vì coi dự phòng tiền mặt đã cấp. |
 
 ### Dự toán nhân công quy đổi giả định (VNĐ)
 
-Để phục vụ thực hành lập dự toán CNTT theo chuẩn học phần, nhóm quy đổi giờ công sang VNĐ dựa trên mức lương Gross **Fresher IT tại Việt Nam (`50.000 – 80.000 VNĐ/giờ` theo báo cáo ITviec/TopDev)**, chọn đơn giá trung bình **`60.000 VNĐ/giờ`**:
+Để phục vụ thực hành lập dự toán CNTT theo chuẩn học phần, nhóm quy đổi giờ công sang VNĐ dựa trên **đơn giá giả định của nhóm** là **`60.000 VNĐ/giờ`**:
 
 | Hạng mục | Số giờ công | Đơn giá giả định | Thành tiền quy đổi (VNĐ) | Ghi chú |
 |---|---:|---:|---:|---|

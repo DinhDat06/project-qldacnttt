@@ -237,6 +237,23 @@ Hạn mức của dịch vụ miễn phí do nhà cung cấp quy định và có
 
 > **Ràng buộc hủy thí nghiệm:** PhiUSIIL hiện đáp ứng điều kiện về số mẫu và giấy phép theo trang UCI. Nếu đến hết WBS 3.1.1 nguồn này không dùng được và nhóm không có dataset thay thế có giấy phép rõ ràng đủ ≥ 10.000 mẫu có nhãn, thí nghiệm huấn luyện tương ứng (3.3.x) phải dừng và trình Change Request; nhóm **không tự kết luận dự án khả thi** khi chưa có bằng chứng giấy phép. Tương tự, nếu thu thập HTML (3.2.2) vi phạm điều khoản của website thì loại bỏ nhóm đặc trưng HTML, chỉ giữ đặc trưng URL.
 
+### 5.4. Đề xuất lựa chọn kỹ thuật cho baseline (chờ nhóm xác nhận)
+
+> **Trạng thái:** đề xuất ngày 21/12/2026. BA (`SonKhuat080706`) đã đồng ý; **Đạt, Minh, Hùng chưa xác nhận**, nên chưa phải quyết định chính thức của nhóm. Mọi lựa chọn bám phạm vi hiện hành, ngân sách 0 VNĐ và CPU/máy cá nhân; chưa có số đo Accuracy/F1 nào của mô hình, các chỉ tiêu chỉ được xác nhận sau WBS 3.3.x.
+
+| Hạng mục | Đề xuất cho baseline | Lý do | Phương án thay thế |
+|---|---|---|---|
+| Dataset chính | PhiUSIIL (UCI), đã tải và kiểm tra (mục 7.5) | Có nhãn, CC BY 4.0, 235.795 mẫu, 54,2 MB | PhishTank/OpenPhish/Tranco hoặc Kaggle nếu cần kiểm thử ngoài miền |
+| Làm sạch và chia dữ liệu | Khử `425` URL trùng; chia stratified train/valid/test (ví dụ 70/15/15), cố định `random_state`; ưu tiên chia theo `Domain` để tránh rò rỉ | Tránh đánh giá lạc quan do trùng/rò rỉ | Chia stratified thường nếu chia theo `Domain` làm lệch tỉ lệ nhãn |
+| Đặc trưng | Ưu tiên đặc trưng tính được trực tiếp từ chuỗi URL (3.2.1); đặc trưng HTML (3.2.2) là tùy chọn, có fallback về URL-only. Tại 3.2.1 phải kiểm từng cột PhiUSIIL có tái tạo được lúc API chạy hay không | API (D4) phải tính đặc trưng thời gian thực; cột nào không tái tạo được thì không dùng để huấn luyện | Dùng đủ đặc trưng HTML nếu API được phép tải trang và đạt thời gian phản hồi |
+| Mô hình | Scikit-learn chạy CPU: Logistic Regression (mốc so sánh), Random Forest, và LightGBM hoặc XGBoost; chọn theo F1 và FPR trên tập valid | Nằm trong D3, huấn luyện được trên máy cá nhân, không cần GPU | PyTorch chỉ thử ở 3.3.2 nếu còn dư địa (máy Sơn/Hùng có CUDA, hoặc Colab/Kaggle) |
+| Môi trường | Python ≥ 3.10 (ưu tiên 3.11), Pandas, Scikit-learn, FastAPI + Uvicorn, BeautifulSoup, joblib, pytest; ghim phiên bản trong `requirements.txt` (4.1.1) | Thư viện mở, phù hợp 4 máy Windows | Không có |
+| Web UI (D5) | HTML/CSS/JS thuần, FastAPI phục vụ tệp tĩnh; Swagger UI là phương án dự phòng | Không cần Node.js hay build; cả 4 máy chạy giống nhau; đúng "giao diện web đơn giản" của phạm vi | React/Next.js chỉ khi cả nhóm có người đủ kỹ năng (cần Node ≥ 18) |
+| Triển khai/API ngoài | Chạy `localhost`; không VPS, không API trả phí | Ngân sách 0 VNĐ | Cần CR ngân sách nếu muốn khác |
+| Chỉ số đánh giá | Accuracy, Precision, Recall, F1, FPR và thời gian phản hồi API | Theo D6 | Không có |
+
+**Cần nhóm xử lý trước khi chốt:** tài liệu hiện có hai bộ chỉ tiêu khác nhau: `01_tong_quan_va_muc_tieu.md` ghi Accuracy ≥ 95% và F1 ≥ 0.94, còn `02_tuyen_bo_pham_vi.md` ghi Accuracy ≥ 92%, F1 ≥ 90% và FPR ≤ 5%. Cần thống nhất một bộ chỉ tiêu (qua quy trình thay đổi nếu sửa tài liệu phạm vi) trước khi đo ở WBS 3.3.x.
+
 ## 6. Ngân sách và quỹ dự phòng
 
 Ràng buộc ngân sách của hồ sơ phạm vi là **0 VNĐ**; phương án cơ sở chỉ sử dụng phần mềm mã nguồn mở, máy cá nhân và dịch vụ miễn phí.
@@ -261,4 +278,4 @@ Chi phí nhân công không nằm trong bảng trên vì không phải tiền ch
 5. Duyệt PhiUSIIL làm dataset chính, tải và kiểm tra dữ liệu tại WBS 3.1.1 (Issue #17); chốt thư viện, framework UI và model sau khi đối chiếu WBS, phạm vi và hạn mức miễn phí.
    - **Đã tải và kiểm tra tệp dữ liệu (21/12/2026):** tệp `data.csv` từ UCI (`archive.ics.uci.edu/static/public/967/data.csv`), `56.854.345 byte` (≈ 54,22 MiB), SHA-256 `a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6`. Đọc bằng script: `235.795` dòng, `56` cột (có `FILENAME`, `URL`, `label`), nhãn `1` = `134.850` dòng và nhãn `0` = `100.945` dòng (khớp mô tả UCI `134.850` hợp pháp và `100.945` lừa đảo), `0` dòng thiếu hoặc lỗi cột. Giấy phép CC BY 4.0 xác nhận trên trang UCI.
    - **Lưu ý trước khi huấn luyện:** (a) UCI không mô tả ý nghĩa giá trị cột `label`; số lượng gợi ý `1` là hợp pháp, cần kiểm tra bài báo gốc trước khi tính Recall cho lớp lừa đảo; (b) có `425` URL trùng, cần khử trùng trước khi chia train/test để tránh rò rỉ dữ liệu.
-   - **Chưa hoàn tất:** nhóm chưa duyệt chính thức PhiUSIIL làm dataset chính; chưa chốt thư viện, framework UI và model.
+   - **Chưa hoàn tất:** Sơn (BA) đã đồng ý đề xuất ở mục 5.4 (PhiUSIIL làm dataset chính, Scikit-learn trên CPU, FastAPI, Web UI HTML/CSS/JS thuần); Đạt, Minh, Hùng chưa xác nhận nên chưa phải quyết định chính thức của nhóm.

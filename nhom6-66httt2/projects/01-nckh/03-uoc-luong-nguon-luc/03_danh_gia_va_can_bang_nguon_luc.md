@@ -3,8 +3,8 @@
 ## 1. Cơ sở đánh giá
 
 - **Dự án:** Ứng dụng AI phát hiện URL và website lừa đảo (Phishing), nhóm `nhom6-66httt2`.
-> (đã cập nhật theo CR-02: khung 156 ngày, hạn 25/05/2027)
-- **Thời lượng baseline:** 156 ngày (22,29 tuần), từ `21/12/2026` đến hạn chót `25/05/2027`; phạm vi theo lịch TH4 kết thúc dự kiến `31/03/2027`. Đã gia hạn từ khung 56 ngày/8 tuần (hạn cũ `14/02/2027`) theo CR-02 đang chờ duyệt.
+> (đã cập nhật theo CR-02: ngày 0 là 01/12/2026, khung 156 ngày, hạn 05/05/2027)
+- **Thời lượng baseline:** 156 ngày (22,29 tuần), từ `01/12/2026` đến hạn chót `05/05/2027`; phạm vi theo lịch TH4 kết thúc dự kiến `10/03/2027`. Hạn gốc của học phần `14/02/2027` cách ngày 0 `76 ngày`; khung 8 tuần (`56 ngày`) chỉ là cửa sổ lập kế hoạch ban đầu, không phải khoảng cách tới hạn gốc. CR-02 đề xuất gia hạn và đang chờ duyệt.
 - **Capacity mỗi người:** `156/7 × 16 × 0.75 = 267.43 giờ` (12 giờ hữu dụng/người/tuần); tổng capacity nhóm là `1.069.71 giờ`.
 - **Demand:** tổng E Bottom-Up của 38 gói WBS cấp 3 là `346.00 giờ`, chưa gồm Contingency Reserve 15% (`51.90 giờ`). Demand kế hoạch gồm dự phòng là `397.90 giờ`.
 - **Nguồn đối chiếu:** [Bảng PERT WBS](./02_bang_uoc_luong_pert_wbs.md), [Cơ cấu và năng lực nguồn lực](./01_co_cau_va_nang_luc_nguon_luc.md), [Tuyên bố phạm vi](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md), [Bảng ánh xạ WBS-Issues](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
@@ -78,7 +78,7 @@ Giờ đào tạo và mentor lấy theo kế hoạch tại Mục 3.2 của [file
 
 Theo GitHub, các Issue WBS là `#1–#3` và `#5–#39` (38 Issue); `#4` là CR-01, không thuộc WBS. Issue `#19` đã đóng ngày `18/12/2026`. PERT E của `#19–#22` là `12.67 + 13.33 + 12.67 + 13.33 = 52.00 giờ`; đây là effort ước lượng, không phải giờ đã ghi nhận. Mô tả GitHub hiện dồn các ngày dự kiến của nhóm việc này vào khoảng `14–21/12/2026`, trong khi giới hạn lập lịch là `12 giờ/người/tuần`. Đề xuất dưới đây dời các việc phụ thuộc; riêng `#20` bắt đầu sau `#16` và `#18`, `#21` sau `#18` và `#19`, `#22` sau `#21`, `#23` sau `#22`.
 
-**Cơ sở lập lịch:** Lịch đề xuất tại TH3 được lập trong cửa sổ cũ 8 tuần `21/12/2026–14/02/2027`; CR-02 mở khung 156 ngày đến `25/05/2027`, nhưng đây không thay Schedule Baseline chính thức của TH4. Schedule Baseline chính thức là bảng trong `04-lich-bieu-va-duong-gang/03_bieu_do_gantt_va_toi_uu_tien_do.md`. Effort lấy từ E trong PERT, người phụ trách và quan hệ phụ thuộc lấy theo PERT/GitHub. Effort gói có nhiều người phụ trách chia đều giữa các assignee như quy ước ở trên. `26 giờ` đào tạo/Pair Work (Đạt 6h, Sơn 6h, Minh 3h, Hùng 11h) được tính vào giới hạn tuần và đặt trước phần việc. Với Issue đã đóng, GitHub không có Start Date thực tế; cột Start Date ghi ngày tạo Issue để làm mốc hồ sơ, không khẳng định ngày bắt đầu làm. Target Date là ngày đóng thực tế. Với Issue đang mở, cả hai ngày là lịch **đề xuất**, chưa phải trường ngày đã cập nhật trên GitHub Project.
+**Cơ sở lập lịch:** Cửa sổ 8 tuần ban đầu được tính từ ngày 0 `01/12/2026` đến `25/01/2027` (56 ngày); đó không phải hạn gốc `14/02/2027` (76 ngày từ ngày 0). Bảng tuần dưới đây được tái phân kỳ 20 ngày sớm hơn lịch cũ, bắt đầu từ ngày 0; tổng effort và phân công không đổi. CR-02 mở khung 156 ngày đến `05/05/2027`, nhưng không thay Schedule Baseline chính thức của TH4, là bảng trong `04-lich-bieu-va-duong-gang/03_bieu_do_gantt_va_toi_uu_tien_do.md`. Effort lấy từ E trong PERT; effort gói có nhiều người phụ trách được chia đều giữa các assignee. `26 giờ` đào tạo/Pair Work (Đạt 6h, Sơn 6h, Minh 3h, Hùng 11h) được tính vào giới hạn tuần. Với Issue đã đóng, GitHub không có Start Date thực tế; cột Start Date ghi ngày tạo Issue để làm mốc hồ sơ, không khẳng định ngày bắt đầu làm. Target Date là ngày đóng thực tế. Với Issue đang mở, cả hai ngày là lịch **đề xuất**, chưa phải trường ngày đã cập nhật trên GitHub Project.
 
 > **Sai khác cần PM rà soát:** GitHub ghi `#9` đã đóng ngày `14/12/2026` dù khai báo phụ thuộc `#8` (hiện vẫn đang mở); tương tự, `#19` đã đóng ngày `18/12/2026` nhưng khai báo phụ thuộc `#18` (đang mở). Bảng giữ nguyên ngày đóng thực tế của hai Issue, không diễn giải việc đóng là bằng chứng các phụ thuộc đã hoàn tất.
 
@@ -127,18 +127,20 @@ Theo GitHub, các Issue WBS là `#1–#3` và `#5–#39` (38 Issue); `#4` là CR
 
 | Tuần | Khoảng ngày | Đạt | Sơn | Minh | Hùng | Kiểm tra |
 | ---: | --- | ---: | ---: | ---: | ---: | --- |
-| 1 | 21–27/12/2026 | 12.00 | 12.00 | 3.00 | 12.00 | Đạt |
-| 2 | 28/12/2026–03/01/2027 | 4.50 | 12.00 | 0.00 | 9.83 | Đạt |
-| 3 | 04–10/01/2027 | 12.00 | 12.00 | 3.84 | 0.67 | Đạt |
-| 4 | 11–17/01/2027 | 12.00 | 10.83 | 12.00 | 11.50 | Đạt |
-| 5 | 18–24/01/2027 | 11.67 | 12.00 | 12.00 | 5.83 | Đạt |
-| 6 | 25–31/01/2027 | 3.82 | 12.00 | 10.83 | 5.83 | Đạt |
-| 7 | 01–07/02/2027 | 12.00 | 4.50 | 5.33 | 12.00 | Đạt |
-| 8 | 08–14/02/2027 | 3.83 | 0.00 | 12.00 | 12.00 | Đạt |
-| 9 | 15–21/02/2027 | 5.00 | 8.67 | 11.00 | 7.67 | Đạt; ngoài cửa sổ 8 tuần |
-| 10 | 22–28/02/2027 | 3.16 | 0.00 | 0.00 | 3.16 | Đạt; ngoài cửa sổ 8 tuần |
+| 1 | 01–07/12/2026 | 12.00 | 12.00 | 3.00 | 12.00 | Đạt |
+| 2 | 08–14/12/2026 | 4.50 | 12.00 | 0.00 | 9.83 | Đạt |
+| 3 | 15–21/12/2026 | 12.00 | 12.00 | 3.84 | 0.67 | Đạt |
+| 4 | 22–28/12/2026 | 12.00 | 10.83 | 12.00 | 11.50 | Đạt |
+| 5 | 29/12/2026–04/01/2027 | 11.67 | 12.00 | 12.00 | 5.83 | Đạt |
+| 6 | 05–11/01/2027 | 3.82 | 12.00 | 10.83 | 5.83 | Đạt |
+| 7 | 12–18/01/2027 | 12.00 | 4.50 | 5.33 | 12.00 | Đạt |
+| 8 | 19–25/01/2027 | 3.83 | 0.00 | 12.00 | 12.00 | Đạt |
+| 9 | 26/01–01/02/2027 | 5.00 | 8.67 | 11.00 | 7.67 | Đạt; ngoài cửa sổ 8 tuần |
+| 10 | 02–08/02/2027 | 3.16 | 0.00 | 0.00 | 3.16 | Đạt; ngoài cửa sổ 8 tuần |
 
-**Kết quả Resource Leveling:** không thể hoàn tất cả 30 Issue đang mở trong cửa sổ 8 tuần `21/12/2026–14/02/2027` nếu giữ effort PERT, phụ thuộc GitHub, 26 giờ đào tạo/Pair Work và trần `12 giờ/người/tuần`. Lịch khả thi theo các giả định trên kết thúc `23/02/2027`; `#20`, `#23`, `#36`–`#39` vượt mốc 8 tuần. Đây là lịch đề xuất để nhóm/PM xem xét, không phải ngày đã được áp dụng trên Project. Muốn giữ mốc 8 tuần cần PM/nhóm phê duyệt thay đổi effort, phạm vi, capacity hoặc cách chia việc; không tự ép ngày hay ghi là đã đạt.
+**Kết quả Resource Leveling:** không thể hoàn tất cả 30 Issue đang mở trong cửa sổ 8 tuần `01/12/2026–25/01/2027` nếu giữ effort PERT, phụ thuộc GitHub, 26 giờ đào tạo/Pair Work và trần giờ theo lịch. Lịch tái phân kỳ kết thúc `03/02/2027`; `#20`, `#23`, `#36`–`#39` vẫn vượt mốc 8 tuần. Tuần Tết `01–07/02/2027` cắt qua hai kỳ tuần của bảng: tuần 9 có 1 ngày Tết nên capacity là `11.14 giờ/người`; tuần 10 có 6 ngày Tết nên capacity là `6.86 giờ/người`. Tải tối đa tương ứng là `11.00` giờ và `3.16` giờ/người, trong giới hạn. Đây là lịch đề xuất, không phải ngày đã được áp dụng trên Project. Cửa sổ 8 tuần là khung lập kế hoạch ban đầu, không phải hạn gốc học phần; mọi thay đổi effort, phạm vi hoặc cách chia việc cần PM/nhóm phê duyệt.
+
+> **Lưu ý:** Bảng Start/Target theo từng Issue phía trên vẫn là trạng thái/đề xuất hiện có; bảng tải tuần là phương án tái phân kỳ riêng, chưa đồng bộ các ngày này lên GitHub Project. Cần PM rà soát trước khi áp dụng.
 
 ## 4. Skill Gap, SPOF và phương án dự phòng
 
@@ -163,12 +165,12 @@ Theo GitHub, các Issue WBS là `#1–#3` và `#5–#39` (38 Issue); `#4` là CR
 | Ngân sách API/hosting là bao nhiêu? | **0 VNĐ theo baseline.** | Không dùng API trả phí, VPS hoặc hosting/database trả phí; demo FastAPI cục bộ. Chỉ cân nhắc dịch vụ miễn phí nếu điều khoản phù hợp và PM duyệt, không ghi nhận là tài nguyên đã sẵn có. |
 | Hết hạn mức miễn phí thì làm gì? | **Fallback cục bộ, không mua thêm hoặc tìm cách vượt giới hạn.** | Chuyển sang mô hình Scikit-learn nhẹ trên CPU, giảm batch/kích thước thử nghiệm, chạy FastAPI localhost hoặc demo API/CLI. Nếu vẫn không đáp ứng tiêu chí, báo PM để điều chỉnh phạm vi/lịch bằng Change Request; không phụ thuộc GPU/API trả phí. |
 
-**Điều kiện khả thi về tiến độ:** E cơ sở `346.00 giờ` cộng `26 giờ` đào tạo/Pair Work là `371.99 giờ`, dưới capacity nhóm `1.069.71 giờ` theo khung 156 ngày. Lịch Resource Leveling đề xuất vẫn kết thúc `23/02/2027`, còn baseline CPM chính thức kết thúc `31/03/2027`; hạn chót mới `25/05/2027` còn dự trữ dự án `55 ngày` theo CR-02. CR-02 chỉ là đề xuất chờ duyệt, nên mức đạt hạn phải ghi là có điều kiện. Capacity còn `671.81 giờ` sau dự phòng `51.90 giờ`.
+**Điều kiện khả thi về tiến độ:** E cơ sở `346.00 giờ` cộng `26 giờ` đào tạo/Pair Work là `371.99 giờ`, dưới capacity nhóm `1.069.71 giờ` theo khung 156 ngày. Lịch Resource Leveling đề xuất kết thúc `03/02/2027`; baseline CPM chính thức kết thúc `10/03/2027`; hạn chót `05/05/2027` còn dự trữ dự án `56 ngày` theo CR-02. CR-02 chỉ là đề xuất chờ duyệt, nên mức đạt hạn phải ghi là có điều kiện. Capacity còn `671.81 giờ` sau dự phòng `51.90 giờ`.
 
 ---
 
 ## 6. Kết luận
 
 1. Phân bổ sau Resource Smoothing có utilization `30.79%–34.40%`; khi cộng `26 giờ` đào tạo/Pair Work, tải dự kiến lần lượt là Đạt `33.03%`, Sơn `34.96%`, Minh `35.52%`, Hùng `35.58%`. Các mức đều Dư tải.
-2. Kế hoạch 38 Issue vẫn giữ giới hạn lịch TH3 đã lập, nhưng resource capacity mới không còn là nút thắt chính; chuỗi phụ thuộc tuần tự là nguồn quyết định baseline 101 ngày. Các ngày mở Issue là đề xuất, chưa được áp dụng trên GitHub; 16 thay đổi RACI chờ PM duyệt.
+2. Kế hoạch 38 Issue vẫn giữ giới hạn lịch TH3 đã lập, nhưng resource capacity mới không còn là nút thắt chính; chuỗi phụ thuộc tuần tự là nguồn quyết định baseline 100 ngày. Các ngày mở Issue là đề xuất, chưa được áp dụng trên GitHub; 16 thay đổi RACI chờ PM duyệt.
 3. Tổng effort gồm dự phòng `397.90 giờ` vẫn nhỏ hơn capacity `1.069.71 giờ`; còn `671.81 giờ`, không có tình trạng vượt capacity. Khả thi về dữ liệu/phần cứng có điều kiện: UCI công bố PhiUSIIL CC BY 4.0 với 235.795 mẫu, nhưng nhóm chưa có bằng chứng đã tải/kiểm tra dataset hoặc xác minh cấu hình máy thật.

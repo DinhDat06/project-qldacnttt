@@ -4,13 +4,13 @@
 
 - **Dự án:** Ứng dụng trí tuệ nhân tạo xây dựng hệ thống tự động phát hiện URL và website lừa đảo (Phishing)
 - **Nhóm:** `nhom6-66httt2` — lớp `QLDACNTT-66HTTT2`
-- **Thời lượng lập kế hoạch:** 156 ngày (≈ 22,29 tuần; 21/12/2026 → 25/05/2027) theo CR-02 (đề xuất gia hạn thêm 100 ngày, chờ duyệt); trước đó là 8 tuần (hạn 14/02/2027) theo hồ sơ tổng quan dự án.
+- **Thời lượng lập kế hoạch:** 156 ngày (≈ 22,29 tuần; ngày 0 = 01/12/2026 → hạn 05/05/2027) theo CR-02 (đề xuất, chờ duyệt); trước đó kế hoạch dùng khung 8 tuần (56 ngày) theo hồ sơ tổng quan, hạn gốc của học phần là 14/02/2027.
 - **Thành viên:** lấy theo `danhsachnhom.md`. Tên “Chu Minh” được chuẩn hóa thành **Chu Văn Minh** theo hồ sơ nhóm.
 - **Căn cứ:** hồ sơ thành viên, tuyên bố phạm vi, WBS, RACI và tài liệu cấu hình GitHub Project của Task 01/02.
 
 > **Trạng thái số liệu:** Vai trò và phạm vi dự án được lấy từ hồ sơ. Mức 16 giờ rảnh/tuần/người do nhóm thống nhất tạm thời (xem C09 trong file 04); phần diễn giải giờ theo tuần (mục 4.1) là **số liệu giả định phục vụ bài thực hành**, không phải thời khóa biểu thực tế; cấu hình máy (mục 5.1) của cả 4 thành viên đã được xác minh bằng ảnh chụp hệ thống. Bảng giờ dưới đây là **giả định lập kế hoạch đồng đều**, còn Skill Matrix là **đánh giá sơ bộ theo vai trò được giao**, không phải kết quả kiểm tra hoặc xác nhận năng lực cá nhân. Cần các thành viên rà soát trước khi dùng làm baseline chính thức.
 
-> **Cập nhật theo CR-02 (đề xuất, chờ duyệt):** khung thời gian đổi từ 56 ngày (8 tuần) sang **156 ngày (≈ 22,29 tuần, hạn 25/05/2027)**. Quỹ giờ khả dụng tính lại: **267.43 giờ/người, 1069.71 giờ toàn nhóm** (trước đây 96 và 384 giờ). Phạm vi, 38 gói WBS, E/σ, phân công và cấu hình máy **không đổi**; mức Utilization giảm tương ứng.
+> **Cập nhật theo CR-02 (đề xuất, chờ duyệt):** khung thời gian đổi từ 56 ngày (8 tuần) sang **156 ngày (≈ 22,29 tuần, từ 01/12/2026 đến hạn 05/05/2027)**. Quỹ giờ khả dụng tính lại: **267.43 giờ/người, 1069.71 giờ toàn nhóm** (trước đây 96 và 384 giờ). Phạm vi, 38 gói WBS, E/σ, phân công và cấu hình máy **không đổi**; mức Utilization giảm tương ứng.
 
 ## 2. RBS — Cấu trúc phân rã nguồn lực
 

@@ -3,8 +3,9 @@
 ## 1. Cơ sở đánh giá
 
 - **Dự án:** Ứng dụng AI phát hiện URL và website lừa đảo (Phishing), nhóm `nhom6-66httt2`.
-- **Thời lượng baseline:** 8 tuần; nhóm thống nhất tạm dùng **16 giờ rảnh/người/tuần** sau khi trừ lịch học/thi; từng thành viên cần xác nhận lại lịch thực tế. Focus Factor `0.75`.
-- **Capacity mỗi người:** `8 × 16 × 0.75 = 96 giờ`, tương đương **12 giờ hữu dụng/người/tuần**; tổng capacity nhóm là `384 giờ`.
+> (đã cập nhật theo CR-02: khung 156 ngày, hạn 25/05/2027)
+- **Thời lượng baseline:** 156 ngày (22,29 tuần), từ `21/12/2026` đến hạn chót `25/05/2027`; phạm vi theo lịch TH4 kết thúc dự kiến `31/03/2027`. Đã gia hạn từ khung 56 ngày/8 tuần (hạn cũ `14/02/2027`) theo CR-02 đang chờ duyệt.
+- **Capacity mỗi người:** `156/7 × 16 × 0.75 = 267.43 giờ` (12 giờ hữu dụng/người/tuần); tổng capacity nhóm là `1.069.71 giờ`.
 - **Demand:** tổng E Bottom-Up của 38 gói WBS cấp 3 là `346.00 giờ`, chưa gồm Contingency Reserve 15% (`51.90 giờ`). Demand kế hoạch gồm dự phòng là `397.90 giờ`.
 - **Nguồn đối chiếu:** [Bảng PERT WBS](./02_bang_uoc_luong_pert_wbs.md), [Cơ cấu và năng lực nguồn lực](./01_co_cau_va_nang_luc_nguon_luc.md), [Tuyên bố phạm vi](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md), [Bảng ánh xạ WBS-Issues](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
@@ -16,28 +17,29 @@ Demand dưới đây phân bổ E theo phân công trước Resource Smoothing. 
 
 | Thành viên | Vai trò | Available Hours | E được giao trước cân bằng | Utilization | Trạng thái |
 | --- | --- | ---: | ---: | ---: | --- |
-| Nguyễn Đình Đạt (`DinhDat06`) | PM | 96 | 63.33 | 65.97% | Tối ưu |
-| Khuất Duy Sơn (`SonKhuat080706`) | BA | 96 | 70.16 | 73.08% | Tối ưu |
-| Chu Văn Minh (`minhhihi01`) | Dev/AI | 96 | 178.67 | 186.11% | **Quá tải** |
-| Đỗ Mạnh Hùng (`glitchez1761`) | QA/PMO | 96 | 33.83 | 35.24% | Dư tải |
-| **Tổng nhóm** | | **384** | **345.99\*** | **90.10%\*** | **Cần cân bằng tải (Minh > 100%)** |
+| Nguyễn Đình Đạt (`DinhDat06`) | PM | 267.43 | 63.33 | 23.68% | Dư tải |
+| Khuất Duy Sơn (`SonKhuat080706`) | BA | 267.43 | 70.16 | 26.24% | Dư tải |
+| Chu Văn Minh (`minhhihi01`) | Dev/AI | 267.43 | 178.67 | 66.81% | Tối ưu |
+| Đỗ Mạnh Hùng (`glitchez1761`) | QA/PMO | 267.43 | 33.83 | 12.65% | Dư tải |
+| **Tổng nhóm** | | **1.069.71** | **345.99\*** | **32.34%\*** | **Tối ưu hóa chênh lệch tải** |
 
-`Utilization = E được giao / Available Hours × 100%`. Mức `35.24%` thuộc Dư tải (`< 60%`); `65.97%` và `73.08%` thuộc Tối ưu (`60%–85%`); `186.11%` thuộc Quá tải (`> 100%`). Tổng từng người có thể lệch `0.01 giờ` so với `346.00` do cộng các E đã làm tròn hai chữ số trong bảng PERT.
+`Utilization = E được giao / Available Hours × 100%`. Đạt `23.68%`, Sơn `26.24%`, Hùng `12.65%` thuộc Dư tải (`< 60%`); Minh `66.81%` thuộc Tối ưu (`60%–85%`). Tổng từng người có thể lệch `0.01 giờ` so với `346.00` do cộng các E đã làm tròn hai chữ số trong bảng PERT.
 
 | Kiểm tra giới hạn | Kết quả |
 | --- | ---: |
-| Capacity nhóm trong 8 tuần (`12 giờ hữu dụng/tuần/người`, sau Focus Factor) | 384.00 giờ |
+| Capacity nhóm trong 156 ngày (`12 giờ hữu dụng/tuần/người`, sau Focus Factor) | 1.069.71 giờ |
 | Demand E trước dự phòng | 346.00 giờ |
-| Chênh lệch capacity trước dự phòng | **+38.00 giờ (Đủ tải)** |
+| Chênh lệch capacity trước dự phòng | **+723.71 giờ (Đủ tải)** |
 | Demand gồm dự phòng 15% | 397.90 giờ |
-| Capacity còn lại sau E baseline | 38.00 giờ |
-| Phần dự phòng 15% chưa có capacity bao phủ nếu dùng hết | 13.90 giờ |
+| Capacity còn lại sau E baseline | 723.71 giờ |
+| Capacity còn lại sau cả dự phòng 15% | **671.81 giờ** |
+| Dự phòng 51.90 giờ có capacity bao phủ | Có |
 
 ---
 
 ## 3. Phương án cân bằng tải (Resource Smoothing) và bảng Sau cân bằng
 
-Để xử lý tình trạng quá tải của **Chu Văn Minh (`186.11%`)** và dư tải của **Đỗ Mạnh Hùng (`35.24%`)**, tài liệu ghi nhận phương án **Resource Smoothing đề xuất** — điều chuyển một số gói WBS từ `minhhihi01` sang `glitchez1761`, `DinhDat06` và `SonKhuat080706`, giữ nguyên Acceptance Criteria và Out-of-Scope. Mức quá tải của Minh là kết quả ước lượng trước cân bằng: `178.67 giờ / 96 giờ = 186.11%`; nguyên nhân là phần lớn gói kỹ thuật đang dồn vào cùng một người, gồm WBS, thu thập/làm sạch dữ liệu, trích xuất đặc trưng, huấn luyện/đánh giá mô hình và API/tích hợp. Đây không phải số giờ thực tế đã làm. Phương án mới được phản ánh trong cột người phụ trách của PERT nhưng **đang chờ PM duyệt và chưa được xác nhận là đã cập nhật trên GitHub Project**.
+Để giảm chênh lệch tải và SPOF, tài liệu ghi nhận phương án **Resource Smoothing đề xuất** — điều chuyển một số gói WBS từ `minhhihi01` sang `glitchez1761`, `DinhDat06` và `SonKhuat080706`, giữ nguyên Acceptance Criteria và Out-of-Scope. Chênh lệch trước cân bằng là `66.81% − 12.65% = 54.16 điểm phần trăm`, chủ yếu do Minh nhận phần lớn gói kỹ thuật AI/dữ liệu/API trong khi Hùng còn dư tải; sau cân bằng, chênh lệch giảm còn `34.40% − 30.79% = 3.61 điểm phần trăm`. Minh không còn ở trạng thái quá tải theo khung 156 ngày, nhưng việc phân tán trách nhiệm vẫn giảm SPOF và tận dụng kỹ năng. Phương án mới được phản ánh trong cột người phụ trách của PERT nhưng **đang chờ PM duyệt và chưa được xác nhận là đã cập nhật trên GitHub Project**.
 
 - **Chuyển sang Đỗ Mạnh Hùng (`glitchez1761`) (`+50.33 giờ`):** `#24` (`4.1.1`: `6.33h`), `#25` (`4.1.2`: `4.50h`), `#18` (`3.1.2`: `9.00h`), `#23` (`3.3.3`: `9.00h`), `#16` (`2.3.2`: `8.33h`), `#29` (`4.3.2`: `9.00h`), `#31` (`5.1.2`: `+4.17h`).
 - **Chuyển sang Nguyễn Đình Đạt (`DinhDat06`) (`+19.00 giờ`):** `#12` (`2.1.2`: `8.67h`), `#26` (`4.2.1`: `10.33h`).
@@ -50,13 +52,13 @@ Phân công trước đây khớp với PERT trước khi thay đổi; phân cô
 
 | Thành viên | Vai trò | Available Hours | E trước (giờ) | Utilization trước | **E sau cân bằng (giờ)** | **Utilization sau** | **Giờ điều chuyển (giờ)** | **Cách xử lý** | **Ngày thay đổi** | Trạng thái sau |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
-| Nguyễn Đình Đạt (`DinhDat06`) | PM | 96 | 63.33 | 65.97% | **82.33** | **85.76%** | **+19.00** | Resource Smoothing | 14/12/2026 | Cận biên (Đạt ≤ 100%) |
-| Khuất Duy Sơn (`SonKhuat080706`) | BA | 96 | 70.16 | 73.08% | **87.50** | **91.15%** | **+17.34** | Resource Smoothing | 14/12/2026 | Cận biên (Đạt ≤ 100%) |
-| Chu Văn Minh (`minhhihi01`) | Dev/AI | 96 | 178.67 | 186.11% | **92.00** | **95.83%** | **-86.67** | Resource Smoothing | 14/12/2026 | Cận biên (Đạt ≤ 100%) |
-| Đỗ Mạnh Hùng (`glitchez1761`) | QA/PMO | 96 | 33.83 | 35.24% | **84.16** | **87.67%** | **+50.33** | Resource Smoothing | 14/12/2026 | Cận biên (Đạt ≤ 100%) |
-| **Tổng nhóm** | | **384** | **345.99\*** | **90.10%\*** | **345.99\*** | **90.10%\*** | **0.00** | **Resource Smoothing** | **14/12/2026** | **Đề xuất; chờ PM duyệt** |
+| Nguyễn Đình Đạt (`DinhDat06`) | PM | 267.43 | 63.33 | 23.68% | **82.33** | **30.79%** | **+19.00** | Resource Smoothing | 14/12/2026 | Dư tải |
+| Khuất Duy Sơn (`SonKhuat080706`) | BA | 267.43 | 70.16 | 26.24% | **87.50** | **32.72%** | **+17.34** | Resource Smoothing | 14/12/2026 | Dư tải |
+| Chu Văn Minh (`minhhihi01`) | Dev/AI | 267.43 | 178.67 | 66.81% | **92.00** | **34.40%** | **-86.67** | Resource Smoothing | 14/12/2026 | Dư tải |
+| Đỗ Mạnh Hùng (`glitchez1761`) | QA/PMO | 267.43 | 33.83 | 12.65% | **84.16** | **31.47%** | **+50.33** | Resource Smoothing | 14/12/2026 | Dư tải |
+| **Tổng nhóm** | | **1.069.71** | **345.99\*** | **32.34%\*** | **345.99\*** | **32.34%\*** | **0.00** | **Resource Smoothing** | **14/12/2026** | **Đề xuất; chờ PM duyệt** |
 
-> **Kết quả tính toán:** Với E baseline chưa gồm dự phòng, không thành viên nào vượt 100%; mức cao nhất `95.83%`, thấp nhất `85.76%`, chênh lệch **10.07 điểm phần trăm** (đạt khuyến nghị `≤ 20` điểm). Đây chưa phải xác nhận phân công thực tế vì RACI và Project assignees còn phải đồng bộ.
+> **Kết quả tính toán:** Với E baseline chưa gồm dự phòng, các utilization sau cân bằng đều Dư tải: cao nhất `34.40%`, thấp nhất `30.79%`, chênh lệch **3.61 điểm phần trăm** (đạt khuyến nghị `≤ 20` điểm). Utilization thấp là do capacity cả nhóm tăng theo khung 156 ngày trong khi tổng E giữ nguyên. Đây chưa phải xác nhận phân công thực tế vì RACI và Project assignees còn phải đồng bộ.
 
 ### Mức tải khi cộng 26 giờ đào tạo/Pair Work
 
@@ -64,19 +66,19 @@ Giờ đào tạo và mentor lấy theo kế hoạch tại Mục 3.2 của [file
 
 | Thành viên | E sau cân bằng (giờ) | Giờ đào tạo/Pair Work | Tổng effort (giờ) | Available Hours | Utilization sau đào tạo |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Nguyễn Đình Đạt (`DinhDat06`) | 82.33 | 6 | 88.33 | 96 | **92.01%** |
-| Khuất Duy Sơn (`SonKhuat080706`) | 87.50 | 6 | 93.50 | 96 | **97.40%** |
-| Chu Văn Minh (`minhhihi01`) | 92.00 | 3 | 95.00 | 96 | **98.96%** |
-| Đỗ Mạnh Hùng (`glitchez1761`) | 84.16 | 11 | 95.16 | 96 | **99.13%** |
-| **Tổng nhóm** | **345.99** | **26** | **371.99** | **384** | **96.87%** |
+| Nguyễn Đình Đạt (`DinhDat06`) | 82.33 | 6 | 88.33 | 267.43 | **33.03%** |
+| Khuất Duy Sơn (`SonKhuat080706`) | 87.50 | 6 | 93.50 | 267.43 | **34.96%** |
+| Chu Văn Minh (`minhhihi01`) | 92.00 | 3 | 95.00 | 267.43 | **35.52%** |
+| Đỗ Mạnh Hùng (`glitchez1761`) | 84.16 | 11 | 95.16 | 267.43 | **35.58%** |
+| **Tổng nhóm** | **345.99** | **26** | **371.99** | **1.069.71** | **34.77%** |
 
-**Điều kiện trước khi áp dụng:** Có **16 mã WBS** được đề xuất đồng bộ người `R` với cột Người phụ trách trong [bảng PERT](./02_bang_uoc_luong_pert_wbs.md); thay đổi RACI đã ghi vào Change Log và đang chờ PM duyệt. Chỉ sau khi được duyệt mới đổi Assignee/Estimate và ngày trên Project. Không coi danh sách điều chuyển bên trên là thay đổi đã được thực thi. Dự phòng `51.90 giờ` là buffer riêng; nếu dùng hết, tổng effort `397.90 giờ` vượt capacity nhóm `384 giờ` `13.90 giờ`, nên cần tăng capacity hoặc điều chỉnh lịch được duyệt, không thể ghi là đã nằm trong capacity.
+**Điều kiện trước khi áp dụng:** Có **16 mã WBS** được đề xuất đồng bộ người `R` với cột Người phụ trách trong [bảng PERT](./02_bang_uoc_luong_pert_wbs.md); thay đổi RACI đã ghi vào Change Log và đang chờ PM duyệt. Chỉ sau khi được duyệt mới đổi Assignee/Estimate và ngày trên Project. Không coi danh sách điều chuyển bên trên là thay đổi đã được thực thi. Dự phòng `51.90 giờ` là buffer riêng; tổng effort có dự phòng là `397.90 giờ`, vẫn còn `671.81 giờ` capacity sau dự phòng, không tồn tại tình trạng vượt capacity.
 
 ### 3.1. Resource Leveling — đề xuất lịch 38 Issue
 
 Theo GitHub, các Issue WBS là `#1–#3` và `#5–#39` (38 Issue); `#4` là CR-01, không thuộc WBS. Issue `#19` đã đóng ngày `18/12/2026`. PERT E của `#19–#22` là `12.67 + 13.33 + 12.67 + 13.33 = 52.00 giờ`; đây là effort ước lượng, không phải giờ đã ghi nhận. Mô tả GitHub hiện dồn các ngày dự kiến của nhóm việc này vào khoảng `14–21/12/2026`, trong khi giới hạn lập lịch là `12 giờ/người/tuần`. Đề xuất dưới đây dời các việc phụ thuộc; riêng `#20` bắt đầu sau `#16` và `#18`, `#21` sau `#18` và `#19`, `#22` sau `#21`, `#23` sau `#22`.
 
-**Cơ sở lập lịch:** cửa sổ 8 tuần tính từ `21/12/2026` đến `14/02/2027`; effort lấy từ E trong PERT, người phụ trách và quan hệ phụ thuộc lấy theo PERT/GitHub. Effort gói có nhiều người phụ trách chia đều giữa các assignee như quy ước ở trên. `26 giờ` đào tạo/Pair Work (Đạt 6h, Sơn 6h, Minh 3h, Hùng 11h) được tính vào giới hạn tuần và đặt trước phần việc. Với Issue đã đóng, GitHub không có Start Date thực tế; cột Start Date ghi ngày tạo Issue để làm mốc hồ sơ, không khẳng định ngày bắt đầu làm. Target Date là ngày đóng thực tế. Với Issue đang mở, cả hai ngày là lịch **đề xuất**, chưa phải trường ngày đã cập nhật trên GitHub Project.
+**Cơ sở lập lịch:** Lịch đề xuất tại TH3 được lập trong cửa sổ cũ 8 tuần `21/12/2026–14/02/2027`; CR-02 mở khung 156 ngày đến `25/05/2027`, nhưng đây không thay Schedule Baseline chính thức của TH4. Schedule Baseline chính thức là bảng trong `04-lich-bieu-va-duong-gang/03_bieu_do_gantt_va_toi_uu_tien_do.md`. Effort lấy từ E trong PERT, người phụ trách và quan hệ phụ thuộc lấy theo PERT/GitHub. Effort gói có nhiều người phụ trách chia đều giữa các assignee như quy ước ở trên. `26 giờ` đào tạo/Pair Work (Đạt 6h, Sơn 6h, Minh 3h, Hùng 11h) được tính vào giới hạn tuần và đặt trước phần việc. Với Issue đã đóng, GitHub không có Start Date thực tế; cột Start Date ghi ngày tạo Issue để làm mốc hồ sơ, không khẳng định ngày bắt đầu làm. Target Date là ngày đóng thực tế. Với Issue đang mở, cả hai ngày là lịch **đề xuất**, chưa phải trường ngày đã cập nhật trên GitHub Project.
 
 > **Sai khác cần PM rà soát:** GitHub ghi `#9` đã đóng ngày `14/12/2026` dù khai báo phụ thuộc `#8` (hiện vẫn đang mở); tương tự, `#19` đã đóng ngày `18/12/2026` nhưng khai báo phụ thuộc `#18` (đang mở). Bảng giữ nguyên ngày đóng thực tế của hai Issue, không diễn giải việc đóng là bằng chứng các phụ thuộc đã hoàn tất.
 
@@ -161,12 +163,12 @@ Theo GitHub, các Issue WBS là `#1–#3` và `#5–#39` (38 Issue); `#4` là CR
 | Ngân sách API/hosting là bao nhiêu? | **0 VNĐ theo baseline.** | Không dùng API trả phí, VPS hoặc hosting/database trả phí; demo FastAPI cục bộ. Chỉ cân nhắc dịch vụ miễn phí nếu điều khoản phù hợp và PM duyệt, không ghi nhận là tài nguyên đã sẵn có. |
 | Hết hạn mức miễn phí thì làm gì? | **Fallback cục bộ, không mua thêm hoặc tìm cách vượt giới hạn.** | Chuyển sang mô hình Scikit-learn nhẹ trên CPU, giảm batch/kích thước thử nghiệm, chạy FastAPI localhost hoặc demo API/CLI. Nếu vẫn không đáp ứng tiêu chí, báo PM để điều chỉnh phạm vi/lịch bằng Change Request; không phụ thuộc GPU/API trả phí. |
 
-**Điều kiện khả thi về tiến độ:** E cơ sở `346.00 giờ` cộng `26 giờ` đào tạo/Pair Work là `371.99 giờ`, dưới capacity nhóm `384 giờ` về tổng lượng. Tuy nhiên, lịch phụ thuộc với giới hạn `12 giờ/người/tuần` kết thúc `23/02/2027`, vượt cửa sổ 8 tuần đến `14/02/2027`; đây là xung đột tiến độ, không được kết luận là lịch 8 tuần đã khả thi. Nếu dùng hết reserve, tổng `397.90 giờ` còn vượt capacity `13.90 giờ`.
+**Điều kiện khả thi về tiến độ:** E cơ sở `346.00 giờ` cộng `26 giờ` đào tạo/Pair Work là `371.99 giờ`, dưới capacity nhóm `1.069.71 giờ` theo khung 156 ngày. Lịch Resource Leveling đề xuất vẫn kết thúc `23/02/2027`, còn baseline CPM chính thức kết thúc `31/03/2027`; hạn chót mới `25/05/2027` còn dự trữ dự án `55 ngày` theo CR-02. CR-02 chỉ là đề xuất chờ duyệt, nên mức đạt hạn phải ghi là có điều kiện. Capacity còn `671.81 giờ` sau dự phòng `51.90 giờ`.
 
 ---
 
 ## 6. Kết luận
 
-1. Phân bổ sau Resource Smoothing có utilization `85.76%–95.83%`; khi cộng `26 giờ` đào tạo/Pair Work, tải dự kiến lần lượt là Đạt `92.01%`, Sơn `97.40%`, Minh `98.96%`, Hùng `99.13%`.
-2. Kế hoạch 38 Issue giữ trần `12 giờ/người/tuần` theo mô hình ước lượng, nhưng không vừa trong 8 tuần: lịch đề xuất kết thúc `23/02/2027`. Các ngày mở Issue là đề xuất, chưa được áp dụng trên GitHub; 16 thay đổi RACI chờ PM duyệt.
-3. Nếu dùng hết contingency reserve `51.90 giờ`, tổng effort `397.90 giờ` vượt capacity `13.90 giờ`. Khả thi về dữ liệu/phần cứng có điều kiện: UCI công bố PhiUSIIL CC BY 4.0 với 235.795 mẫu, nhưng nhóm chưa có bằng chứng đã tải/kiểm tra dataset hoặc xác minh cấu hình máy thật.
+1. Phân bổ sau Resource Smoothing có utilization `30.79%–34.40%`; khi cộng `26 giờ` đào tạo/Pair Work, tải dự kiến lần lượt là Đạt `33.03%`, Sơn `34.96%`, Minh `35.52%`, Hùng `35.58%`. Các mức đều Dư tải.
+2. Kế hoạch 38 Issue vẫn giữ giới hạn lịch TH3 đã lập, nhưng resource capacity mới không còn là nút thắt chính; chuỗi phụ thuộc tuần tự là nguồn quyết định baseline 101 ngày. Các ngày mở Issue là đề xuất, chưa được áp dụng trên GitHub; 16 thay đổi RACI chờ PM duyệt.
+3. Tổng effort gồm dự phòng `397.90 giờ` vẫn nhỏ hơn capacity `1.069.71 giờ`; còn `671.81 giờ`, không có tình trạng vượt capacity. Khả thi về dữ liệu/phần cứng có điều kiện: UCI công bố PhiUSIIL CC BY 4.0 với 235.795 mẫu, nhưng nhóm chưa có bằng chứng đã tải/kiểm tra dataset hoặc xác minh cấu hình máy thật.

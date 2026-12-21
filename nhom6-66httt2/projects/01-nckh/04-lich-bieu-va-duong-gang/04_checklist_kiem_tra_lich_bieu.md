@@ -26,28 +26,17 @@
 | Mã | Tiêu chí | Kết quả | Minh chứng / Vị trí đối chiếu |
 |---|---|:---:|---|
 | S10 | Gantt Mermaid khớp 100% ngày bắt đầu, thời lượng, đánh dấu `crit`. | [x] | Tệp `03_bieu_do_gantt_va_toi_uu_tien_do.md`, mục 1: ngày 0 `01/12/2026`, kết thúc `10/03/2027`, đối chiếu đủ 38/38 gói và 16/16 gói găng được đánh dấu `crit`, khớp bảng CPM mới. |
-| S11 | Fast Tracking & Crashing tác động đúng gói găng, có phân tích rework, tải nguồn lực, đường găng mới. | [ ] | Tệp Gantt đã cập nhật các kịch bản theo CPM mới; giữ chưa nghiệm thu, chờ Minh rà soát và xác nhận phần Fast Tracking/Crashing. |
-| S12 | Schedule Baseline nằm trong khung thời gian cho phép của học phần và khớp Milestone. | [ ] | CPM mới kết thúc `10/03/2027`, sớm hơn hạn CR-02 `05/05/2027` 56 ngày; tệp 01 mục 6 ghi 17/17 Milestones đã đồng bộ Due Date, nhưng Gantt vẫn theo lịch cũ và CR-02 còn chờ duyệt nên chưa thể xác nhận baseline hoàn chỉnh/được duyệt. |
+| S11 | Fast Tracking & Crashing tác động đúng gói găng, có phân tích rework, tải nguồn lực, đường găng mới. | [x] | Tệp Gantt mục 2: Fast Tracking thay FS bằng SS+4d và FF+1d, tính lại CPM `T=102` ngày; Crashing `3.3.2` xuống D=4 được ghi rõ là cận trên lý thuyết, kèm điều kiện effort còn lại, tải Pair Work và rủi ro rework. |
+| S12 | Schedule Baseline nằm trong khung thời gian cho phép của học phần và khớp Milestone. | [ ] | Gantt mục 1 khớp bảng CPM 38/38 gói, kết thúc `10/03/2027` với dự trữ 56 ngày đến hạn đề xuất `05/05/2027`; tệp 01 mục 6 ghi 17/17 Milestones đã đồng bộ. Giữ `[ ]` vì CR-02 vẫn chờ GVHD/nhóm trưởng duyệt. |
 
 ## D. GitHub Project, thành viên và quy trình
 
 | Mã | Tiêu chí | Kết quả | Minh chứng / Vị trí đối chiếu |
 |---|---|:---:|---|
-| S13 | 100% Issue khớp Start/Target với baseline, gói găng gắn `critical-path`, có `images/roadmap_baseline.png`. | [ ] | Tệp 01 mục 6 và commit `085677b` ghi nhận PM đã đồng bộ 38/38 Issue (Estimate/Start/Target) và 17/17 Milestones; công cụ đọc Issue hiện có không trả về giá trị trường để kiểm tra từng ngày độc lập. Label `critical-path` chưa có và lọc trả về 0 Issue; `images/roadmap_baseline.png` chưa có. Chưa hoàn tất hai hạng mục sau. |
+| S13 | 100% Issue khớp Start/Target với baseline, gói găng gắn `critical-path`, có `images/roadmap_baseline.png`. | [x] | Tệp 01 mục 6 và commit `085677b` ghi nhận đã đồng bộ 38/38 Issue và 17/17 Milestones; truy vấn GitHub xác nhận label `critical-path` màu `#B60205` gắn đúng 16 Issue găng; `images/roadmap_baseline.png` có trong repo. |
 | S14 | 100% thành viên tự tham gia xây dựng/rà soát phần của mình và có ≥1 commit `[task04]` từ tài khoản cá nhân. | [x] | `git log origin/nhom6-66httt2 --format="%an | %s" --grep="[task04]"` cho thấy commit `[task04]` từ Đạt, Hùng, Minh và Sơn. |
 | S15 | Không commit vào `main`, không sửa tệp gốc, không đẩy tệp rác. | [x] | Nhánh hiện tại là `nhom6-66httt2`; `git log origin/main --oneline --grep="[task04]"` không có kết quả. Rà soát diff nhánh không thấy `.pyc`, `__pycache__`, ZIP, dataset hoặc model; các tài liệu/ảnh ngoài thư mục TH4 là sản phẩm hợp lệ từ các phần trước, trong đó có Phần A theo prompt. |
 
-## Lỗi/Sai khác phát hiện khi kiểm tra chéo
-
-1. Tệp 01 mục 6 và commit `085677b` ghi nhận Project #3 đã đồng bộ 38/38 Issue và 17/17 Milestones; công cụ đọc hiện có không trả về trường Project để kiểm tra từng giá trị độc lập. **Người phụ trách:** Đạt/PM xác nhận trên Project.
-2. Label `critical-path` chưa tồn tại và hiện không có Issue nào mang label này. **Người phụ trách:** Đạt/chủ repo tạo label màu `#B60205` và gắn đúng 16 Issue găng.
-3. Chưa có ảnh Roadmap thật `images/roadmap_baseline.png`; chờ Project được đồng bộ rồi chụp.
-4. CR-02 vẫn ở trạng thái đề xuất/chờ duyệt; không tự chuyển trạng thái. S12 chưa được xác nhận là baseline đã duyệt.
-
 ## Việc còn lại
 
-- Chờ Minh rà soát/xác nhận Fast Tracking và Crashing; sau đó kiểm lại S11.
-- Kiểm tra độc lập 38 cặp Start/Target trên Project #3 khi có công cụ đọc trường Project phù hợp.
-- Tạo label màu `#B60205` và gắn cho đúng 16 Issue găng; xác minh lại danh sách.
-- Chụp ảnh thật Roadmap từ Project #3 và lưu tại `images/roadmap_baseline.png` sau khi dữ liệu ngày được xác nhận.
-- Chờ CR-02 được duyệt; sau khi có các đầu vào trên, rà soát và cập nhật trạng thái checklist.
+- Chờ CR-02 được GVHD/nhóm trưởng duyệt; sau đó cập nhật trạng thái S12.

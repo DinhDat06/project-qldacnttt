@@ -102,7 +102,7 @@ Gói `3.3.2` (Issue #22) bị trễ 7 ngày: `D = 8 + 7 = 15 ngày`, từ ES `38
 
 ### 2.2 Fast Tracking
 
-Áp dụng quan hệ `3.3.3 SS+4d` so với `3.3.2` thay cho `FS` trong kịch bản trễ. `3.3.3` bắt đầu tại ES `38 + 4 = 42`, kết thúc ở EF `48`; chạy lại CPM cho `T_dự_án = 96 ngày`, kết thúc `06/03/2027`, rút ngắn `11 ngày` so với kịch bản trễ 107 ngày. Mức rút phụ thuộc cách chồng ngày `+4d`; đổi sang SS+k khác có thể làm đường găng mới.
+Áp dụng đồng thời `3.3.3 SS+4d` và `3.3.3 FF+1d` so với `3.3.2`, thay cho quan hệ `FS`. Ràng buộc SS đặt ES của `3.3.3` không sớm hơn `38 + 4 = 42`; ràng buộc FF đặt EF không sớm hơn EF của `3.3.2 + 1 = 54`, nên ES của `3.3.3` thành `48` và EF thành `54`. Chạy lại CPM cho `T_dự_án = 102 ngày`, kết thúc `12/03/2027`, rút ngắn `5 ngày` so với kịch bản trễ 107 ngày. Ràng buộc FF+1d giữ thứ tự hoàn tất hợp lý; Fast Tracking chỉ chồng một phần công việc, không cho phép gói kiểm thử kết thúc trước gói so sánh mô hình.
 
 Rủi ro: kết quả mô hình chưa ổn định có thể buộc kiểm thử/phiên bản mô hình phải làm lại; nếu hợp đồng dữ liệu thay đổi, gói 3.3.3 và 4.2.2 có thể phát sinh rework.
 
@@ -112,7 +112,7 @@ Thực hiện Pair Work `3.3.2` giữa Minh và Đạt, hai người tạo quỹ
 
 `D_mới = ceil(13.33 / 24 × 7) = ceil(3.89) = 4 ngày`.
 
-Trong kịch bản trễ, rút duration `3.3.2` từ `15` còn `4` ngày, rút `11 ngày`; chạy lại CPM cho `T_dự_án = 96 ngày`, kết thúc `06/03/2027`. Đây là effort gói, không cộng 2 giờ chuyển giao vào E; Pair Work và tải nguồn lực cần PM xác nhận trước khi áp dụng.
+Mức nén tối đa giả định toàn bộ `13.33 giờ` effort của `3.3.2` vẫn còn tại thời điểm áp dụng Pair Work và hai người có thể cùng dành `24 giờ/tuần`; khi đó tính lại toàn bộ D từ `E` cho kết quả `ceil(13.33 / 24 × 7) = 4 ngày`. Trong kịch bản trễ, D giảm từ `15` xuống `4` ngày, tức giả định nén xóa cả 7 ngày trễ và thêm 4 ngày so với baseline; CPM là `96 ngày`, kết thúc `06/03/2027` (rút tối đa `11 ngày` so với kịch bản trễ). Đây là **cận trên lý thuyết**, không phải dự báo nếu công việc đã thực hiện một phần. Nếu 7 ngày trễ đã xảy ra hoặc đã có tiến độ thực tế, phải ước lượng effort còn lại rồi tính lại duration/CPM; không được áp dụng `D=4` mặc định. Chưa tính 2 giờ chuyển giao vào E; Pair Work và tải nguồn lực cần PM xác nhận trước khi áp dụng.
 
 Chi phí chuyển giao ước tính `2 giờ`; đây là ước lượng Pair Work, không được cộng vào E gói theo quy ước chung.
 
@@ -121,27 +121,27 @@ Chi phí chuyển giao ước tính `2 giờ`; đây là ước lượng Pair Wo
 | Phương án | Gói găng tác động | Số ngày rút ngắn | Ảnh hưởng Utilization / Chi phí | Rủi ro phát sinh (Rework / Đường găng mới) | Quyết định chọn |
 | --- | --- | ---: | --- | --- | --- |
 | Kịch bản trễ 7 ngày | 3.3.2 | 0 (tăng 7) | Không đổi phân công; không tăng chi phí nhân lực | Đường găng giữ nguyên; nguy cơ kết thúc trễ 7 ngày | Cần theo dõi |
-| Fast Tracking SS+4d | 3.3.3 so với 3.3.2 | 11 ngày so với kịch bản trễ | Không thêm effort cố định; chi phí rework/xem xét | Rework mô hình/hợp đồng; có thể tạo đường găng mới | Chọn nếu kết quả mô hình đủ ổn định |
-| Crashing Pair Work | 3.3.2 | 11 ngày so với kịch bản trễ | Cặp Đạt–Minh; 2 giờ chuyển giao; tải cần xác nhận | Phối hợp kém/lỗi giao tiếp; có thể sinh gói găng khác | Chọn nếu đủ người và chất lượng review |
-| Fast Tracking + Crashing | 3.3.3 và 3.3.2 | 11 ngày so với kịch bản trễ | Chi phí Pair Work 2 giờ cộng rework Fast Tracking | Tích hợp rủi ro kép; cần xem lại CPM và nghiệm thu | Phương án bảo vệ mạnh, chỉ kích hoạt khi cần |
+| Fast Tracking SS+4d, FF+1d | 3.3.3 so với 3.3.2 | 5 ngày so với kịch bản trễ | Không thêm effort cố định; chi phí rework/xem xét | Rework mô hình/hợp đồng; có thể tạo đường găng mới | Chọn nếu kết quả mô hình đủ ổn định |
+| Crashing Pair Work (cận trên) | 3.3.2 | Tối đa 11 ngày so với kịch bản trễ | Cặp Đạt–Minh; 2 giờ chuyển giao; tải cần xác nhận | Cần toàn bộ E còn lại; thực tế có thể giảm ít hơn | Chỉ dùng để tham khảo mức tối đa |
+| Fast Tracking + Crashing (cận trên) | 3.3.3 và 3.3.2 | Tối đa 11 ngày so với kịch bản trễ | Pair Work 2 giờ cộng rework; giả định toàn bộ E còn lại | Tích hợp rủi ro kép; phải kiểm tra lại CPM thực tế | Chỉ kích hoạt sau xác nhận effort còn lại |
 
 | Kịch bản | T_dự_án trước | T_dự_án sau | Ngày kết thúc | Rút so với trễ 7 ngày |
 | --- | ---: | ---: | --- | ---: |
 | Baseline | 100 ngày | 100 ngày | 10/03/2027 | — |
 | Trễ 7 ngày | 100 ngày | 107 ngày | 17/03/2027 | +7 |
-| Fast Tracking SS+4d | 107 ngày | 96 ngày | 06/03/2027 | 11 |
-| Crashing 3.3.2 (D=4) | 107 ngày | 96 ngày | 06/03/2027 | 11 |
-| Fast Tracking + Crashing | 107 ngày | 96 ngày | 06/03/2027 | 11 |
+| Fast Tracking SS+4d, FF+1d | 107 ngày | 102 ngày | 12/03/2027 | 5 |
+| Crashing 3.3.2 (D=4, cận trên) | 107 ngày | 96 ngày | 06/03/2027 | Tối đa 11 |
+| Fast Tracking + Crashing (cận trên) | 107 ngày | 96 ngày | 06/03/2027 | Tối đa 11 |
 
 ### 2.5 Câu hỏi tự đánh giá
 
 - **Câu 3 — nén gói ngoài đường găng:** Không đem TF/rút gói ngoài đường găng làm `T_dự_án` thay đổi trước; ưu tiên gói găng vì TF=0. Dành nén ngoài đường găng sau khi CPM xác nhận gói đã tham gia đường găng mới.
 - **Câu 4 — TF=2 có vô ích không:** Gói gần găng `5.2.1` có TF=2; rút gói này không làm `T_dự_án` thay đổi nếu không tác động chuỗi găng. TF có giá trị quản trị và tránh trễ lan truyền, không áp dụng nén giả định.
-- **Câu 10 — tính lại sau Fast Tracking:** Phải tính lại ES/EF/LS/LF/TF/FF, vì đổi quan hệ FS sang SS có thể làm gói và đường găng sau thay đổi; kết quả kịch bản trên đã chạy lại toàn mạng trước khi công bố số rút.
+- **Câu 10 — tính lại sau Fast Tracking:** Phải tính lại ES/EF/LS/LF/TF/FF, vì đổi quan hệ FS sang SS/FF có thể làm gói và đường găng sau thay đổi; kịch bản trên giữ cả SS+4d và FF+1d rồi chạy lại toàn mạng.
 
 ### 2.6 Kết luận
 
-Baseline `100 ngày` kết thúc `10/03/2027`; trễ 7 ngày làm `107 ngày`, kết thúc `17/03/2027`, vẫn nằm trong dự trữ `56 ngày` so với hạn `05/05/2027` theo CR-02. Với Fast Tracking hoặc Crashing, CPM về `96 ngày`, kết thúc `06/03/2027`, bảo vệ thêm đệm dự án. Vì thời gian trễ giả lập vẫn nằm trong dự trữ, nén tiến độ là tùy chọn chứ không bắt buộc.
+Baseline `100 ngày` kết thúc `10/03/2027`; trễ 7 ngày làm `107 ngày`, kết thúc `17/03/2027`, vẫn nằm trong dự trữ `56 ngày` so với hạn `05/05/2027` theo CR-02. Fast Tracking có ràng buộc SS+4d và FF+1d cho `102 ngày`, kết thúc `12/03/2027` (rút 5 ngày). Crashing có thể đạt tối đa `96 ngày`, kết thúc `06/03/2027`, chỉ khi toàn bộ effort gói còn lại để Pair Work; nếu công việc đã tiến hành, cần tính lại từ effort thực còn lại. Nén tiến độ là tùy chọn chứ không bắt buộc.
 
 CR-02 đề xuất khung `156 ngày` thay cho hạn gốc `14/02/2027` (`76 ngày` từ 01/12/2026); hạn đề xuất là `05/05/2027`. CR-02 đang chờ GVHD/nhóm trưởng duyệt nên kết luận đạt hạn là **đạt có điều kiện** cho đến khi được duyệt. Không tự duyệt và không đổi phạm vi.
 

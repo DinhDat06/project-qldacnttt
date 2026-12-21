@@ -59,7 +59,7 @@
 | **1.3.2** | Nhận diện, theo dõi và xử lý rủi ro dự án (dữ liệu, kỹ thuật, tiến độ) | **A** | C | C | **R** | I | Theo dõi rủi ro nguồn dữ liệu mở, giới hạn ngân sách `0 VNĐ` & tiến độ |
 | **1.3.3** | Tổ chức họp nhóm định kỳ, kiểm soát thay đổi phạm vi và báo cáo GVHD | **A/R** | I | I | C | I | Họp nhóm hàng tuần, báo cáo GVHD `1–2 tuần/lần`; QA ghi Change Log |
 
-#### Nhóm 2.0 — Khảo sát, Phân tích yêu cầu và Thiết kế hệ thống (`D1` — Tuần 1–2)
+#### Nhóm 2.0 — Khảo sát, Phân tích yêu cầu và Thiết kế hệ thống (`D1` — Mốc 1: hoàn thành 22/01/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -70,7 +70,7 @@
 | **2.3.1** | Thiết kế kiến trúc tổng thể (Tiền xử lý, Mô hình AI, Thành phần xử lý/`FastAPI`, Giao diện/CLI) | **A** | C | **R** | C | I | Kiến trúc đồng bộ `D2` → `D3` → `D4` (`FastAPI`) → `D5` (`Web UI`) |
 | **2.3.2** | Thiết kế luồng xử lý dữ liệu, định dạng kết quả dự đoán và cơ chế xử lý lỗi truy cập | **A** | C | **R** | C | I | Chuẩn hóa đầu ra: nhãn phân loại, xác suất tin cậy, chỉ dấu giải thích & timeout |
 
-#### Nhóm 3.0 — Dữ liệu và Xây dựng mô hình AI (`D2`, `D3` — Mốc 2: Tuần 2–3)
+#### Nhóm 3.0 — Dữ liệu và Xây dựng mô hình AI (`D2`, `D3` — Mốc 2: hoàn thành 14/02/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -82,7 +82,7 @@
 | **3.3.2** | Thử nghiệm, so sánh các mô hình/thuật toán bổ sung (`Scikit-learn` mở rộng hoặc `PyTorch`) | **A** | I | **R** | C | C | `D3` — Tinh chỉnh siêu tham số, so sánh mô hình ML/DL công bằng trên cùng tập |
 | **3.3.3** | Đánh giá hiệu năng mô hình trên tập kiểm thử độc lập và đóng gói mô hình lựa chọn | **A** | I | **R** | C | I | `D3` — Đóng gói `.pkl`/`.joblib`/`.pt`; đối chiếu Accuracy, F1-Score, FPR ≤ 5% |
 
-#### Nhóm 4.0 — Phát triển và Tích hợp nguyên mẫu hệ thống (`D4`, `D5` — Mốc 3: Tuần 4–6)
+#### Nhóm 4.0 — Phát triển và Tích hợp nguyên mẫu hệ thống (`D4`, `D5` — Mốc 3: hoàn thành 08/03/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -93,7 +93,7 @@
 | **4.3.1** | Xây dựng giao diện web minh họa (`Node.js` nếu triển khai) hoặc kịch bản chạy thử qua API/CLI | **A** | **R** | C | C | I | `D5` — Web UI (HTML/CSS/JS hoặc React/Next.js) hiển thị An toàn/Nguy hiểm/Nghi ngờ |
 | **4.3.2** | Tích hợp luồng đầu-cuối (nhập URL, xử lý lỗi truy cập/định dạng, hiển thị kết quả dự đoán) | **A** | C | **R** | C | I | `D4` + `D5` — Kết nối Web UI với FastAPI, đảm bảo phản hồi ≤ 3s (URL) / ≤ 5s (web) |
 
-#### Nhóm 5.0 — Kiểm thử và Đánh giá chất lượng (`D6` — Mốc 4: Tuần 7–8)
+#### Nhóm 5.0 — Kiểm thử và Đánh giá chất lượng (`D6` — Mốc 4: hoàn thành 31/03/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -104,7 +104,7 @@
 | **5.3.1** | Ghi nhận lỗi, khắc phục và kiểm thử lại các kịch bản bị ảnh hưởng | **A** | I | **R** | **R** | I | Dev/AI sửa lỗi mã nguồn; QA/PMO ghi nhận lỗi và kiểm thử hồi quy |
 | **5.3.2** | Lập báo cáo kiểm thử – đánh giá và đối chiếu tiêu chí nghiệm thu | **A** | C | C | **R** | I | `D6` — Tổng hợp số liệu thực nghiệm, phản hồi UAT và phân tích hạn chế tồn tại |
 
-#### Nhóm 6.0 — Hoàn thiện tài liệu, Trình diễn và Bàn giao (`D1`, `D6` — Mốc 4: Tuần 7–8)
+#### Nhóm 6.0 — Hoàn thiện tài liệu, Trình diễn và Bàn giao (`D1`, `D6` — Mốc 4: hoàn thành 31/03/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |

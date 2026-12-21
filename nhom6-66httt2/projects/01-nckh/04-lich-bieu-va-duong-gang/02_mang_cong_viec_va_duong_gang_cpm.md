@@ -299,7 +299,7 @@ flowchart LR
 
 - Giả định độ bất định các gói độc lập; `σ` quy đổi tuyến tính theo quỹ giờ; phân phối tổng xấp xỉ chuẩn.
 - Chưa Resource Leveling: các gói song song cùng một người (ví dụ `minhhihi01` với `3.2.1`, `3.2.2`, `3.3.1`) có thể cạnh tranh giờ công; nếu xếp tuần tự theo người thì lịch thực tế có thể dài hơn 100 ngày. Đệm 56 ngày là phần bảo vệ cho rủi ro này.
-- Tuần bận (Tuần 7) và hạn chót mới 156 ngày (05/05/2027) là **giả định/đề xuất** cần nhóm và giảng viên xác nhận.
+- Tuần Tết (01–07/02/2027) và hạn chót mới 156 ngày (05/05/2027) là **giả định/đề xuất** cần nhóm và giảng viên xác nhận.
 
 ## Trả lời câu hỏi tự đánh giá
 

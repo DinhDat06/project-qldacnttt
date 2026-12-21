@@ -147,7 +147,7 @@ Do chưa có lịch học/thi và lịch bận cá nhân theo từng người, n
 | Đỗ Mạnh Hùng | QA/PMO | 16 | 0.75 | 22.29 | 356.57 | 267.43 | Giả định; diễn giải ở bảng dưới |
 | **Tổng nhóm** |  | **64** | **0.75** | **22.29** | **1426.29** | **1069.71** |  |
 
-Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 16 × 0.75 × 22.29 = 267.43 giờ` (chưa trừ tuần bận Tuần 7: 01–07/02/2027 còn 50% quỹ giờ, tức giảm 6 giờ/người; tuần bận được tính riêng trong Duration ở TH4). Số liệu này khớp với capacity dùng trong [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md).
+Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 16 × 0.75 × 22.29 = 267.43 giờ` (chưa trừ tuần Tết 01–07/02/2027 còn 50% quỹ giờ, tức giảm 6 giờ/người; tuần bận được tính riêng trong Duration ở TH4). Số liệu này khớp với capacity dùng trong [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md).
 
 **Diễn giải giờ rảnh/tuần (giả định, bình quân toàn khung 156 ngày):**
 

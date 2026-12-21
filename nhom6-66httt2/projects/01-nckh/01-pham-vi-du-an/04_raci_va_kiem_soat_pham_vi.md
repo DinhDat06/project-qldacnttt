@@ -235,7 +235,7 @@ flowchart TD
 #### Phiếu yêu cầu thay đổi — CR-02: Gia hạn khung thời gian dự án
 
 - **Mã CR:** `CR-02`
-- **Ngày đề xuất:** `01/12/2026`
+- **Ngày đề xuất:** `21/12/2026`
 - **Người đề xuất:** Nhóm `nhom6-66httt2` (PM Nguyễn Đình Đạt đề xuất; QA/PMO ghi nhận)
 - **Phân loại cấp độ:** Cấp 3 — Thay đổi lớn (Major), vì thay đổi mục tiêu SMART Time-bound và các mốc tiến độ của đường cơ sở.
 
@@ -271,7 +271,7 @@ flowchart TD
 
 | Mã CR | Ngày đề xuất | Người đề xuất | Tóm tắt nội dung thay đổi | Cấp độ | Trạng thái / Quyết định | Ngày chốt | Tài liệu / WBS bị ảnh hưởng |
 | :---: | :---: | :--- | :--- | :---: | :--- | :---: | :--- |
-| `CR-02` | `01/12/2026` | Nhóm `nhom6-66httt2` (PM đề xuất) | Đề xuất điều chỉnh hạn gốc `76` → `156` ngày, hạn `14/02/2027` → `05/05/2027`; không đổi phạm vi | Cấp 3 — Major | Đề xuất — chờ GVHD/nhóm trưởng duyệt | Chưa có | `01_`–`04_`, Project/Milestone; dự kiến Scope Baseline `v1.2` sau khi được duyệt |
+| `CR-02` | `21/12/2026` | Nhóm `nhom6-66httt2` (PM đề xuất) | Đề xuất điều chỉnh hạn gốc `76` → `156` ngày, hạn `14/02/2027` → `05/05/2027`; không đổi phạm vi | Cấp 3 — Major | Đề xuất — chờ GVHD/nhóm trưởng duyệt | Chưa có | `01_`–`04_`, Project/Milestone; dự kiến Scope Baseline `v1.2` sau khi được duyệt |
 | *CR-00* | *12/2026* | *Nhóm `nhom6-66httt2`* | *Thiết lập Đường cơ sở phạm vi ban đầu phiên bản `1.0`–`1.1` (tệp `01_`–`04_`, 38 gói WBS)* | *Baseline* | *Đang rà soát đồng bộ cuối* | *Giai đoạn khởi tạo* | *`01_`, `02_`, `03_`, `04_`* |
 
 *(Các yêu cầu thay đổi phát sinh trong quá trình thực hiện — bao gồm tình huống mô phỏng `[CR-01]` ở Bài thực hành 02 — sẽ được `QA/PMO` cập nhật nối tiếp tại bảng này).*

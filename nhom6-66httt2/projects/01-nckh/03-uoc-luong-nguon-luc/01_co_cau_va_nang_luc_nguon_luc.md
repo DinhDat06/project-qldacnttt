@@ -8,14 +8,14 @@
 - **Thành viên:** lấy theo `danhsachnhom.md`. Tên “Chu Minh” được chuẩn hóa thành **Chu Văn Minh** theo hồ sơ nhóm.
 - **Căn cứ:** hồ sơ thành viên, tuyên bố phạm vi, WBS, RACI và tài liệu cấu hình GitHub Project của Task 01/02.
 
-> **Trạng thái số liệu:** Vai trò và phạm vi dự án được lấy từ hồ sơ. Mức 16 giờ rảnh/tuần/người do nhóm thống nhất tạm thời (xem C09 trong file 04); phần diễn giải giờ theo tuần (mục 4.1) và cấu hình máy (mục 5.1) là **số liệu giả định phục vụ bài thực hành**, không phải thời khóa biểu hay kết quả kiểm kê thực tế. Bảng giờ dưới đây là **giả định lập kế hoạch đồng đều**, còn Skill Matrix là **đánh giá sơ bộ theo vai trò được giao**, không phải kết quả kiểm tra hoặc xác nhận năng lực cá nhân. Cần các thành viên rà soát trước khi dùng làm baseline chính thức.
+> **Trạng thái số liệu:** Vai trò và phạm vi dự án được lấy từ hồ sơ. Mức 16 giờ rảnh/tuần/người do nhóm thống nhất tạm thời (xem C09 trong file 04); phần diễn giải giờ theo tuần (mục 4.1) là **số liệu giả định phục vụ bài thực hành**, không phải thời khóa biểu thực tế; cấu hình máy (mục 5.1) của cả 4 thành viên đã được xác minh bằng ảnh chụp hệ thống. Bảng giờ dưới đây là **giả định lập kế hoạch đồng đều**, còn Skill Matrix là **đánh giá sơ bộ theo vai trò được giao**, không phải kết quả kiểm tra hoặc xác nhận năng lực cá nhân. Cần các thành viên rà soát trước khi dùng làm baseline chính thức.
 
 ## 2. RBS — Cấu trúc phân rã nguồn lực
 
 | Mã RBS | Nhóm nguồn lực | Nguồn lực cần cho dự án | Đơn vị / cách theo dõi | Trạng thái và lưu ý |
 |---|---|---|---|---|
 | 1 | **Nhân lực** | 4 thành viên: PM (Nguyễn Đình Đạt), BA (Khuất Duy Sơn), Dev/AI (Chu Văn Minh), QA/PMO (Đỗ Mạnh Hùng). Cả nhóm phối hợp họp, rà soát và tích hợp; phân công chi tiết theo WBS/RACI. | Person-hours theo WBS và từng thành viên. | Danh tính, vai trò có trong hồ sơ; phân bổ giờ khả dụng bên dưới là giả định đều nhau. |
-| 2 | **Hạ tầng tính toán & thiết bị** | Máy tính cá nhân để soạn tài liệu, lập trình, xử lý dữ liệu và chạy thử; GPU/CPU máy cá nhân nếu phù hợp; Colab miễn phí dự phòng cho notebook/huấn luyện; Kaggle có thể dùng làm nguồn dữ liệu công khai. | CPU/RAM/GPU và dung lượng máy; giờ GPU; dung lượng dữ liệu (GB); tài khoản/nền tảng. | Cấu hình máy dùng mức giả định tại mục 5.1; chưa xác nhận quyền truy cập/tài nguyên Cloud. Không giả định có GPU rời, VPS, database hosting hay thiết bị thu thập riêng. |
+| 2 | **Hạ tầng tính toán & thiết bị** | Máy tính cá nhân để soạn tài liệu, lập trình, xử lý dữ liệu và chạy thử; GPU/CPU máy cá nhân nếu phù hợp; Colab miễn phí dự phòng cho notebook/huấn luyện; Kaggle có thể dùng làm nguồn dữ liệu công khai. | CPU/RAM/GPU và dung lượng máy; giờ GPU; dung lượng dữ liệu (GB); tài khoản/nền tảng. | Cấu hình 4 máy đã xác minh tại mục 5.1; chưa xác nhận quyền truy cập/tài nguyên Cloud. Có 2 GPU rời (Sơn: NVIDIA RTX 3050 6 GB; Minh: AMD RX 6550M 4 GB), không dựa vào GPU rời cho baseline; không giả định có VPS, database hosting hay thiết bị thu thập riêng. |
 | 3 | **Phần mềm, API & dữ liệu** | GitHub repository/Project #3; công cụ tài liệu và sơ đồ; Python và thư viện xử lý dữ liệu/ML; FastAPI; Web UI theo phạm vi; các nguồn URL Phishing/Legitimate công khai. | Tài khoản; phiên bản/phạm vi sử dụng; số mẫu và dung lượng dataset; API/token nếu phát sinh. | Hồ sơ nêu GitHub, Markdown, VS Code, Excel, Draw.io/Mermaid; Python ≥ 3.10, Scikit-learn/PyTorch, Pandas, BeautifulSoup, FastAPI và HTML/CSS/JS hoặc React/Next.js. Chưa xác nhận cài đặt thực tế, lựa chọn frontend/model cuối cùng hoặc API trả phí. |
 | 4 | **Ngân sách & dự phòng** | Chi phí trực tiếp Cloud/API/hosting/tên miền/khảo sát/in ấn; giá trị quy đổi nhân công nếu nhóm và giảng viên thống nhất; dự phòng rủi ro. | VNĐ; cập nhật khi có khoản chi hoặc thay đổi phạm vi được duyệt. | Ràng buộc Task 01 là **chi phí tiền mặt 0 VNĐ**, dùng phần mềm mã nguồn mở và hạ tầng miễn phí. Dự phòng được lập 15% chi phí trực tiếp cơ sở; với cơ sở hiện tại bằng 0 VNĐ thì dự phòng tính ra 0 VNĐ, không phải nguồn tiền đã được cấp. Nhân công quy đổi theo đơn giá giả định 60.000 VNĐ/giờ tại mục 6 của file 02, chỉ để tham khảo, không phải tiền chi ra. |
 
@@ -178,21 +178,28 @@ Cách tính: `Giờ rảnh = Quỹ giờ − Lịch học − Tự học/ôn thi
 
 | Tài nguyên | Nhu cầu dự kiến | Hiện trạng xác minh | Phương án dự phòng |
 |---|---|---|---|
-| Máy cá nhân của 4 thành viên | Chạy IDE, Python, xử lý CSV và kiểm thử API/Web ở quy mô prototype. | Dùng cấu hình giả định ở bảng dưới; cần chạy thử pipeline để xác nhận đủ cho huấn luyện. | Dùng mô hình ML nhẹ và xử lý theo batch; đánh giá dữ liệu/mô hình trên máy trước khi chọn phương án GPU. |
+| Máy cá nhân của 4 thành viên | Chạy IDE, Python, xử lý CSV và kiểm thử API/Web ở quy mô prototype. | Đã có ảnh chụp Settings/DxDiag xác minh cấu hình cả 4 máy ngày 19–21/12/2026 (còn thiếu một số thông số nhỏ, xem bảng dưới). Cần chạy thử pipeline để xác nhận đủ cho huấn luyện. | Dùng mô hình ML nhẹ và xử lý theo batch; đánh giá dữ liệu/mô hình trên máy trước khi chọn phương án GPU. |
 | Google Colab | Có thể dùng notebook và GPU miễn phí khi tác vụ cần tăng tốc. | Hồ sơ dự án cho phép dùng hạ tầng miễn phí; tài khoản, hạn mức và GPU hiện có chưa được xác minh. Không cam kết loại GPU hoặc thời lượng runtime. | CPU máy cá nhân hoặc mô hình nhẹ; giảm batch/độ phức tạp. |
 | Kaggle | Có thể khai thác dataset công khai; compute chỉ dùng nếu thành viên xác nhận quyền truy cập và hạn mức hiện hành. | Chưa xác nhận tài khoản hoặc quota compute. | Tải dataset công khai phù hợp về môi trường được phép sử dụng; tuân thủ điều khoản nguồn. |
 | VPS/hosting/database/thiết bị đo riêng | Không bắt buộc cho prototype theo phạm vi hiện tại. | Chưa có thông tin về tài nguyên sẵn dùng. | Demo cục bộ/hosting miễn phí nếu cần và nếu phù hợp chính sách; không mua dịch vụ khi chưa có phê duyệt thay đổi ngân sách. |
 
-**Cấu hình máy giả định (không phải kết quả kiểm kê):**
+**Cấu hình máy (4/4 máy đã xác minh qua ảnh chụp Settings > Hệ thống > Giới thiệu hoặc DxDiag ngày 19–21/12/2026):**
 
-| Thành viên | CPU | RAM | GPU/VRAM | Dung lượng trống | Hệ điều hành | Việc dự kiến chạy trên máy |
-|---|---|---:|---|---:|---|---|
-| Nguyễn Đình Đạt | 4 nhân / 8 luồng | 8 GB | Tích hợp, không có VRAM riêng | 80 GB | Windows 11 | Tài liệu, xử lý đầu vào URL (4.2.1) |
-| Khuất Duy Sơn | 4 nhân / 8 luồng | 8 GB | Tích hợp, không có VRAM riêng | 80 GB | Windows 11 | Tài liệu, thu thập dữ liệu (3.1.1), giao diện (4.3.1) |
-| Chu Văn Minh | 6 nhân / 12 luồng | 16 GB | Tích hợp, không có VRAM riêng | 120 GB | Windows 11 | Trích xuất đặc trưng, huấn luyện trên CPU (3.2–3.3), API (4.2.2) |
-| Đỗ Mạnh Hùng | 4 nhân / 8 luồng | 8 GB | Tích hợp, không có VRAM riêng | 80 GB | Windows 11 | Làm sạch dữ liệu (3.1.2), tích hợp, kiểm thử (4.3.2, 5.x) |
+| Thành viên | Máy | CPU | RAM | GPU/VRAM | Ổ cứng | Hệ điều hành | Việc dự kiến chạy trên máy | Nguồn |
+|---|---|---|---:|---|---:|---|---|---|
+| Nguyễn Đình Đạt | Lenovo IdeaPad Slim 3 15IRH10 | Intel Core i5-13420H, 2.10 GHz, 8 nhân / 12 luồng* | 16 GB (mức chuẩn hóa kế hoạch); thực tế 24 GB DDR5, 23,7 GB khả dụng, 4800 MT/s | Intel UHD Graphics tích hợp, 128 MB dành riêng, không có GPU rời | 512 GB danh định (Windows hiển thị 477 GB; đã dùng 221 GB, trống 256 GB) | Windows 11 Home Single Language 26H2 | Tài liệu, xử lý đầu vào URL (4.2.1); máy dự phòng RAM lớn khi cần xử lý dữ liệu nặng | Ảnh Settings (Giới thiệu) |
+| Khuất Duy Sơn | Lenovo 83LK (Computer Name: SONPC) | Intel Core i5-12450HX, 8 nhân / 12 luồng* | 16 GB (16384 MB) | Intel UHD Graphics tích hợp + **NVIDIA GeForce RTX 3050 6 GB Laptop GPU rời** (6002 MB VRAM, driver 32.0.15.7705) | 512 GB (mức chuẩn hóa kế hoạch; dung lượng trống chưa đo) | Windows 11 Home Single Language 64-bit (build 26300) | Tài liệu, thu thập dữ liệu (3.1.1), giao diện (4.3.1); máy có GPU NVIDIA dùng thử PyTorch/CUDA khi cần | Ảnh DxDiag (System, Display 1, Display 2) |
+| Chu Văn Minh | MSI Bravo 15 B7ED | AMD Ryzen 5 7535HS, ~3.3 GHz, 6 nhân / 12 luồng | 16 GB (16384 MB) | AMD Radeon 660M tích hợp + **AMD Radeon RX 6550M rời, 4 GB VRAM** (4050 MB) | 512 GB (mức chuẩn hóa kế hoạch; dung lượng trống chưa đo) | Windows 11 Home Single Language 64-bit (build 26300) | Trích xuất đặc trưng, huấn luyện trên CPU (3.2–3.3), API (4.2.2) | Ảnh DxDiag (System, Display 1, Display 2) |
+| Đỗ Mạnh Hùng | COLORFUL XS 22 | Intel Core i5-12450H, ~2.0 GHz, 8 nhân / 12 luồng* | 16 GB (16384 MB) | Chưa cung cấp (ảnh chỉ có tab System; CPU i5-12450H có GPU tích hợp Intel) | 512 GB (mức chuẩn hóa kế hoạch; dung lượng trống chưa đo) | Windows 11 Home Single Language 64-bit (build 26300) | Làm sạch dữ liệu (3.1.2), tích hợp, kiểm thử (4.3.2, 5.x) | Ảnh DxDiag (System) |
 
-Với giả định này, nhóm ưu tiên mô hình Scikit-learn chạy CPU và giao phần huấn luyện cho máy 16 GB RAM. Nếu thử PyTorch thì dùng Colab/Kaggle.
+**Chuẩn hóa để lập kế hoạch:** nhóm thống nhất dùng mức **16 GB RAM và ổ cứng 512 GB cho cả 4 máy** (mức thấp nhất trong 4 máy với RAM; máy của Đạt thực tế 24 GB RAM, ổ hiển thị 477 GB). Dung lượng trống thực tế của Minh, Hùng, Sơn chưa đo; dataset PhiUSIIL chỉ 54,2 MB nên không phải ràng buộc.
+
+\* Số luồng đọc từ ảnh chụp (DxDiag ghi 12 CPUs; Settings ghi Core i5-13420H); số nhân vật lý theo thông số nhà sản xuất CPU, ảnh chụp không ghi.
+
+Nhận định theo cấu hình đã xác minh:
+- **Chỉ máy của Sơn có GPU NVIDIA** (RTX 3050 6 GB, hỗ trợ CUDA); đây là máy duy nhất có thể chạy PyTorch trên GPU cục bộ. Máy của Minh có GPU rời AMD RX 6550M 4 GB, nhưng hỗ trợ PyTorch trên GPU AMD ở Windows còn hạn chế và chưa kiểm chứng; máy Đạt và Hùng chỉ dùng CPU/GPU tích hợp. Baseline vẫn **không dựa vào GPU rời** (WBS 3.3.2 do Minh phụ trách; nếu thử PyTorch cần Pair Work Sơn – Minh hoặc chạy trên Colab/Kaggle, ghi vào Basis of Estimates).
+- Nhóm vẫn ưu tiên mô hình Scikit-learn chạy CPU. Phần huấn luyện (3.3.x) giao cho máy của Minh (Ryzen 5 7535HS, 12 luồng, 16 GB RAM — đủ cho PhiUSIIL 54,2 MB, 235.795 URL). Máy của Đạt (thực tế 24 GB RAM, dù kế hoạch chuẩn hóa 16 GB) là máy dự phòng nếu cần nhiều RAM hơn; máy của Sơn là dự phòng nếu cần GPU.
+- Nếu thử PyTorch ngoài máy Sơn thì dùng Colab/Kaggle (hạn mức chưa xác minh). Đo thời gian huấn luyện thật tại WBS 3.3.1 để chốt.
 
 ### 5.2. Phần mềm, API và dữ liệu
 
@@ -210,7 +217,7 @@ Hạn mức của dịch vụ miễn phí do nhà cung cấp quy định và có
 
 | Loại nguồn lực | Chi tiết | Khả năng cung ứng | Giới hạn | Rủi ro khi hết hạn mức / phương án thay thế |
 |---|---|---|---|---|
-| Máy tính/GPU | 4 máy cá nhân: 3 máy 8 GB RAM, 1 máy 16 GB RAM, GPU tích hợp (giả định, xem mục 5.1) | **Có** (theo giả định của Tuyên bố phạm vi); cấu hình là giả định | RAM thấp (≤ 8 GB) có thể chậm khi xử lý ≥ 10.000 URL kèm HTML; không giả định có GPU rời | Dùng mô hình Scikit-learn chạy CPU (Random Forest/LightGBM), xử lý theo batch, lưu đặc trưng ra CSV/Parquet |
+| Máy tính/GPU | 4 máy cá nhân: Đạt 16 GB chuẩn hóa/24 GB thực tế (Intel UHD tích hợp), Minh 16 GB (Ryzen 5 7535HS + Radeon RX 6550M 4 GB), Hùng 16 GB (i5-12450H), Sơn 16 GB (i5-12450HX + NVIDIA RTX 3050 6 GB) | **Có** cho CPU; GPU rời ở máy Sơn (NVIDIA, CUDA) và Minh (AMD) | Chỉ một máy có CUDA (Sơn, 6 GB VRAM); GPU AMD 4 GB hỗ trợ PyTorch trên Windows chưa kiểm chứng; chưa đo dung lượng trống thực tế và chưa có GPU của Hùng | Dùng mô hình Scikit-learn chạy CPU (Random Forest/LightGBM), xử lý theo batch, lưu đặc trưng ra CSV/Parquet; PyTorch (nếu thử) chạy trên máy Sơn hoặc Colab/Kaggle |
 | Cloud/GPU | Google Colab (miễn phí) | Theo phiên, GPU không được đảm bảo | Phiên có giới hạn thời gian và bị ngắt khi không hoạt động; loại GPU/VRAM thay đổi theo tải | Lưu checkpoint lên Drive; chuyển sang Kaggle hoặc CPU máy cá nhân |
 | Cloud/GPU | Kaggle Notebooks (miễn phí) | Hạn mức giờ GPU theo tuần | Giới hạn giờ GPU/tuần và thời gian mỗi phiên; cần xác minh tài khoản | Ưu tiên chạy CPU; chỉ dùng GPU cho 3.3.2 nếu thử PyTorch |
 | Cloud/VPS | VPS / database hosting | **Không** dùng trong baseline | Ngân sách 0 VNĐ | Demo FastAPI trên localhost; không thuê VPS nếu chưa có CR được duyệt |
@@ -246,7 +253,7 @@ Chi phí nhân công không nằm trong bảng trên vì không phải tiền ch
 ## 7. Việc cần xác nhận trước khi khóa baseline
 
 1. Mỗi thành viên xác nhận lại 16 giờ rảnh/tuần, lịch thi và tuần có lịch bận; điều chỉnh capacity nếu thực tế khác giả định.
-2. Thay cấu hình máy giả định ở mục 5.1 bằng cấu hình thật trước khi bắt đầu huấn luyện (WBS 3.3.1).
+2. Cấu hình máy của cả 4 thành viên đã thay bằng số liệu thật ở mục 5.1 (chuẩn hóa 16 GB RAM, ổ 512 GB). Còn thiếu: dung lượng trống thực tế của Minh, Hùng, Sơn và GPU của Hùng — bổ sung trước khi bắt đầu huấn luyện (WBS 3.3.1).
 3. Xác nhận tài khoản/quota Colab hoặc Kaggle và những công cụ thực tế đã cài; không ghi quota GPU như tài nguyên chắc chắn khi chưa kiểm tra.
 4. Thành viên tự chấm Skill Matrix kèm minh chứng; người backup đề xuất ở mục 3.3 xác nhận đồng ý nhận vai trò.
 5. Duyệt PhiUSIIL làm dataset chính, tải và kiểm tra dữ liệu tại WBS 3.1.1 (Issue #17); chốt thư viện, framework UI và model sau khi đối chiếu WBS, phạm vi và hạn mức miễn phí.

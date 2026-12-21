@@ -237,9 +237,9 @@ Hạn mức của dịch vụ miễn phí do nhà cung cấp quy định và có
 
 > **Ràng buộc hủy thí nghiệm:** PhiUSIIL hiện đáp ứng điều kiện về số mẫu và giấy phép theo trang UCI. Nếu đến hết WBS 3.1.1 nguồn này không dùng được và nhóm không có dataset thay thế có giấy phép rõ ràng đủ ≥ 10.000 mẫu có nhãn, thí nghiệm huấn luyện tương ứng (3.3.x) phải dừng và trình Change Request; nhóm **không tự kết luận dự án khả thi** khi chưa có bằng chứng giấy phép. Tương tự, nếu thu thập HTML (3.2.2) vi phạm điều khoản của website thì loại bỏ nhóm đặc trưng HTML, chỉ giữ đặc trưng URL.
 
-### 5.4. Đề xuất lựa chọn kỹ thuật cho baseline (chờ nhóm xác nhận)
+### 5.4. Lựa chọn kỹ thuật cho baseline (nhóm đã thống nhất)
 
-> **Trạng thái:** đề xuất ngày 21/12/2026. BA (`SonKhuat080706`) đã đồng ý; **Đạt, Minh, Hùng chưa xác nhận**, nên chưa phải quyết định chính thức của nhóm. Mọi lựa chọn bám phạm vi hiện hành, ngân sách 0 VNĐ và CPU/máy cá nhân; chưa có số đo Accuracy/F1 nào của mô hình, các chỉ tiêu chỉ được xác nhận sau WBS 3.3.x.
+> **Trạng thái:** đề xuất ngày 21/12/2026. Sơn (BA) đồng ý và báo lại rằng Đạt, Minh, Hùng cũng đồng ý (xác nhận trao đổi trong nhóm ngày 21/12/2026; chưa có biên bản hoặc bình luận GitHub kèm theo, nên nên lưu lại ảnh chụp tin nhắn làm minh chứng). Mọi lựa chọn bám phạm vi hiện hành, ngân sách 0 VNĐ và CPU/máy cá nhân; chưa có số đo Accuracy/F1 nào của mô hình, các chỉ tiêu chỉ được xác nhận sau WBS 3.3.x.
 
 | Hạng mục | Đề xuất cho baseline | Lý do | Phương án thay thế |
 |---|---|---|---|
@@ -278,4 +278,4 @@ Chi phí nhân công không nằm trong bảng trên vì không phải tiền ch
 5. Duyệt PhiUSIIL làm dataset chính, tải và kiểm tra dữ liệu tại WBS 3.1.1 (Issue #17); chốt thư viện, framework UI và model sau khi đối chiếu WBS, phạm vi và hạn mức miễn phí.
    - **Đã tải và kiểm tra tệp dữ liệu (21/12/2026):** tệp `data.csv` từ UCI (`archive.ics.uci.edu/static/public/967/data.csv`), `56.854.345 byte` (≈ 54,22 MiB), SHA-256 `a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6`. Đọc bằng script: `235.795` dòng, `56` cột (có `FILENAME`, `URL`, `label`), nhãn `1` = `134.850` dòng và nhãn `0` = `100.945` dòng (khớp mô tả UCI `134.850` hợp pháp và `100.945` lừa đảo), `0` dòng thiếu hoặc lỗi cột. Giấy phép CC BY 4.0 xác nhận trên trang UCI.
    - **Lưu ý trước khi huấn luyện:** (a) UCI không mô tả ý nghĩa giá trị cột `label`; số lượng gợi ý `1` là hợp pháp, cần kiểm tra bài báo gốc trước khi tính Recall cho lớp lừa đảo; (b) có `425` URL trùng, cần khử trùng trước khi chia train/test để tránh rò rỉ dữ liệu.
-   - **Chưa hoàn tất:** Sơn (BA) đã đồng ý đề xuất ở mục 5.4 (PhiUSIIL làm dataset chính, Scikit-learn trên CPU, FastAPI, Web UI HTML/CSS/JS thuần); Đạt, Minh, Hùng chưa xác nhận nên chưa phải quyết định chính thức của nhóm.
+   - **Đã thống nhất (21/12/2026):** nhóm đồng ý PhiUSIIL làm dataset chính, Scikit-learn chạy CPU, FastAPI và Web UI HTML/CSS/JS thuần theo mục 5.4. **Còn lại:** thống nhất một bộ chỉ tiêu Accuracy/F1/FPR (hiện hai tài liệu TH1 ghi khác nhau) và phiên bản thư viện cụ thể tại WBS 4.1.1.

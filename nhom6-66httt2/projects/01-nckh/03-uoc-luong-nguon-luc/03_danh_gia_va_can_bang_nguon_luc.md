@@ -3,9 +3,7 @@
 ## 1. Cơ sở đánh giá
 
 - **Dự án:** Ứng dụng AI phát hiện URL và website lừa đảo (Phishing), nhóm `nhom6-66httt2`.
-
 > (đã cập nhật theo CR-02: khung 156 ngày, hạn 25/05/2027)
-
 - **Thời lượng baseline:** 156 ngày (22,29 tuần), từ `21/12/2026` đến hạn chót `25/05/2027`; phạm vi theo lịch TH4 kết thúc dự kiến `31/03/2027`. Đã gia hạn từ khung 56 ngày/8 tuần (hạn cũ `14/02/2027`) theo CR-02 đang chờ duyệt.
 - **Capacity mỗi người:** `156/7 × 16 × 0.75 = 267.43 giờ` (12 giờ hữu dụng/người/tuần); tổng capacity nhóm là `1.069.71 giờ`.
 - **Demand:** tổng E Bottom-Up của 38 gói WBS cấp 3 là `346.00 giờ`, chưa gồm Contingency Reserve 15% (`51.90 giờ`). Demand kế hoạch gồm dự phòng là `397.90 giờ`.

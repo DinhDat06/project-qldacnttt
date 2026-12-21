@@ -51,7 +51,6 @@ Mỗi sản phẩm bàn giao chỉ được xem là hoàn thành khi đáp ứng
 ## 5. Ranh Giới Phạm Vi (In-Scope & Out-of-Scope)
 
 ### 5.1. Trong phạm vi (In-Scope)
-
 - Thu thập, làm sạch và chuẩn hóa bộ dữ liệu URL Phishing và URL hợp pháp từ các nguồn công khai (như PhishTank, OpenPhish, Tranco/Alexa, Kaggle).
 - Nghiên cứu và trích xuất đặc trưng từ cấu trúc URL (Lexical features), thông tin tên miền/WHOIS/SSL và đặc trưng cơ bản từ mã nguồn HTML.
 - Huấn luyện, so sánh và lựa chọn mô hình AI/ML tối ưu cho bài toán phân loại nhị phân (Phishing vs. Legitimate).
@@ -59,7 +58,6 @@ Mỗi sản phẩm bàn giao chỉ được xem là hoàn thành khi đáp ứng
 - Lập hồ sơ quản lý dự án theo chuẩn học phần QLDACNTT (Phạm vi, WBS, RACI, Kiểm soát thay đổi).
 
 ### 5.2. Ngoài phạm vi (Out-of-Scope)
-
 - Không xây dựng hệ thống tường lửa, proxy chặn truy cập ở cấp độ mạng doanh nghiệp (ISP/Enterprise Firewall) hay tích hợp trực tiếp vào hệ điều hành.
 - Không phát triển ứng dụng di động native (iOS/Android).
 - Không xử lý các dạng tấn công mạng khác ngoài Phishing URL/Website (ví dụ: Malware nhị phân, DDoS, SQL Injection, lừa đảo qua giọng nói/SMS không chứa URL).
@@ -71,14 +69,12 @@ Mỗi sản phẩm bàn giao chỉ được xem là hoàn thành khi đáp ứng
 ## 6. Giả Định Và Ràng Buộc (Assumptions & Constraints)
 
 ### 6.1. Giả định (Assumptions)
-
 - Các nguồn dữ liệu mở (PhishTank, OpenPhish, bộ dữ liệu Kaggle) tiếp tục truy cập ổn định trong thời gian thực hiện dự án.
 - Các thành viên trong nhóm có đủ thiết bị cá nhân đáp ứng cấu hình tối thiểu để huấn luyện mô hình học máy và chạy thử nghiệm hệ thống.
 - Giảng viên hướng dẫn sẵn sàng phản hồi, góp ý định kỳ theo tiến độ học phần.
 - Các thư viện mã nguồn mở (Scikit-learn, PyTorch, FastAPI, Pandas, BeautifulSoup) tương thích tốt với Python ≥ 3.10.
 
 ### 6.2. Ràng Buộc (Constraints)
-
 - **Thời gian:** Dự án phải hoàn thành đúng tiến độ các mốc nộp bài của học phần QLDACNTT-66HTTT2.
 - **Ngân sách:** Chi phí bằng 0 VNĐ; chỉ sử dụng công cụ, thư viện mã nguồn mở và hạ tầng tính toán miễn phí (máy cá nhân, Google Colab).
 - **Nhân lực:** Nhóm gồm 4 thành viên, thực hiện song song với các môn học khác nên thời gian dành cho dự án bị giới hạn theo tuần.

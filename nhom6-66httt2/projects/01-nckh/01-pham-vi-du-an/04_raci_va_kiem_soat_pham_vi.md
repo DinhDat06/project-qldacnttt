@@ -58,7 +58,7 @@
 | **1.3.2** | Nhận diện, theo dõi và xử lý rủi ro dự án (dữ liệu, kỹ thuật, tiến độ) | **A** | C | C | **R** | I | Theo dõi rủi ro nguồn dữ liệu mở, giới hạn ngân sách `0 VNĐ` & tiến độ |
 | **1.3.3** | Tổ chức họp nhóm định kỳ, kiểm soát thay đổi phạm vi và báo cáo GVHD | **A/R** | I | I | C | I | Họp nhóm hàng tuần, báo cáo GVHD `1–2 tuần/lần`; QA ghi Change Log |
 
-#### Nhóm 2.0 — Khảo sát, Phân tích yêu cầu và Thiết kế hệ thống (`D1` — Tuần 1–2)
+#### Nhóm 2.0 — Khảo sát, Phân tích yêu cầu và Thiết kế hệ thống (`D1` — Mốc 1: hoàn thành 22/01/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -69,7 +69,7 @@
 | **2.3.1** | Thiết kế kiến trúc tổng thể (Tiền xử lý, Mô hình AI, Thành phần xử lý/`FastAPI`, Giao diện/CLI) | **A** | C | **R** | C | I | Kiến trúc đồng bộ `D2` → `D3` → `D4` (`FastAPI`) → `D5` (`Web UI`) |
 | **2.3.2** | Thiết kế luồng xử lý dữ liệu, định dạng kết quả dự đoán và cơ chế xử lý lỗi truy cập | **A** | C | **R** | C | I | Chuẩn hóa đầu ra: nhãn phân loại, xác suất tin cậy, chỉ dấu giải thích & timeout |
 
-#### Nhóm 3.0 — Dữ liệu và Xây dựng mô hình AI (`D2`, `D3` — Mốc 2: Tuần 2–3)
+#### Nhóm 3.0 — Dữ liệu và Xây dựng mô hình AI (`D2`, `D3` — Mốc 2: hoàn thành 14/02/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -81,7 +81,7 @@
 | **3.3.2** | Thử nghiệm, so sánh các mô hình/thuật toán bổ sung (`Scikit-learn` mở rộng hoặc `PyTorch`) | **A** | I | **R** | C | C | `D3` — Tinh chỉnh siêu tham số, so sánh mô hình ML/DL công bằng trên cùng tập |
 | **3.3.3** | Đánh giá hiệu năng mô hình trên tập kiểm thử độc lập và đóng gói mô hình lựa chọn | **A** | I | **R** | C | I | `D3` — Đóng gói `.pkl`/`.joblib`/`.pt`; đối chiếu Accuracy, F1-Score, FPR ≤ 5% |
 
-#### Nhóm 4.0 — Phát triển và Tích hợp nguyên mẫu hệ thống (`D4`, `D5` — Mốc 3: Tuần 4–6)
+#### Nhóm 4.0 — Phát triển và Tích hợp nguyên mẫu hệ thống (`D4`, `D5` — Mốc 3: hoàn thành 08/03/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -92,7 +92,7 @@
 | **4.3.1** | Xây dựng giao diện web minh họa (`Node.js` nếu triển khai) hoặc kịch bản chạy thử qua API/CLI | **A** | **R** | C | C | I | `D5` — Web UI (HTML/CSS/JS hoặc React/Next.js) hiển thị An toàn/Nguy hiểm/Nghi ngờ |
 | **4.3.2** | Tích hợp luồng đầu-cuối (nhập URL, xử lý lỗi truy cập/định dạng, hiển thị kết quả dự đoán) | **A** | C | **R** | C | I | `D4` + `D5` — Kết nối Web UI với FastAPI, đảm bảo phản hồi ≤ 3s (URL) / ≤ 5s (web) |
 
-#### Nhóm 5.0 — Kiểm thử và Đánh giá chất lượng (`D6` — Mốc 4: Tuần 7–8)
+#### Nhóm 5.0 — Kiểm thử và Đánh giá chất lượng (`D6` — Mốc 4: hoàn thành 31/03/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -103,7 +103,7 @@
 | **5.3.1** | Ghi nhận lỗi, khắc phục và kiểm thử lại các kịch bản bị ảnh hưởng | **A** | I | **R** | **R** | I | Dev/AI sửa lỗi mã nguồn; QA/PMO ghi nhận lỗi và kiểm thử hồi quy |
 | **5.3.2** | Lập báo cáo kiểm thử – đánh giá và đối chiếu tiêu chí nghiệm thu | **A** | C | C | **R** | I | `D6` — Tổng hợp số liệu thực nghiệm, phản hồi UAT và phân tích hạn chế tồn tại |
 
-#### Nhóm 6.0 — Hoàn thiện tài liệu, Trình diễn và Bàn giao (`D1`, `D6` — Mốc 4: Tuần 7–8)
+#### Nhóm 6.0 — Hoàn thiện tài liệu, Trình diễn và Bàn giao (`D1`, `D6` — Mốc 4: hoàn thành 31/03/2027)
 
 | Mã WBS | Tên gói công việc (Cấp 3) | PM *(Đạt)* | BA *(Sơn)* | Dev/AI *(Minh)* | QA/PMO *(Hùng)* | GVHD *(Cuong Do)* | Ghi chú phối hợp & ánh xạ `D1`–`D6` |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -129,7 +129,7 @@
 > Hiện tại vai trò `Dev/AI` (Chu Văn Minh) đảm nhận `18/38` gói `R` (`47,4%`), tập trung dày ở Mốc 2 (Tuần 2–3) và Mốc 3 (Tuần 4–6). Để đảm bảo tiến độ 8 tuần không bị nghẽn và cân bằng tải khi ánh xạ lên GitHub Projects:
 > 1. `BA` (Sơn) hỗ trợ trực tiếp `3.1.1` (thu thập nguồn mở PhishTank/OpenPhish/Tranco & mô tả xuất xứ) và chủ trì trọn vẹn Web UI `D5` (`4.3.1`).
 > 2. `QA/PMO` (Hùng) hỗ trợ kiểm tra môi trường cài đặt (`4.1.1`) và chuẩn hóa nhánh Git/cấu trúc thư mục (`4.1.2`).
-> 3. Khi lập `Estimate` trên GitHub Projects, PM rà soát để tổng giờ công giữa 4 thành viên chênh lệch trong biên độ hợp lý (`±15–20%`).
+> 3. Khi lập `Estimate` trên GitHub Projects, PM theo dõi chênh lệch tải, giữ nguyên tổng effort và phân công đã thống nhất; không hạ effort để làm đẹp Utilization.
 
 ---
 
@@ -150,6 +150,7 @@ Mọi thay đổi phát sinh trong 8 tuần thực hiện dự án phải đư�
 ### 2.2. Các tình huống kích hoạt Yêu cầu thay đổi phạm vi (Change Request — CR)
 
 Một phiếu **Yêu cầu thay đổi phạm vi (`CR-xx`)** bắt buộc phải lập khi xuất hiện bất kỳ trường hợp nào sau đây:
+
 - **Thay đổi sản phẩm bàn giao (`D1`–`D6`) hoặc chức năng:** Thêm/bỏ tính năng (ví dụ: đề xuất phát triển thêm Browser Extension hoàn chỉnh, bổ sung kiểm tra hàng loạt file lớn, hoặc thu hẹp Web UI `D5`).
 - **Thay đổi ngưỡng tiêu chí nghiệm thu:** Điều chỉnh các chỉ số đánh giá dữ liệu/mô hình/hiệu năng (kích thước tập dữ liệu, `Accuracy`, `F1-Score`, `FPR`, thời gian phản hồi API).
 - **Thay đổi công nghệ, nguồn dữ liệu hoặc hạ tầng:** Bổ sung thư viện nặng ngoài khả năng máy cá nhân/Google Colab, thay đổi nguồn dữ liệu công khai hoặc phát sinh yêu cầu dịch vụ/API trả phí.
@@ -185,6 +186,7 @@ flowchart TD
 ```
 
 **Chi tiết thực thi từng bước:**
+
 1. **Bước 1 — Đề xuất & Ghi nhận (`CR-xx`):** Người đề xuất lập phiếu theo biểu mẫu chuẩn tại Mục 2.5 (hoặc mở Issue `[CR-xx]` gắn nhãn `type:change-request` trên GitHub Projects).
 2. **Bước 2 — Sàng lọc sơ bộ:** `QA/PMO` (Hùng) phối hợp `BA` (Sơn) kiểm tra tính hợp lệ, đối chiếu với 5 mục Out-of-Scope và 4 nhóm Ràng buộc tại Mục 5.2 & 6.2 tệp `02_` (đặc biệt ràng buộc ngân sách `0 VNĐ` và đọc thụ động tôn trọng `robots.txt`).
 3. **Bước 3 — Đánh giá tác động 4 chiều:** `BA`, `Dev/AI` (Minh) và `QA/PMO` đánh giá:
@@ -231,6 +233,38 @@ flowchart TD
 - **Ngày quyết định:** DD/MM/YYYY
 ```
 
+#### Phiếu yêu cầu thay đổi — CR-02: Gia hạn khung thời gian dự án
+
+- **Mã CR:** `CR-02`
+- **Ngày đề xuất:** `21/12/2026`
+- **Người đề xuất:** Nhóm `nhom6-66httt2` (PM Nguyễn Đình Đạt đề xuất; QA/PMO ghi nhận)
+- **Phân loại cấp độ:** Cấp 3 — Thay đổi lớn (Major), vì thay đổi mục tiêu SMART Time-bound và các mốc tiến độ của đường cơ sở.
+
+##### 1. Nguồn phát sinh và mô tả
+
+- **Nguồn phát sinh:** Kết quả phân tích CPM trong TH4.
+- **Mô tả:** Đề xuất gia hạn dự án thêm `100` ngày, từ `56` ngày (hạn cũ `14/02/2027`) lên `156` ngày (hạn đề xuất `25/05/2027`), tính từ ngày 0 `21/12/2026`. Không thay đổi phạm vi, 38 gói WBS, sản phẩm bàn giao `D1`–`D6` hoặc tiêu chí nghiệm thu.
+- **Đối chiếu Out-of-Scope:** Không đưa hạng mục Out-of-Scope vào phạm vi.
+
+##### 2. Phân tích tác động bốn chiều
+
+- **Phạm vi:** Không đổi phạm vi, WBS, sản phẩm bàn giao hoặc tiêu chí nghiệm thu.
+- **Tiến độ:** Đường găng CPM dài `101` ngày, dự kiến kết thúc `31/03/2027`; so với hạn đề xuất `25/05/2027`, dự trữ dự án là `55` ngày. Bốn mốc đề xuất là `22/01/2027`, `14/02/2027`, `08/03/2027` và `31/03/2027`.
+- **Nhân lực và ngân sách:** Không đổi tổng effort (`346,00` giờ), phân công và ngân sách `0 VNĐ`. Quỹ khả dụng mới là `267,43` giờ/người; Utilization sau cân bằng tải khoảng `30,79%–34,40%` (khoảng `33,03%–35,58%` nếu tính thêm đào tạo).
+- **Pháp lý, an toàn và rủi ro:** Không thay đổi yêu cầu pháp lý/an toàn; tiếp tục tôn trọng `robots.txt` và không thu thập PII.
+
+##### 3. Phương án thay thế đã cân nhắc
+
+- **Phương án:** Giữ hạn `56` ngày, nén tiến độ và thu hẹp Web UI thành demo API/CLI.
+- **Lý do không chọn:** Đường găng `101` ngày dài hơn hạn cũ `45` ngày, nên chưa có cơ sở chứng minh nén tiến độ có thể đáp ứng hạn cũ an toàn. Cắt Web UI cũng làm thay đổi sản phẩm `D5`/phạm vi và cần một CR riêng; không tự ý thực hiện trong CR-02.
+
+##### 4. Quyết định và cập nhật đường cơ sở
+
+- **Kết luận:** **Đề xuất — chờ GVHD/nhóm trưởng duyệt**. Chưa xem là thay đổi được phê duyệt và chưa thay thế đường cơ sở hiện hành.
+- **Người quyết định:** PM Nguyễn Đình Đạt và GVHD Cuong Do theo thẩm quyền Cấp 3.
+- **Ngày quyết định:** Chưa có.
+- **Hành động sau khi được duyệt:** Đồng bộ các tài liệu và Project/Milestone bị ảnh hưởng; khi đó mới cập nhật Scope Baseline dự kiến lên `v1.2`.
+
 ---
 
 ### 2.6. Nhật ký thay đổi phạm vi (Scope Change Log)
@@ -263,5 +297,5 @@ Qua rà soát toàn bộ thư mục `01-pham-vi-du-an/` sau đợt cập nhật 
 | **Nhóm trưởng (`PM`)** | Nguyễn Đình Đạt | Xác nhận trách nhiệm `A` toàn dự án, các gói `A/R`, lịch họp tuần/báo cáo GVHD và thẩm quyền phê duyệt CR | Chờ xác nhận |
 | **Thành viên (`BA`)** | Khuất Duy Sơn | Xác nhận các gói `R` (`1.2.1`, `2.1.1`, `2.2.1`, `2.2.2`, `4.3.1`–`D5`, `6.1.2`) và phối hợp CR | Chờ xác nhận |
 | **Thành viên (`Dev/AI`)** | Chu Văn Minh | Xác nhận các gói `R` kỹ thuật (`1.2.2`, `2.1.2`, `2.3.x`, `3.x`, `4.x`, `5.3.1`, `6.1.2`) và kế hoạch chia tải | Chờ xác nhận |
-| **Thành viên (`QA/PMO`)** | Đỗ Mạnh Hùng | Người lập tài liệu; xác nhận các gói `R` (`1.2.3`, `1.3.2`, `5.x`–`D6`, `6.2.2`) và vận hành Change Log | Đã hoàn thiện bản 1.1 |
+| **Thành viên (`QA/PMO`)** | Đỗ Mạnh Hùng | Người lập tài liệu; xác nhận các gói `R` (`1.2.3`, `1.3.2`, `5.x`–`D6`, `6.2.2`) và vận hành Change Log | Đã lập CR-02; chờ PM/GVHD quyết định |
 | **Giảng viên hướng dẫn** | Cuong Do | Tham vấn định kỳ 1–2 tuần/lần và phê duyệt đối với các thay đổi phạm vi Cấp 3 (nếu phát sinh) | Chờ xác nhận (nếu cần) |

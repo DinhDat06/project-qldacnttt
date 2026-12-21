@@ -31,7 +31,7 @@ flowchart LR
 ### Ranh giới thành phần
 
 | Thành phần | Trách nhiệm | Không thực hiện |
-| --- | --- | --- |
+|---|---|---|
 | Web UI (D5) | Nhận một URL, gọi API và trình bày nhãn, mức rủi ro, cảnh báo. | Không chứa model hoặc tự truy cập website đích. |
 | FastAPI (D4) | Kiểm tra schema request, điều phối pipeline, áp dụng giới hạn request và trả lỗi theo hợp đồng. | Không coi URL đầu vào là an toàn chỉ vì request hợp lệ. |
 | URL validator | Chuẩn hóa URL; chỉ chấp nhận scheme HTTP/HTTPS; từ chối host/địa chỉ không hợp lệ. | Không truy cập URL trong bước kiểm tra cú pháp. |
@@ -146,7 +146,7 @@ Lỗi dùng cùng cấu trúc JSON để UI xử lý nhất quán:
 ```
 
 | Tình huống | HTTP | `error.code` / cách xử lý |
-| --- | ---: | --- |
+|---|---:|---|
 | Thiếu URL, sai cú pháp, scheme không hỗ trợ hoặc host không hợp lệ | 400 | `invalid_url`; không thực hiện network request. |
 | Request vượt giới hạn kích thước | 413 | `request_too_large`; không xử lý payload. |
 | Vượt giới hạn tần suất | 429 | `rate_limited`; có thể trả `Retry-After`. |
@@ -165,7 +165,7 @@ Feature không thu thập được phải được biểu diễn bằng missing 
 ## 3. Đối chiếu tiêu chí nghiệm thu
 
 | Gói WBS | Tiêu chí | Đáp ứng trong tài liệu |
-| --- | --- | --- |
+|---|---|---|
 | 2.3.1 | Thể hiện đầu vào, tiền xử lý, model, API và Web UI. | Sơ đồ kiến trúc và bảng ranh giới thành phần tại mục 2.3.1. |
 | 2.3.1 | Mô tả ranh giới và luồng giữa các thành phần. | Các mũi tên trong sơ đồ, trách nhiệm/giới hạn từng khối và sơ đồ sequence. |
 | 2.3.2 | Quy định URL đầu vào, nhãn và thông tin tin cậy. | Hợp đồng request/response tại mục 2.3.2. |

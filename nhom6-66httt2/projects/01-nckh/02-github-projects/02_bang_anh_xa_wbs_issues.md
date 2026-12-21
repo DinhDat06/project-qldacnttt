@@ -13,7 +13,7 @@ Nguồn WBS: [`03_wbs_phan_ra_cong_viec.md`](../01-pham-vi-du-an/03_wbs_phan_ra_
 ## Ma trận WBS → Issue
 
 | Mã WBS | Tên gói công việc | Mã & Link Issue | Milestone | Người thực hiện (R - GitHub Username) | Estimate | Start Date | Target Date | Phụ thuộc (Depends on) | Trạng thái |
-| --- | --- | --- | --- | --- | ---: | --- | --- | --- | --- |
+|---|---|---|---|---|---:|---|---|---|---|
 | 1.1.1 | Thiết lập nhánh nhóm và lập danh sách phân công nhiệm vụ (`danhsachnhom.md`) | [#1](https://github.com/DinhDat06/project-qldacnttt/issues/1) | Chưa gắn | `SonKhuat080706` | Chưa nhập | Chưa nhập | Chưa nhập | Không có | Done (closed) |
 | 1.1.2 | Hoàn thiện tài liệu Tổng quan và Mục tiêu SMART (`01_tong_quan_va_muc_tieu.md`) | [#3](https://github.com/DinhDat06/project-qldacnttt/issues/3) | WBS 1.1 - Khởi tạo dự án và tổ chức nhóm | `DinhDat06` | Chưa nhập | Chưa nhập | Chưa nhập | #1 | Todo |
 | 1.1.3 | Xác định và phân tích các bên liên quan (Stakeholders) | [#5](https://github.com/DinhDat06/project-qldacnttt/issues/5) | WBS 1.1 - Khởi tạo dự án và tổ chức nhóm | `DinhDat06` | Chưa nhập | Chưa nhập | Chưa nhập | #1 | Todo |

@@ -15,7 +15,7 @@
 ## 2. RBS — Cấu trúc phân rã nguồn lực
 
 | Mã RBS | Nhóm nguồn lực | Nguồn lực cần cho dự án | Đơn vị / cách theo dõi | Trạng thái và lưu ý |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | 1 | **Nhân lực** | 4 thành viên: PM (Nguyễn Đình Đạt), BA (Khuất Duy Sơn), Dev/AI (Chu Văn Minh), QA/PMO (Đỗ Mạnh Hùng). Cả nhóm phối hợp họp, rà soát và tích hợp; phân công chi tiết theo WBS/RACI. | Person-hours theo WBS và từng thành viên. | Danh tính, vai trò có trong hồ sơ; phân bổ giờ khả dụng bên dưới là giả định đều nhau. |
 | 2 | **Hạ tầng tính toán & thiết bị** | Máy tính cá nhân để soạn tài liệu, lập trình, xử lý dữ liệu và chạy thử; GPU/CPU máy cá nhân nếu phù hợp; Colab miễn phí dự phòng cho notebook/huấn luyện; Kaggle có thể dùng làm nguồn dữ liệu công khai. | CPU/RAM/GPU và dung lượng máy; giờ GPU; dung lượng dữ liệu (GB); tài khoản/nền tảng. | Cấu hình 4 máy đã xác minh tại mục 5.1; chưa xác nhận quyền truy cập/tài nguyên Cloud. Có 3 GPU rời (Sơn: NVIDIA RTX 3050 6 GB; Hùng: NVIDIA RTX 3050 ~4 GB; Minh: AMD RX 6550M 4 GB), không dựa vào GPU rời cho baseline; không giả định có VPS, database hosting hay thiết bị thu thập riêng. |
 | 3 | **Phần mềm, API & dữ liệu** | GitHub repository/Project #3; công cụ tài liệu và sơ đồ; Python và thư viện xử lý dữ liệu/ML; FastAPI; Web UI theo phạm vi; các nguồn URL Phishing/Legitimate công khai. | Tài khoản; phiên bản/phạm vi sử dụng; số mẫu và dung lượng dataset; API/token nếu phát sinh. | Hồ sơ nêu GitHub, Markdown, VS Code, Excel, Draw.io/Mermaid; Python ≥ 3.10, Scikit-learn/PyTorch, Pandas, BeautifulSoup, FastAPI và HTML/CSS/JS hoặc React/Next.js. Chưa xác nhận cài đặt thực tế, lựa chọn frontend/model cuối cùng hoặc API trả phí. |
@@ -24,7 +24,7 @@
 ### 2.1. Phân rã nhân lực theo vai trò
 
 | Thành viên | Tài khoản GitHub ghi trong hồ sơ Task 02 | Vai trò chính | Năng lực/đóng góp dự kiến theo hồ sơ |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Nguyễn Đình Đạt | `DinhDat06` | PM | Điều phối, kế hoạch, theo dõi mốc và tổng hợp hồ sơ. |
 | Khuất Duy Sơn | `SonKhuat080706` | BA | Phân tích phạm vi/yêu cầu; hỗ trợ nghiên cứu và dữ liệu; phụ trách Web UI theo RACI. |
 | Chu Văn Minh | `minhhihi01` | Dev/AI | Nghiên cứu và xây dựng pipeline dữ liệu, mô hình AI, API và tích hợp kỹ thuật. |
@@ -35,7 +35,7 @@ Phân công theo vai trò không thay thế bảng effort theo từng gói WBS c
 ### 2.2. Phân rã RBS chi tiết (cấp 2)
 
 | Mã RBS | Nguồn lực cụ thể | Thuộc tính theo dõi | Gói WBS sử dụng chính | Người quản lý nguồn lực |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | 1.1 | PM — Nguyễn Đình Đạt | Vai trò, Skill 1–5, 16 giờ/tuần, FF 0.75 | 1.1.2, 1.1.3, 1.3.1, 1.3.3, 2.1.2, 4.2.1, 5.1.1, 5.2.1, 5.2.2, 6.1.1, 6.2.2 | PM |
 | 1.2 | BA — Khuất Duy Sơn | Vai trò, Skill 1–5, 16 giờ/tuần, FF 0.75 | 1.1.1, 1.2.1, 2.1.1, 2.2.x, 2.3.1, 3.1.1, 4.3.1, 5.1.2, 5.2.1, 6.1.2, 6.2.1 | PM |
 | 1.3 | Dev/AI — Chu Văn Minh | Vai trò, Skill 1–5, 16 giờ/tuần, FF 0.75 | 1.2.2, 3.2.x, 3.3.1, 3.3.2, 4.2.2, 5.3.1, 6.1.2, 6.2.1 | PM |
@@ -58,7 +58,7 @@ Phân công theo vai trò không thay thế bảng effort theo từng gói WBS c
 Thang điểm: **1** = chưa biết hoặc cần hướng dẫn nhiều; **2** = có kiến thức cơ bản, còn cần hỗ trợ khi làm; **3** = làm được công việc cơ bản độc lập; **4** = làm tốt phần việc phức tạp và có thể kèm người khác; **5** = chuyên gia, có thể hỗ trợ người khác. Mức 1, 3, 5 theo đề TH3; mức 2, 4 do nhóm diễn giải thêm. Các mức **chưa được thành viên tự chấm**, chỉ là giả định ban đầu dựa trên vai trò và phân công trong hồ sơ.
 
 | Kỹ năng cốt lõi | Nguyễn Đình Đạt (PM) | Khuất Duy Sơn (BA) | Chu Văn Minh (Dev/AI) | Đỗ Mạnh Hùng (QA/PMO) |
-| --- | ---: | ---: | ---: | ---: |
+|---|---:|---:|---:|---:|
 | Quản lý dự án, lập kế hoạch và điều phối | 4 | 2 | 2 | 3 |
 | Phân tích nghiệp vụ, yêu cầu và phạm vi | 3 | 4 | 2 | 3 |
 | Python và Machine Learning | 2 | 2 | 4 | 2 |
@@ -79,7 +79,7 @@ Thang điểm: **1** = chưa biết hoặc cần hướng dẫn nhiều; **2** =
 Bảng dưới đây gom 8 kỹ năng ở trên về 5 nhóm kỹ năng theo mẫu của bài TH3, để đối chiếu trực tiếp với mức yêu cầu của từng gói WBS. Quy tắc gom: **Python/ML** = dòng “Python và Machine Learning”; **Xử lý dữ liệu** = dòng “Thu thập, làm sạch và phân tích dữ liệu”; **Hệ thống** = dòng “Thiết kế hệ thống và Backend/API”; **BA/Tài liệu** = điểm cao hơn giữa “Phân tích nghiệp vụ” và “Viết tài liệu/báo cáo khoa học”; **QA/Thử nghiệm** = dòng “Kiểm thử, QA và quản lý rủi ro”.
 
 | Thành viên | Vai trò | Python/ML | Xử lý dữ liệu | Hệ thống | BA/Tài liệu | QA/Thử nghiệm | Thế mạnh / có thể hỗ trợ người khác |
-| --- | --- | :-: | :-: | :-: | :-: | :-: | --- |
+|---|---|:-:|:-:|:-:|:-:|:-:|---|
 | Nguyễn Đình Đạt | PM | 2 | 2 | 2 | 3 | 3 | Lập kế hoạch, điều phối (QLDA = 4) |
 | Khuất Duy Sơn | BA | 2 | 3 | 2 | 4 | 2 | Phân tích yêu cầu, tài liệu; Web UI (3) |
 | Chu Văn Minh | Dev/AI | 4 | 4 | 4 | 2 | 2 | Mentor ML, dữ liệu, Backend/API |
@@ -90,7 +90,7 @@ Bảng dưới đây gom 8 kỹ năng ở trên về 5 nhóm kỹ năng theo m�
 Mức yêu cầu được đặt theo thang 1–5: **3** cho gói cần làm độc lập mức cơ bản; **4** cho gói lõi kỹ thuật. Người phụ trách lấy theo phân công sau Resource Smoothing tại [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md). **Gap = mức yêu cầu − mức hiện tại** (chỉ ghi khi > 0).
 
 | Mã gap | WBS / Issue | Kỹ năng yêu cầu | Mức yêu cầu | Người phụ trách | Mức hiện tại | Gap | Giờ đào tạo (người học) | Giờ mentor | Cặp Pair Work |
-| --- | --- | --- | :-: | --- | :-: | :-: | :-: | :-: | --- |
+|---|---|---|:-:|---|:-:|:-:|:-:|:-:|---|
 | G01 | 2.1.2 (#12) | Python/ML | 3 | Nguyễn Đình Đạt | 2 | 1 | 3 | 2 (workshop chung) | Đạt – Minh |
 | G02 | 4.2.1 (#26) | Hệ thống/Backend | 3 | Nguyễn Đình Đạt | 2 | 1 | 3 | — (dùng chung buổi G01) | Đạt – Minh |
 | G03 | 2.3.1 (#15) | Hệ thống | 3 | Khuất Duy Sơn | 2 | 1 | 3 | — (dùng chung buổi G01) | Sơn – Minh |
@@ -107,7 +107,7 @@ Mức yêu cầu được đặt theo thang 1–5: **3** cho gói cần làm đ�
 **Tổng giờ đào tạo / Pair Work dự kiến:**
 
 | Thành viên | Giờ tự học/đào tạo | Giờ làm mentor | Tổng giờ phát sinh | E sau cân bằng (file 03) | E + đào tạo | Available Hours | Utilization nếu cộng đào tạo |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+|---|---:|---:|---:|---:|---:|---:|---:|
 | Nguyễn Đình Đạt | 6 | 0 | 6 | 82.33 | 88.33 | 267.43 | 33.03% (Dư tải) |
 | Khuất Duy Sơn | 6 | 0 | 6 | 87.50 | 93.50 | 267.43 | 34.96% (Dư tải) |
 | Chu Văn Minh | 0 | 3 | 3 | 92.00 | 95.00 | 267.43 | 35.52% (Dư tải) |
@@ -119,7 +119,7 @@ Nhận xét: tổng **26 giờ** đào tạo/Pair Work được tạm lấy từ
 ### 3.3. Single Point of Failure (SPOF) và người backup
 
 | Năng lực / gói trọng yếu | Người duy nhất có năng lực chính | Mức độ rủi ro | Người backup | Biện pháp giảm SPOF |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Trích xuất đặc trưng, huấn luyện, so sánh mô hình (3.2.1, 3.2.2, 3.3.1, 3.3.2) | Chu Văn Minh (ML = 4) | **Cao** — gói lõi, tạo ra sản phẩm D2/D3 mà API và demo phụ thuộc vào | Đỗ Mạnh Hùng (sau G06, G07) | Notebook có README, cố định seed/cấu hình; Hùng chạy lại pipeline độc lập 1 lần trước mốc nghiệm thu 3.3.3. |
 | API FastAPI nạp model (4.2.2) | Chu Văn Minh (Hệ thống = 4) | **Cao** | Nguyễn Đình Đạt (sau G02) | Đạt làm 4.2.1 cùng codebase; tài liệu hợp đồng API ở 2.3.2; có kịch bản chạy thử bằng Swagger/CLI. |
 | Kiểm thử, báo cáo QA (5.1–5.3) | Đỗ Mạnh Hùng (QA = 4) | Trung bình | Khuất Duy Sơn (sau G04) | Sơn đồng phụ trách 5.1.2, 5.2.1; mẫu ca kiểm thử và log lưu trong repo. |
@@ -140,19 +140,19 @@ Do chưa có lịch học/thi và lịch bận cá nhân theo từng người, n
 ### 4.1. Bảng RBS nhân sự (theo mẫu TH3)
 
 | Thành viên | Vai trò | Giờ rảnh/tuần | Focus Factor | Số tuần | Giờ trước Focus Factor | Available Hours | Căn cứ giờ rảnh |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+|---|---|---:|---:|---:|---:|---:|---|
 | Nguyễn Đình Đạt | PM | 16 | 0.75 | 22.29 | 356.57 | 267.43 | Giả định; diễn giải ở bảng dưới |
 | Khuất Duy Sơn | BA | 16 | 0.75 | 22.29 | 356.57 | 267.43 | Giả định; diễn giải ở bảng dưới |
 | Chu Văn Minh | Dev/AI | 16 | 0.75 | 22.29 | 356.57 | 267.43 | Giả định; diễn giải ở bảng dưới |
 | Đỗ Mạnh Hùng | QA/PMO | 16 | 0.75 | 22.29 | 356.57 | 267.43 | Giả định; diễn giải ở bảng dưới |
-| **Tổng nhóm** | | **64** | **0.75** | **22.29** | **1426.29** | **1069.71** | |
+| **Tổng nhóm** |  | **64** | **0.75** | **22.29** | **1426.29** | **1069.71** |  |
 
 Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 16 × 0.75 × 22.29 = 267.43 giờ` (chưa trừ tuần bận Tuần 7: 01–07/02/2027 còn 50% quỹ giờ, tức giảm 6 giờ/người; tuần bận được tính riêng trong Duration ở TH4). Số liệu này khớp với capacity dùng trong [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md).
 
 **Diễn giải giờ rảnh/tuần (giả định, bình quân toàn khung 156 ngày):**
 
 | Thành viên | Quỹ giờ học tập và làm việc/tuần | Trừ lịch học trên lớp | Trừ tự học và ôn thi môn khác | Trừ việc cá nhân | Giờ rảnh cho dự án/tuần |
-| --- | ---: | ---: | ---: | ---: | ---: |
+|---|---:|---:|---:|---:|---:|
 | Nguyễn Đình Đạt | 54 | 20 | 10 | 8 | **16** |
 | Khuất Duy Sơn | 52 | 20 | 10 | 6 | **16** |
 | Chu Văn Minh | 56 | 22 | 10 | 8 | **16** |
@@ -163,7 +163,7 @@ Cách tính: `Giờ rảnh = Quỹ giờ − Lịch học − Tự học/ôn thi
 ### 4.2. Đối chiếu Capacity – Demand tổng nhóm
 
 | Chỉ số | Giá trị (giờ) | Nguồn |
-| --- | ---: | --- |
+|---|---:|---|
 | Available Hours toàn nhóm (khung 156 ngày) | 1069.71 | Mục 4.1 |
 | Tổng E Bottom-Up 38 gói WBS cấp 3 | 346.00 | [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) |
 | Contingency Reserve 15% | 51.90 | File 02 |
@@ -179,7 +179,7 @@ Cách tính: `Giờ rảnh = Quỹ giờ − Lịch học − Tự học/ôn thi
 ### 5.1. Thiết bị và năng lực tính toán
 
 | Tài nguyên | Nhu cầu dự kiến | Hiện trạng xác minh | Phương án dự phòng |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Máy cá nhân của 4 thành viên | Chạy IDE, Python, xử lý CSV và kiểm thử API/Web ở quy mô prototype. | Đã có ảnh chụp Settings/DxDiag xác minh cấu hình cả 4 máy ngày 19–21/12/2026 (còn thiếu một số thông số nhỏ, xem bảng dưới). Cần chạy thử pipeline để xác nhận đủ cho huấn luyện. | Dùng mô hình ML nhẹ và xử lý theo batch; đánh giá dữ liệu/mô hình trên máy trước khi chọn phương án GPU. |
 | Google Colab | Có thể dùng notebook và GPU miễn phí khi tác vụ cần tăng tốc. | Hồ sơ dự án cho phép dùng hạ tầng miễn phí; tài khoản, hạn mức và GPU hiện có chưa được xác minh. Không cam kết loại GPU hoặc thời lượng runtime. | CPU máy cá nhân hoặc mô hình nhẹ; giảm batch/độ phức tạp. |
 | Kaggle | Có thể khai thác dataset công khai; compute chỉ dùng nếu thành viên xác nhận quyền truy cập và hạn mức hiện hành. | Chưa xác nhận tài khoản hoặc quota compute. | Tải dataset công khai phù hợp về môi trường được phép sử dụng; tuân thủ điều khoản nguồn. |
@@ -188,7 +188,7 @@ Cách tính: `Giờ rảnh = Quỹ giờ − Lịch học − Tự học/ôn thi
 **Cấu hình máy (4/4 máy đã xác minh qua ảnh chụp Settings > Hệ thống > Giới thiệu hoặc DxDiag ngày 19–21/12/2026):**
 
 | Thành viên | Máy | CPU | RAM | GPU/VRAM | Ổ cứng | Hệ điều hành | Việc dự kiến chạy trên máy | Nguồn |
-| --- | --- | --- | ---: | --- | ---: | --- | --- | --- |
+|---|---|---|---:|---|---:|---|---|---|
 | Nguyễn Đình Đạt | Lenovo IdeaPad Slim 3 15IRH10 | Intel Core i5-13420H, 2.10 GHz, 8 nhân / 12 luồng* | 16 GB (mức chuẩn hóa kế hoạch); thực tế 24 GB DDR5, 23,7 GB khả dụng, 4800 MT/s | Intel UHD Graphics tích hợp, 128 MB dành riêng, không có GPU rời | 512 GB danh định (Windows hiển thị 477 GB; đã dùng 221 GB, trống 256 GB) | Windows 11 Home Single Language 26H2 | Tài liệu, xử lý đầu vào URL (4.2.1); máy dự phòng RAM lớn khi cần xử lý dữ liệu nặng | Ảnh Settings (Giới thiệu) |
 | Khuất Duy Sơn | Lenovo 83LK (Computer Name: SONPC) | Intel Core i5-12450HX, 8 nhân / 12 luồng* | 16 GB (16384 MB) | Intel UHD Graphics tích hợp + **NVIDIA GeForce RTX 3050 6 GB Laptop GPU rời** (6002 MB VRAM, driver 32.0.15.7705) | 512 GB (mức chuẩn hóa kế hoạch; dung lượng trống chưa đo) | Windows 11 Home Single Language 64-bit (build 26300) | Tài liệu, thu thập dữ liệu (3.1.1), giao diện (4.3.1); máy có GPU NVIDIA dùng thử PyTorch/CUDA khi cần | Ảnh DxDiag (System, Display 1, Display 2) |
 | Chu Văn Minh | MSI Bravo 15 B7ED | AMD Ryzen 5 7535HS, ~3.3 GHz, 6 nhân / 12 luồng | 16 GB (16384 MB) | AMD Radeon 660M tích hợp + **AMD Radeon RX 6550M rời, 4 GB VRAM** (4050 MB) | 512 GB (mức chuẩn hóa kế hoạch; dung lượng trống chưa đo) | Windows 11 Home Single Language 64-bit (build 26300) | Trích xuất đặc trưng, huấn luyện trên CPU (3.2–3.3), API (4.2.2) | Ảnh DxDiag (System, Display 1, Display 2) |
@@ -199,7 +199,6 @@ Cách tính: `Giờ rảnh = Quỹ giờ − Lịch học − Tự học/ôn thi
 \* Số luồng đọc từ ảnh chụp (DxDiag ghi 12 CPUs; Settings ghi Core i5-13420H); số nhân vật lý theo thông số nhà sản xuất CPU, ảnh chụp không ghi.
 
 Nhận định theo cấu hình đã xác minh:
-
 - **Hai máy có GPU NVIDIA (CUDA): Sơn (RTX 3050 6 GB) và Hùng (RTX 3050 Laptop, ~4 GB VRAM)**; đây là hai máy có thể chạy PyTorch trên GPU cục bộ. Máy của Minh có GPU rời AMD RX 6550M 4 GB nhưng hỗ trợ PyTorch trên GPU AMD ở Windows còn hạn chế và chưa kiểm chứng; máy Đạt chỉ dùng CPU/GPU tích hợp. Baseline vẫn **không dựa vào GPU rời** (WBS 3.3.2 do Minh phụ trách; nếu thử PyTorch cần Pair Work Minh – Hùng/Sơn hoặc chạy trên Colab/Kaggle, ghi vào Basis of Estimates).
 - Nhóm vẫn ưu tiên mô hình Scikit-learn chạy CPU. Phần huấn luyện (3.3.x) giao cho máy của Minh (Ryzen 5 7535HS, 12 luồng, 16 GB RAM — đủ cho PhiUSIIL 54,2 MB, 235.795 URL). Máy của Đạt (thực tế 24 GB RAM, dù kế hoạch chuẩn hóa 16 GB) là máy dự phòng nếu cần nhiều RAM hơn; máy của Sơn và Hùng là dự phòng nếu cần GPU NVIDIA.
 - Nếu thử PyTorch ngoài máy Sơn thì dùng Colab/Kaggle (hạn mức chưa xác minh). Đo thời gian huấn luyện thật tại WBS 3.3.1 để chốt.
@@ -207,7 +206,7 @@ Nhận định theo cấu hình đã xác minh:
 ### 5.2. Phần mềm, API và dữ liệu
 
 | Loại | Công cụ/nguồn dự kiến trong hồ sơ | Hiện trạng và giới hạn |
-| --- | --- | --- |
+|---|---|---|
 | Quản lý mã nguồn/công việc | GitHub repository nhánh `nhom6-66httt2`, GitHub Project #3, Issues và Markdown. | Hồ sơ Task 02 ghi nhận Project #3 và các tài khoản thành viên. Chỉ cập nhật estimate/ngày sau khi thống nhất PERT ở tài liệu Task 03. |
 | Soạn thảo/thiết kế | VS Code, Markdown, Excel, Draw.io/Mermaid. | Được liệt kê là công cụ dự kiến trong `danhsachnhom.md`; chưa kiểm kê cài đặt theo từng máy. |
 | Môi trường và thư viện | Python ≥ 3.10; Scikit-learn và/hoặc PyTorch; Pandas; BeautifulSoup; FastAPI; Node.js ≥ 18.x nếu chọn UI cần Node; HTML/CSS/JS hoặc React/Next.js. | Là lựa chọn theo hồ sơ phạm vi, chưa xác nhận tất cả đã cài hoặc chốt framework/model. Ưu tiên thư viện mã nguồn mở, ghim phiên bản trong môi trường dự án sau khi lựa chọn. |
@@ -219,7 +218,7 @@ Nhận định theo cấu hình đã xác minh:
 Hạn mức của dịch vụ miễn phí do nhà cung cấp quy định và có thể thay đổi; các con số dưới đây là mức tham khảo công bố chung, **phải được thành viên phụ trách kiểm tra lại trên tài khoản thật** trước khi dùng cho WBS 3.3.x.
 
 | Loại nguồn lực | Chi tiết | Khả năng cung ứng | Giới hạn | Rủi ro khi hết hạn mức / phương án thay thế |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Máy tính/GPU | 4 máy cá nhân: Đạt 16 GB chuẩn hóa/24 GB thực tế (Intel UHD tích hợp), Minh 16 GB (Ryzen 5 7535HS + Radeon RX 6550M 4 GB), Hùng 16 GB (i5-12450H + NVIDIA RTX 3050 ~4 GB), Sơn 16 GB (i5-12450HX + NVIDIA RTX 3050 6 GB) | **Có** cho CPU; GPU rời ở 3 máy (Sơn, Hùng NVIDIA/CUDA; Minh AMD) | VRAM chỉ 4–6 GB; GPU AMD 4 GB hỗ trợ PyTorch trên Windows chưa kiểm chứng; chưa đo dung lượng trống thực tế | Dùng mô hình Scikit-learn chạy CPU (Random Forest/LightGBM), xử lý theo batch, lưu đặc trưng ra CSV/Parquet; PyTorch (nếu thử) chạy trên máy Sơn/Hùng hoặc Colab/Kaggle |
 | Cloud/GPU | Google Colab (miễn phí) | Theo phiên, GPU không được đảm bảo | Phiên có giới hạn thời gian và bị ngắt khi không hoạt động; loại GPU/VRAM thay đổi theo tải | Lưu checkpoint lên Drive; chuyển sang Kaggle hoặc CPU máy cá nhân |
 | Cloud/GPU | Kaggle Notebooks (miễn phí) | Hạn mức giờ GPU theo tuần | Giới hạn giờ GPU/tuần và thời gian mỗi phiên; cần xác minh tài khoản | Ưu tiên chạy CPU; chỉ dùng GPU cho 3.3.2 nếu thử PyTorch |
@@ -243,7 +242,7 @@ Hạn mức của dịch vụ miễn phí do nhà cung cấp quy định và có
 Ràng buộc ngân sách của hồ sơ phạm vi là **0 VNĐ**; phương án cơ sở chỉ sử dụng phần mềm mã nguồn mở, máy cá nhân và dịch vụ miễn phí.
 
 | Khoản mục | Ngân sách cơ sở (VNĐ) | Cách kiểm soát |
-| --- | ---: | --- |
+|---|---:|---|
 | Cloud/GPU | 0 | Chỉ dùng quota miễn phí nếu được xác nhận; không nâng cấp trả phí nếu chưa duyệt. |
 | API/hosting/tên miền/database | 0 | Không sử dụng dịch vụ trả phí trong baseline. |
 | Phần mềm và thư viện | 0 | Ưu tiên công cụ mã nguồn mở/miễn phí theo điều khoản sử dụng. |

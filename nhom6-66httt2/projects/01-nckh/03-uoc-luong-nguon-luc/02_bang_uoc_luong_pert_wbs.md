@@ -100,20 +100,21 @@ Tổng E được tính từ O/M/P chưa làm tròn của từng gói rồi mớ
 | 6.2 Trình diễn và bàn giao | 2 | 12 | 16 | 26 | 17.00 | 2.78 | 1.67 |
 | **Tổng trước dự phòng** | **38** | **228** | **325** | **548** | **346.00** | **85.00** | **9.22** |
 
-### Khoảng tin cậy thống kê và đối chiếu Available Hours
+### Khoảng tin cậy thống kê và đối chiếu Available Hours *(đã cập nhật theo CR-02: khung 156 ngày, hạn 25/05/2027)*
 
-Đầu vào: `E tổng = 346.00 giờ`; `V tổng = 85.00 giờ²` (cộng V chưa làm tròn của 38 gói); `σ tổng = sqrt(85.00) = 9.22 giờ`; `Available Hours = 4 × 96 = 384 giờ` theo [mục 4 của file 01](./01_co_cau_va_nang_luc_nguon_luc.md).
+Đầu vào: `E tổng = 346.00 giờ`; `V tổng = 85.00 giờ²` (cộng V chưa làm tròn của 38 gói); `σ tổng = sqrt(85.00) = 9.22 giờ`; `Available Hours = 4 × 267.43 = 1,069.71 giờ` (khung 156 ngày ≈ 22,29 tuần × 12 giờ hữu dụng/người/tuần, theo đề xuất CR-02).
 
-| Mức tin cậy | Khoảng | Biên độ (giờ) | Cận dưới (giờ) | Cận trên (giờ) | Giờ còn lại so với 384 | Cận trên / 384 | Đối chiếu |
+| Mức tin cậy | Khoảng | Biên độ (giờ) | Cận dưới (giờ) | Cận trên (giờ) | Giờ còn lại so với 1.069,71 | Cận trên / 1.069,71 | Đối chiếu |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 68.26% | E ± 1σ | ±9.22 | 336.78 | 355.22 | 28.78 | 92.51% | Đạt (cận trên < 384) |
-| 95.45% | E ± 2σ | ±18.44 | 327.56 | 364.44 | 19.56 | 94.91% | Đạt (cận trên < 384) |
-| 99.73% | E ± 3σ | ±27.66 | 318.34 | 373.66 | 10.34 | 97.31% | Đạt (cận trên < 384) |
+| 68.26% | E ± 1σ | ±9.22 | 336.78 | 355.22 | 714.49 | 33.21% | Đạt (cận trên < 1.069,71) |
+| 95.45% | E ± 2σ | ±18.44 | 327.56 | 364.44 | 705.27 | 34.07% | Đạt (cận trên < 1.069,71) |
+| 99.73% | E ± 3σ | ±27.66 | 318.34 | 373.66 | 696.05 | 34.93% | Đạt (cận trên < 1.069,71) |
 
-- **Effort 38 gói WBS nằm trong quỹ giờ ở cả ba mức.** Quỹ 384 giờ cao hơn E tổng `38.00 giờ`, tương đương `4.12σ`.
-- **Khi cộng thêm 26 giờ đào tạo/Pair Work** (file 01, mục 3.2, chưa nằm trong E), cận trên là `381.22` / `390.44` / `399.66` giờ: chỉ mức 68.26% còn trong quỹ; mức 95.45% và 99.73% vượt lần lượt `6.44` và `15.66` giờ.
-- **Nếu dùng hết dự phòng 15%**, tổng kế hoạch `397.90 giờ` vượt quỹ `13.90 giờ`; khi đó cần giãn Target Date hoặc điều chỉnh phạm vi qua Change Request.
-- **Giới hạn:** các khoảng trên giả định tổng effort xấp xỉ phân phối chuẩn và các gói độc lập. O/M/P là đánh giá chuyên gia, 384 giờ là capacity giả định; nếu các gói trễ cùng nguyên nhân, độ bất định thực tế sẽ lớn hơn.
+- **Effort 38 gói WBS nằm gọn trong quỹ giờ ở cả ba mức.** Quỹ 1.069,71 giờ cao hơn E tổng `723.71 giờ` (≈ `78.49σ`).
+- **Khi cộng thêm 26 giờ đào tạo/Pair Work** (file 01, mục 3.2, chưa nằm trong E), cận trên là `381.22` / `390.44` / `399.66` giờ — vẫn `≤ 1.069,71 giờ` ở cả ba mức (còn trống `697.72 giờ` sau E + 26h đào tạo).
+- **Nếu dùng hết dự phòng 15%**, tổng kế hoạch `397.90 giờ` vẫn thấp hơn quỹ `1.069,71 giờ` (còn trống `671.81 giờ`, không còn tình trạng vượt quỹ giờ).
+- **Nhận xét trung thực về Utilization:** Mức sử dụng quỹ giờ toàn nhóm chỉ khoảng `31%–36%` vì quỹ giờ tăng theo khung 156 ngày trong khi tổng E giữ nguyên (`346.00 giờ`); thời gian dự án kéo dài chủ yếu do chuỗi phụ thuộc tuần tự (đường găng 101 ngày), không phải do thiếu giờ công.
+- **Giới hạn:** các khoảng trên giả định tổng effort xấp xỉ phân phối chuẩn và các gói độc lập. O/M/P là đánh giá chuyên gia, `1.069,71 giờ` là capacity giả định; nếu các gói trễ cùng nguyên nhân, độ bất định thực tế sẽ lớn hơn.
 
 ### Dự phòng
 

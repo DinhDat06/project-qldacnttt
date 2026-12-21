@@ -100,7 +100,7 @@ Tổng E được tính từ O/M/P chưa làm tròn của từng gói rồi mớ
 | 6.2 Trình diễn và bàn giao | 2 | 12 | 16 | 26 | 17.00 | 2.78 | 1.67 |
 | **Tổng trước dự phòng** | **38** | **228** | **325** | **548** | **346.00** | **85.00** | **9.22** |
 
-### Khoảng tin cậy thống kê và đối chiếu Available Hours *(đã cập nhật theo CR-02: khung 156 ngày, hạn 25/05/2027)*
+### Khoảng tin cậy thống kê và đối chiếu Available Hours *(đã cập nhật theo CR-02: khung 156 ngày, hạn 05/05/2027)*
 
 Đầu vào: `E tổng = 346.00 giờ`; `V tổng = 85.00 giờ²` (cộng V chưa làm tròn của 38 gói); `σ tổng = sqrt(85.00) = 9.22 giờ`; `Available Hours = 4 × 267.43 = 1,069.71 giờ` (khung 156 ngày ≈ 22,29 tuần × 12 giờ hữu dụng/người/tuần, theo đề xuất CR-02).
 
@@ -113,7 +113,7 @@ Tổng E được tính từ O/M/P chưa làm tròn của từng gói rồi mớ
 - **Effort 38 gói WBS nằm gọn trong quỹ giờ ở cả ba mức.** Quỹ 1.069,71 giờ cao hơn E tổng `723.71 giờ` (≈ `78.49σ`).
 - **Khi cộng thêm 26 giờ đào tạo/Pair Work** (file 01, mục 3.2, chưa nằm trong E), cận trên là `381.22` / `390.44` / `399.66` giờ — vẫn `≤ 1.069,71 giờ` ở cả ba mức (còn trống `697.72 giờ` sau E + 26h đào tạo).
 - **Nếu dùng hết dự phòng 15%**, tổng kế hoạch `397.90 giờ` vẫn thấp hơn quỹ `1.069,71 giờ` (còn trống `671.81 giờ`, không còn tình trạng vượt quỹ giờ).
-- **Nhận xét trung thực về Utilization:** Mức sử dụng quỹ giờ toàn nhóm chỉ khoảng `31%–36%` vì quỹ giờ tăng theo khung 156 ngày trong khi tổng E giữ nguyên (`346.00 giờ`); thời gian dự án kéo dài chủ yếu do chuỗi phụ thuộc tuần tự (đường găng 101 ngày), không phải do thiếu giờ công.
+- **Nhận xét trung thực về Utilization:** Mức sử dụng quỹ giờ toàn nhóm chỉ khoảng `31%–36%` vì quỹ giờ tăng theo khung 156 ngày trong khi tổng E giữ nguyên (`346.00 giờ`); thời gian dự án kéo dài chủ yếu do chuỗi phụ thuộc tuần tự (đường găng 100 ngày), không phải do thiếu giờ công.
 - **Giới hạn:** các khoảng trên giả định tổng effort xấp xỉ phân phối chuẩn và các gói độc lập. O/M/P là đánh giá chuyên gia, `1.069,71 giờ` là capacity giả định; nếu các gói trễ cùng nguyên nhân, độ bất định thực tế sẽ lớn hơn.
 
 ### Dự phòng

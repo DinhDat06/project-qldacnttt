@@ -22,7 +22,7 @@
 | Measurable – Đo lường được | Đạt độ chính xác (Accuracy) >= 95% và F1-score >= 0.94 trên tập kiểm thử chuẩn; thời gian phản hồi trung bình cho mỗi lượt kiểm tra URL < 2 giây (đối với phân tích đặc trưng URL) và < 5 giây (khi kết hợp phân tích nội dung trang web). |
 | Achievable – Khả thi | Khả thi nhờ sử dụng các bộ dữ liệu công khai uy tín (như PhishTank, OpenPhish, Tranco/Alexa), mã nguồn mở Python (Scikit-learn, PyTorch, FastAPI), cùng sự phân công rõ ràng cho 4 thành viên nhóm `nhom6-66httt2` (PM, BA, Dev/AI, QA/PMO) dưới sự hướng dẫn của GVHD Cuong Do. |
 | Relevant – Phù hợp | Giải quyết trực tiếp nhu cầu phòng chống tấn công Phishing tại Việt Nam và quốc tế, đồng thời đáp ứng đúng định hướng đề tài Nghiên cứu Khoa học (NCKH) và yêu cầu thực hành quản lý dự án học phần QLDACNTT-66HTTT2. |
-| Time-bound – Có thời hạn | Hoàn thành toàn bộ phạm vi dự án trong 156 ngày (≈ 22,29 tuần) kể từ `21/12/2026`, hạn chót `25/05/2027` (kế hoạch baseline hoàn thành `31/03/2027`, dự trữ `55 ngày`, gia hạn theo CR-02 từ hạn cũ 56 ngày / 8 tuần), chia thành 4 mốc hoàn thành chính: `22/01/2027` (Khởi tạo & thiết kế), `14/02/2027` (Dữ liệu & mô hình AI), `08/03/2027` (API & giao diện Web), `31/03/2027` (Kiểm thử, báo cáo & bàn giao). |
+| Time-bound – Có thời hạn | Hoàn thành toàn bộ phạm vi dự án trong 156 ngày (≈ 22,29 tuần) kể từ `01/12/2026`, hạn chót `05/05/2027` (kế hoạch baseline hoàn thành `10/03/2027`, dự trữ `56 ngày`, gia hạn theo CR-02 từ hạn gốc `14/02/2027` = `76 ngày`), chia thành 4 mốc hoàn thành chính: `02/01/2027` (Khởi tạo & thiết kế), `21/01/2027` (Dữ liệu & mô hình AI), `15/02/2027` (API & giao diện Web), `10/03/2027` (Kiểm thử, báo cáo & bàn giao). |
 
 ## 4. Sản phẩm cốt lõi dự kiến
 **Sản phẩm:** Hệ thống/Prototype web hỗ trợ phát hiện tự động URL và website lừa đảo (Phishing Detection System), tích hợp mô hình Học máy/Học sâu (Machine Learning/Deep Learning) thông qua dịch vụ RESTful API.
@@ -52,13 +52,13 @@
 - Hệ thống prototype (Web + API) hoạt động ổn định, xử lý đúng đầu vào/đầu ra, thời gian phản hồi trung bình < 2–5 giây và vượt qua toàn bộ ca kiểm thử chức năng trọng yếu.
 - Hoàn thành báo cáo NCKH và sản phẩm demo đúng thời hạn đề ra.
 
-**Mốc thời gian:** *(đã cập nhật theo CR-02: khung 156 ngày, hạn 25/05/2027)*
-- **Thời gian bắt đầu:** `21/12/2026`
-- **Thời gian kết thúc dự kiến:** `31/03/2027` theo baseline; hạn chót `25/05/2027` (tổng khung 156 ngày ≈ 22,29 tuần; dự trữ dự án 55 ngày).
+**Mốc thời gian:** *(đã cập nhật theo CR-02: ngày 0 = `01/12/2026`, khung 156 ngày, hạn `05/05/2027`)*
+- **Thời gian bắt đầu:** `01/12/2026`
+- **Thời gian kết thúc dự kiến:** `10/03/2027` theo baseline; hạn chót `05/05/2027` (tổng khung 156 ngày ≈ 22,29 tuần; dự trữ dự án 56 ngày).
 - **Các mốc chính (Milestones):** *(các nhóm WBS chạy chồng lấp theo mạng phụ thuộc; mốc là ngày hoàn thành nhóm)*
-  - *Mốc 1 (`22/01/2027`):* Hoàn thiện hồ sơ khởi tạo và bộ tài liệu quản lý phạm vi, khảo sát và thiết kế (WBS 1–2).
-  - *Mốc 2 (`14/02/2027`):* Hoàn thành thu thập, tiền xử lý dữ liệu và huấn luyện, đánh giá mô hình AI (WBS 3).
-  - *Mốc 3 (`08/03/2027`):* Hoàn thành xây dựng Backend API, giao diện Web prototype và tích hợp (WBS 4).
-  - *Mốc 4 (`31/03/2027`):* Kiểm thử hệ thống, lấy phản hồi người dùng thử nghiệm, hoàn thiện báo cáo và nghiệm thu đề tài (WBS 5–6).
+  - *Mốc 1 (`02/01/2027`):* Hoàn thiện hồ sơ khởi tạo và bộ tài liệu quản lý phạm vi, khảo sát và thiết kế (WBS 1–2).
+  - *Mốc 2 (`21/01/2027`):* Hoàn thành thu thập, tiền xử lý dữ liệu và huấn luyện, đánh giá mô hình AI (WBS 3).
+  - *Mốc 3 (`15/02/2027`):* Hoàn thành xây dựng Backend API, giao diện Web prototype và tích hợp (WBS 4).
+  - *Mốc 4 (`10/03/2027`):* Kiểm thử hệ thống, lấy phản hồi người dùng thử nghiệm, hoàn thiện báo cáo và nghiệm thu đề tài (WBS 5–6).
 
 > *Ghi chú:* Khung thời gian được điều chỉnh bởi CR-02 (đề xuất, chờ duyệt) — xem `04_raci_va_kiem_soat_pham_vi.md`.

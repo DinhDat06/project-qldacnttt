@@ -5,7 +5,7 @@
 Số liệu là ảnh chụp 25 Issue WBS hiện được gắn vào GitHub Project #3; CR-01 được thống kê riêng vì không thuộc WBS. Estimate trên các hàng của Project chưa được nhập, nên không thể kết luận tải theo effort.
 
 | Thành viên | GitHub Username | Số Issue WBS phụ trách | Issue | Tổng Estimate | Đánh giá hiện trạng |
-|---|---|---:|---|---|---|
+| --- | --- | ---: | --- | --- | --- |
 | Nguyễn Đình Đạt (PM) | `DinhDat06` | 4 | #3, #5, #8, #10 | Chưa xác định (ô Estimate trống) | Cả 4 đang Todo. |
 | Khuất Duy Sơn (BA) | `SonKhuat080706` | 5 | #1, #2, #11, #13, #14 | Chưa xác định (ô Estimate trống) | #1 và #2 Done; #11, #13, #14 đang Todo. Đã xác nhận nhận việc trên #11, #13, #14. |
 | Chu Văn Minh (Dev/AI) | `minhhihi01` | 14 | #6, #12, #15, #16, #17, #18, #19, #20, #21, #22, #23, #24, #25, #26 | Chưa xác định (ô Estimate trống) | Cả 14 đang Todo. |

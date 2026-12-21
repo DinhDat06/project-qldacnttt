@@ -163,7 +163,7 @@ Ràng buộc tại Tuyên bố phạm vi là ngân sách tiền mặt 0 VNĐ, ư
 Để phục vụ thực hành lập dự toán CNTT theo chuẩn học phần, nhóm quy đổi giờ công sang VNĐ dựa trên **đơn giá giả định của nhóm** là **`60.000 VNĐ/giờ`**:
 
 | Hạng mục | Số giờ công | Đơn giá giả định | Thành tiền quy đổi (VNĐ) | Ghi chú |
-|---|---:|---:|---:|---|
+| --- | ---: | ---: | ---: | --- |
 | Chi phí nhân công cơ sở (Baseline `E`) | 346.00 | 60.000 VNĐ/h | **20.760.000 VNĐ** | Giá trị quy đổi giả định (không phải tiền mặt chi trả) |
 | Quỹ dự phòng rủi ro (`15%`) | 51.90 | 60.000 VNĐ/h | **3.114.000 VNĐ** | Tách riêng theo Contingency Reserve 15% |
 | **Tổng dự toán nhân công quy đổi** | **397.90** | — | **23.874.000 VNĐ** | Phục vụ đối chiếu quy mô dự toán CNTT |

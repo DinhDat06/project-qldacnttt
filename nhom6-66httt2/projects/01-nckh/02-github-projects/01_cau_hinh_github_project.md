@@ -1,11 +1,12 @@
 # 01. Cấu hình GitHub Project, Labels và Biểu mẫu Issue
 
 ## 1. Thông tin chung & Đường dẫn liên kết
+
 - **Nhóm:** `nhom6-66httt2`
 - **Tên đề tài:** Ứng dụng trí tuệ nhân tạo xây dựng hệ thống tự động phát hiện URL và website lừa đảo (Phishing)
-- **URL GitHub Project (đọc công khai):** https://github.com/users/DinhDat06/projects/3
-- **URL Tab Issues của kho Fork:** https://github.com/DinhDat06/project-qldacnttt/issues
-- **URL Quản lý Labels:** https://github.com/DinhDat06/project-qldacnttt/labels
+- **URL GitHub Project (đọc công khai):** <https://github.com/users/DinhDat06/projects/3>
+- **URL Tab Issues của kho Fork:** <https://github.com/DinhDat06/project-qldacnttt/issues>
+- **URL Quản lý Labels:** <https://github.com/DinhDat06/project-qldacnttt/labels>
 
 > Phiên GitHub đã đăng nhập có quyền ghi. Đã tạo đầy đủ 17 Milestones WBS. Toàn bộ 38/38 WBS Issues đã được liên kết vào GitHub Project #3. Custom Field `Priority` là Single select với `High`, `Medium`, `Low`. Views Table, Board và Roadmap đã có ảnh minh chứng mới.
 
@@ -14,7 +15,7 @@
 ## 2. Bộ nhãn phân loại chuẩn (Labels)
 
 | Nhóm nhãn | Tên Label | Mô tả |
-|---|---|---|
+| --- | --- | --- |
 | Loại công việc | `type:research` | Nghiên cứu, khảo sát tài liệu và dữ liệu |
 | Loại công việc | `type:docs` | Biên soạn, cập nhật tài liệu dự án |
 | Loại công việc | `type:design` | Thiết kế kiến trúc, giao diện, cơ sở dữ liệu |
@@ -61,7 +62,7 @@ Mọi Issue tạo mới cho các gói công việc WBS Cấp 3 cần tuân thủ
 ## 4. GitHub Issue Milestones (trạng thái xác minh)
 
 | Milestone (WBS cấp 2) | Issue đang gắn | Due date | Trạng thái |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | WBS 1.1 - Khởi tạo dự án và tổ chức nhóm | #3, #5 | Chưa đặt | Đã tạo và gắn vào Issue |
 | WBS 1.2 - Hoạch định và kiểm soát phạm vi | #6, #7 | Chưa đặt | Đã tạo và gắn vào Issue |
 | WBS 1.3 - Quản lý tiến độ, rủi ro và điều phối | #8, #9, #10 | Chưa đặt | Đã tạo và gắn vào Issue |
@@ -90,6 +91,7 @@ Mọi Issue tạo mới cho các gói công việc WBS Cấp 3 cần tuân thủ
 - **Custom Field `Priority`:** Single select, các option `High`, `Medium`, `Low`. Các Issue có label tương ứng `priority:high`, `priority:medium`, `priority:low`.
 - **Custom Fields:** `Estimate`, `Start date`, `Target date` đã được ánh xạ theo ước lượng giờ và khoảng thời gian trong mô tả Issue.
 - **Views:** view bảng Table, Board, Roadmap và My items đã được sử dụng; Table được nhóm theo Milestone/Phase.
+
 ---
 
 ## 6. Ảnh chụp minh chứng (Nhiệm vụ 2.6)
@@ -102,6 +104,7 @@ Mọi Issue tạo mới cho các gói công việc WBS Cấp 3 cần tuân thủ
 - `images/issue_review_sample.png` — Issue #1 đã hoàn thành với các tiêu chí `[x]` và có bình luận duyệt của Agent A.
 
 Tình trạng Task 2.6:
+
 - 17 Milestone open đã được tạo ở repository.
 - Toàn bộ 38/38 WBS Issues đã được liên kết vào Project #3.
 - 13 Issue WBS #27–#38 còn thiếu đã được tạo đầy đủ.

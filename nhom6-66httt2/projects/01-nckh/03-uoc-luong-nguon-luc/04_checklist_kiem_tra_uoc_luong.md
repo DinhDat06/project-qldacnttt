@@ -39,7 +39,7 @@
 ## Nhóm C — Kiểm tra đánh giá năng lực thực tế và cân bằng nguồn lực
 
 - [x] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
-  - *Minh chứng / Lưu ý:* Mục 4 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) với sự bàn bạc của các thành viên đã quyết định các thành viên có 16 giờ/tuần/người tgian để làm dự án 
+  - *Minh chứng / Lưu ý:* Mục 4 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) với sự bàn bạc của các thành viên đã quyết định các thành viên có 16 giờ/tuần/người tgian để làm dự án
 - [x] **C10.** Sau khi cân bằng tải, không có thành viên nào bị quá tải (`Utilization 30.79% – 34.40%` với khung 156 ngày, Available Hours `267.43 giờ/người`) và chênh lệch `Utilization %` giữa các thành viên chỉ `3.61` điểm phần trăm ≤ 20.
   - *Minh chứng / Lưu ý:* Mục 2 & Mục 3 của [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md) và mục 3.2, 4.2 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md). Theo khung 156 ngày (CR-02, đề xuất chờ duyệt): tổng Demand `346 giờ` thấp hơn Capacity nhóm `1069.71 giờ` (còn trống `723.71 giờ`; sau dự phòng 15% còn `671.81 giờ`). Trước cân bằng chênh lệch Utilization là `54.16` điểm phần trăm (Minh `66.81%`, Hùng `12.65%`) nên phương án Resource Smoothing vẫn được giữ để giảm chênh lệch tải và SPOF. Các số liệu này cần được cập nhật đồng bộ ở file 03 (Minh phụ trách).
 - [x] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.

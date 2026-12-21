@@ -11,7 +11,7 @@
 - **Ngày 0 (Khởi động):** Thứ Ba `01/12/2026`.
 - **Khung thời gian mục tiêu (`T_mục tiêu`):** `156 ngày` (≈ `22,29 tuần`), hạn chót `05/05/2027` *(theo đề xuất **CR-02** — gia hạn từ hạn gốc `14/02/2027` = `76 ngày` tính từ `01/12/2026`, đang chờ GVHD/nhóm trưởng duyệt)*.
 - **Quỹ giờ khả dụng:** `16 giờ rảnh/tuần × Focus Factor 0,75 = 12 giờ hữu dụng/người/tuần`. Gói có `n` người phụ trách dùng tổng quỹ `12 × n` giờ/tuần.
-- **Tuần bận (Lịch Tết/thi):** **Tuần 7 (`01/02–07/02/2027`, sát Tết Đinh Mùi `06/02/2027`)** chỉ còn `50%` quỹ giờ (`6 giờ/người/tuần`). Các tuần khác dùng `12 giờ/người/tuần`.
+- **Tuần bận (Lịch Tết/thi):** **Tuần Tết (`01–07/02/2027`, ngày 62–68, sát Tết Đinh Mùi `06/02/2027`)** chỉ còn `50%` quỹ giờ (`6 giờ/người/tuần`). Các tuần khác dùng `12 giờ/người/tuần`.
 - **Công thức quy đổi Effort → Duration (KHÔNG chia cho `8 giờ/ngày`):**
   $$D \text{ (ngày lịch)} = \left\lceil \frac{E}{\sum \text{giờ khả dụng/tuần}} \times 7 \right\rceil$$
   - *Ví dụ 1 (tuần bình thường):* Gói `1.1.1` (`E = 3.17h`, 1 người = `12h/tuần`) → $D = \lceil 3.17 / 12 \times 7 \rceil = \lceil 1.85 \rceil = 2 \text{ ngày}$.
@@ -83,7 +83,7 @@
 
 ## 5. Giả định và rủi ro lịch biểu
 
-- **Giả định quỹ giờ:** `12 giờ/người/tuần`, riêng **Tuần 7 (`01–07/02/2027`)** giảm còn `50%` (`6 giờ/người/tuần`) — cần cả nhóm xác nhận lịch nghỉ Tết/thi thực tế.
+- **Giả định quỹ giờ:** `12 giờ/người/tuần`, riêng **Tuần Tết (`01–07/02/2027`, ngày 62–68)** giảm còn `50%` (`6 giờ/người/tuần`) — cần cả nhóm xác nhận lịch nghỉ Tết/thi thực tế.
 - **Giới hạn CPM:** Lịch biểu hiện tại chạy trên ràng buộc logic + quỹ giờ từng gói, **chưa cân bằng tải giữa các gói chạy song song (Resource Leveling)**.
 - **Phần nằm ngoài `E`:** `26 giờ` đào tạo/Pair Work và quỹ dự phòng `15%` (`51.90 giờ`) chưa cộng vào `E` của từng gói; được quản trị thông qua phần dự trữ `56 ngày` của dự án.
 

@@ -91,8 +91,10 @@
 
 ## 6. Đồng bộ GitHub Project
 
-- **Trạng thái công cụ:** `gh` CLI chưa được cài đặt trên máy (`gh : The term 'gh' is not recognized`), nên chưa thể tự động cập nhật `Start Date`, `Target Date`, `Estimate` và `Due Date` của Milestones qua API.
-- **Bảng Milestone → Due Date mới cần đồng bộ lên GitHub:**
+- **Trạng thái đồng bộ:** **Đã hoàn tất 100%** qua `gh` CLI (`gh project item-edit` & `gh api`):
+  - **38/38 Issue WBS** (`#1`–`#3`, `#5`–`#39`, bao gồm cả việc thêm `#39` vào Project #3) đã được cập nhật đầy đủ `Estimate` (`E`), `Start date` và `Target date` khớp 100% bảng chuẩn.
+  - **17/17 Milestones** (WBS Cấp 2) đã được cập nhật `Due Date` mới.
+- **Bảng Milestone → Due Date mới đã đồng bộ:**
 
 | Milestone (WBS Cấp 2) | Due Date mới |
 |---|---|

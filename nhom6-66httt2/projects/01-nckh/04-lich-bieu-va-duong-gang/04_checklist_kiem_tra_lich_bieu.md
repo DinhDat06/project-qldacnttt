@@ -1,15 +1,15 @@
 # Checklist kiểm tra lịch biểu TH4
 
-> Trạng thái kiểm tra ngày `21/12/2026`. Checklist ghi nhận bằng chứng hiện có; các tiêu chí chưa đủ bằng chứng được giữ `[ ]`, không xem là nghiệm thu cuối.
+> Trạng thái kiểm tra ngày `21/12/2026`, đối chiếu bộ lịch ngày 0 `01/12/2026`. Checklist ghi nhận bằng chứng hiện có; các tiêu chí chưa đủ bằng chứng được giữ `[ ]`, không xem là nghiệm thu cuối.
 
 ## A. Phạm vi, quy đổi và mạng công việc
 
 | Mã | Tiêu chí | Kết quả | Minh chứng / Vị trí đối chiếu |
 |---|---|:---:|---|
-| S01 | 100% gói WBS cấp 3 In-Scope có trong bảng quy đổi và bảng CPM, không Out-of-Scope. | [ ] | `02_mang_cong_viec_va_duong_gang_cpm.md` có 38 gói CPM; chưa đối chiếu được bảng quy đổi vì đang chờ `01_quan_he_phu_thuoc_va_thoi_luong.md`. |
-| S02 | Công thức quy đổi dùng quỹ giờ khả dụng thực tế (không chia 8h/ngày). | [ ] | Chờ `01_quan_he_phu_thuoc_va_thoi_luong.md` để kiểm tra công thức và bảng quy đổi đầy đủ 38 gói. |
-| S03 | Đã tính ảnh hưởng lịch thi/tuần bận. | [ ] | Tệp CPM nêu giả định Tuần 7 còn 50% quỹ giờ và minh họa Duration tại mục tính tay; chờ tệp 01 để xác minh việc áp dụng cho toàn bộ các gói. |
-| S04 | Mọi quan hệ phụ thuộc có giải trình lý do; mạng là DAG, không vòng, không nút mồ côi. | [ ] | Script Python tạm kiểm tra bảng CPM: 38 nút, không chu trình, nguồn duy nhất `1.1.1`, đích duy nhất `6.2.2`, không nút cô lập. Chờ tệp 01 để kiểm tra giải trình lý do của từng quan hệ. |
+| S01 | 100% gói WBS cấp 3 In-Scope có trong bảng quy đổi và bảng CPM, không Out-of-Scope. | [x] | Đối chiếu `01_quan_he_phu_thuoc_va_thoi_luong.md` mục 2 với `02_mang_cong_viec_va_duong_gang_cpm.md` mục 9.1: cùng 38 mã WBS; Issue #4 (CR-01) được loại khỏi baseline. |
+| S02 | Công thức quy đổi dùng quỹ giờ khả dụng thực tế (không chia 8h/ngày). | [x] | Tệp 01 mục 1 dùng `D = ceil(E / quỹ giờ khả dụng/tuần × 7)`, 12 giờ/người/tuần (24 giờ với 2 người); không chia cho 8 giờ/ngày. |
+| S03 | Đã tính ảnh hưởng lịch thi/tuần bận. | [x] | Tệp 01 mục 1 đặt Tuần Tết `01–07/02/2027` ở ngày 62–68, giảm quỹ còn 50%; bảng quy đổi đã điều chỉnh `4.3.1` thành D=11 và `3.3.2` thành D=8; bảng CPM dùng các Duration này. |
+| S04 | Mọi quan hệ phụ thuộc có giải trình lý do; mạng là DAG, không vòng, không nút mồ côi. | [x] | Tệp 01 mục 2 nêu lý do cho từng quan hệ; mục 3 xác nhận DAG 38 nút, duy nhất nguồn `1.1.1`, đích `6.2.2`, không nút cô lập. Tệp 02 mục 9.1 ghi đã kiểm chứng các ràng buộc CPM. |
 
 ## B. Tính CPM và xác suất
 
@@ -19,37 +19,36 @@
 | S06 | Duyệt ngược LS/LF đúng 100%. | [x] | `02_mang_cong_viec_va_duong_gang_cpm.md`, bảng CPM. Script Python tạm tính lại; LS/LF khớp cả 38/38 gói. |
 | S07 | TF và FF đúng, FF ≤ TF ở mọi gói. | [x] | `02_mang_cong_viec_va_duong_gang_cpm.md`, bảng CPM. Script Python tạm tính lại; TF/FF khớp cả 38/38 gói và mọi gói có `FF ≤ TF`. |
 | S08 | Đường găng liên tục, tô nổi bật trên Mermaid PDM. | [x] | Tệp CPM, mục 9.2: 16 nút găng và 15 cạnh liên tiếp của chuỗi găng đều được tô đỏ trong Mermaid; script Python đối chiếu với chuỗi tại mục 9.2. |
-| S09 | Đúng D_CP, σ_CP = √(Σσ²_D,i), xác suất P(X ≤ T) qua Z-score. | [x] | Tệp CPM, mục 9.3: `D_CP=101`, `Σσ²_D,i=14.6698`, tính lại `σ_CP=3.8301`, `Z=(156−101)/3.8301=14.3599`, xác suất ghi `>99,99%`. |
+| S09 | Đúng D_CP, σ_CP = √(Σσ²_D,i), xác suất P(X ≤ T) qua Z-score. | [x] | Tệp CPM, mục 9.3: `D_CP=100`, `Σσ²_D,i=14.6698`, `σ_CP=3.83`, `Z=(156−100)/3.83=+14.62`, xác suất `>99,99%`; xác suất so với hạn gốc 76 ngày: `Z=−6.27` (`P<0.01%`). |
 
 ## C. Gantt và Schedule Baseline
 
 | Mã | Tiêu chí | Kết quả | Minh chứng / Vị trí đối chiếu |
 |---|---|:---:|---|
-| S10 | Gantt Mermaid khớp 100% ngày bắt đầu, thời lượng, đánh dấu `crit`. | [x] | `03_bieu_do_gantt_va_toi_uu_tien_do.md`, mục 1. Script Python so sánh với CPM: ngày bắt đầu và Duration khớp 38/38; 16/16 gói găng được đánh dấu `crit`. |
-| S11 | Fast Tracking & Crashing tác động đúng gói găng, có phân tích rework, tải nguồn lực, đường găng mới. | [x] | Tệp Gantt, mục 2. Script Python tính lại: trễ 7 ngày `108`; Fast Tracking `SS+4d` `93`; Crashing `D(3.3.2)=4` `93`; phương án kết hợp `93` ngày. Chuỗi găng sau các kịch bản được tính lại và mục 2 nêu rủi ro rework/tải nguồn lực. |
-| S12 | Schedule Baseline nằm trong khung thời gian cho phép của học phần và khớp Milestone. | [ ] | Tệp Gantt, mục 3, kết thúc `31/03/2027`, trước hạn đề xuất `25/05/2027` 55 ngày. Chỉ xác nhận khi CR-02 trong `01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md` được duyệt; hiện CR-02 còn chờ duyệt. |
+| S10 | Gantt Mermaid khớp 100% ngày bắt đầu, thời lượng, đánh dấu `crit`. | [ ] | Tệp `03_bieu_do_gantt_va_toi_uu_tien_do.md` vẫn ghi hạn `25/05/2027`, kết thúc `31/03/2027` và CPM 101 ngày; chưa khớp với CPM mới (`05/05/2027`, `10/03/2027`, 100 ngày). Chờ Minh cập nhật Gantt; không sửa thay phần của Minh. |
+| S11 | Fast Tracking & Crashing tác động đúng gói găng, có phân tích rework, tải nguồn lực, đường găng mới. | [ ] | Các kịch bản trong tệp Gantt hiện dựa trên lịch cũ (bao gồm `3.3.2` D=12); cần Minh tính lại theo lịch mới (`3.3.2` D=8, `4.3.1` D=11) trước khi xác nhận. |
+| S12 | Schedule Baseline nằm trong khung thời gian cho phép của học phần và khớp Milestone. | [ ] | CPM mới kết thúc `10/03/2027`, sớm hơn hạn CR-02 `05/05/2027` 56 ngày; tuy nhiên Gantt/Milestone chưa được đối chiếu theo bộ ngày mới và CR-02 vẫn chờ duyệt, không tự xác nhận thay đổi baseline. |
 
 ## D. GitHub Project, thành viên và quy trình
 
 | Mã | Tiêu chí | Kết quả | Minh chứng / Vị trí đối chiếu |
 |---|---|:---:|---|
-| S13 | 100% Issue khớp Start/Target với baseline, gói găng gắn `critical-path`, có `images/roadmap_baseline.png`. | [ ] | Roadmap công khai Project #3 hiện chưa có thanh ngày cho các Issue; truy vấn nhãn `critical-path` trả về 0 Issue và nhãn chưa tồn tại; tệp `images/roadmap_baseline.png` chưa có. Chờ PM đồng bộ ngày, người có quyền ghi tạo/gắn nhãn, rồi mới chụp ảnh thật. |
-| S14 | 100% thành viên tự tham gia xây dựng/rà soát phần của mình và có ≥1 commit `[task04]` từ tài khoản cá nhân. | [ ] | `git log origin/nhom6-66httt2 --format="%an | %ae | %s" --grep="[task04]"`: đã có commit của Hùng, Minh, Sơn; chưa thấy commit `[task04]` của Đạt. |
+| S13 | 100% Issue khớp Start/Target với baseline, gói găng gắn `critical-path`, có `images/roadmap_baseline.png`. | [ ] | Chưa xác minh được Start/Target cho đủ 38 Issue: công cụ đọc Issue không trả về giá trị trường Project; `critical-path` chưa có trong danh sách label và lọc label trả về 0 Issue; `images/roadmap_baseline.png` chưa có. Chờ PM đồng bộ Project và người có quyền ghi tạo/gắn label, rồi mới chụp Roadmap thật. |
+| S14 | 100% thành viên tự tham gia xây dựng/rà soát phần của mình và có ≥1 commit `[task04]` từ tài khoản cá nhân. | [x] | `git log origin/nhom6-66httt2 --format="%an | %ae | %s" --grep="[task04]"` cho thấy commit `[task04]` từ Đạt (`dat681120@gmail.com`), Hùng (`hd42715@gmail.com`), Minh (`chum0262@gmail.com`) và Sơn (`khuatd871@gmail.com`). |
 | S15 | Không commit vào `main`, không sửa tệp gốc, không đẩy tệp rác. | [x] | Nhánh hiện tại là `nhom6-66httt2`; `git log origin/main --oneline --grep="[task04]"` không có kết quả. Rà soát diff nhánh không thấy `.pyc`, `__pycache__`, ZIP, dataset hoặc model; các tài liệu/ảnh ngoài thư mục TH4 là sản phẩm hợp lệ từ các phần trước, trong đó có Phần A theo prompt. |
 
 ## Lỗi/Sai khác phát hiện khi kiểm tra chéo
 
-1. Tệp `01_quan_he_phu_thuoc_va_thoi_luong.md` chưa có trong thư mục TH4; S01–S04 chưa thể nghiệm thu đầy đủ. **Người phụ trách:** Sơn (tệp 02/quan hệ) và nhóm cung cấp bản đã push.
-2. Các Issue trong Project #3 chưa hiển thị ngày Start/Target trên Roadmap; không chụp ảnh baseline khi dữ liệu chưa đúng. **Người phụ trách:** Đạt/PM đồng bộ Project.
-3. Label `critical-path` chưa có; chưa thể gắn cho 16 Issue do phiên GitHub hiện đăng xuất và môi trường không có `gh`. **Người phụ trách:** Đạt/chủ repo cấp quyền hoặc thực hiện trên GitHub.
-4. Chưa có ảnh Roadmap thật `images/roadmap_baseline.png`; chờ ngày Project được đồng bộ rồi chụp từ Roadmap View.
-5. Chưa thấy commit `[task04]` từ Đạt; S14 còn thiếu bằng chứng đóng góp của thành viên này.
-6. CR-02 vẫn ở trạng thái đề xuất/chờ duyệt; không tự chuyển trạng thái. Vì vậy S12 chưa đạt điều kiện xác nhận.
+1. Tệp 03 của Minh vẫn dùng ngày kết thúc `31/03/2027`, hạn `25/05/2027`, D_CP `101` và D(`3.3.2`)=12; chưa khớp CPM mới. **Người phụ trách:** Minh cập nhật Gantt/kịch bản; không sửa thay phần của Minh.
+2. Chưa xác minh được Start/Target của 38 Issue trên Project #3; dữ liệu trường Project không được trả về bởi công cụ đọc hiện có. **Người phụ trách:** Đạt/PM đồng bộ và xác nhận trên Project.
+3. Label `critical-path` chưa tồn tại và hiện không có Issue nào mang label này. **Người phụ trách:** Đạt/chủ repo tạo label màu `#B60205` và gắn đúng 16 Issue găng.
+4. Chưa có ảnh Roadmap thật `images/roadmap_baseline.png`; chờ Project được đồng bộ rồi chụp.
+5. CR-02 vẫn ở trạng thái đề xuất/chờ duyệt; không tự chuyển trạng thái. S12 chưa được xác nhận là baseline đã duyệt.
 
 ## Việc còn lại
 
-- Chờ tệp 01 và Project #3 được cập nhật đủ 38 cặp Start/Target theo baseline.
+- Chờ Minh cập nhật Gantt và các kịch bản theo CPM mới; sau đó kiểm lại S10–S12.
+- Chờ Project #3 được xác nhận có đủ 38 cặp Start/Target theo baseline.
 - Tạo label màu `#B60205` và gắn cho đúng 16 Issue găng; xác minh lại danh sách.
-- Chụp ảnh thật Roadmap từ Project #3 và lưu tại `images/roadmap_baseline.png`.
-- Chờ commit `[task04]` của Đạt; sau đó kiểm tra lại S14.
+- Chụp ảnh thật Roadmap từ Project #3 và lưu tại `images/roadmap_baseline.png` sau khi dữ liệu ngày được xác nhận.
 - Chờ CR-02 được duyệt; sau khi có các đầu vào trên, rà soát và cập nhật trạng thái checklist.

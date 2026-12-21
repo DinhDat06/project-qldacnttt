@@ -8,14 +8,14 @@
 
 ## 1. Quy ước lịch làm việc
 
-- **Ngày 0 (Khởi động):** Thứ Hai `21/12/2026`.
-- **Khung thời gian mục tiêu (`T_mục tiêu`):** `156 ngày` (≈ `22,29 tuần`), hạn chót `25/05/2027` *(theo đề xuất **CR-02** — gia hạn thêm 100 ngày từ hạn cũ 56 ngày / 8 tuần `14/02/2027`, đang chờ GVHD/nhóm trưởng duyệt)*.
+- **Ngày 0 (Khởi động):** Thứ Ba `01/12/2026`.
+- **Khung thời gian mục tiêu (`T_mục tiêu`):** `156 ngày` (≈ `22,29 tuần`), hạn chót `05/05/2027` *(theo đề xuất **CR-02** — gia hạn từ hạn gốc `14/02/2027` = `76 ngày` tính từ `01/12/2026`, đang chờ GVHD/nhóm trưởng duyệt)*.
 - **Quỹ giờ khả dụng:** `16 giờ rảnh/tuần × Focus Factor 0,75 = 12 giờ hữu dụng/người/tuần`. Gói có `n` người phụ trách dùng tổng quỹ `12 × n` giờ/tuần.
 - **Tuần bận (Lịch Tết/thi):** **Tuần 7 (`01/02–07/02/2027`, sát Tết Đinh Mùi `06/02/2027`)** chỉ còn `50%` quỹ giờ (`6 giờ/người/tuần`). Các tuần khác dùng `12 giờ/người/tuần`.
 - **Công thức quy đổi Effort → Duration (KHÔNG chia cho `8 giờ/ngày`):**
   $$D \text{ (ngày lịch)} = \left\lceil \frac{E}{\sum \text{giờ khả dụng/tuần}} \times 7 \right\rceil$$
   - *Ví dụ 1 (tuần bình thường):* Gói `1.1.1` (`E = 3.17h`, 1 người = `12h/tuần`) → $D = \lceil 3.17 / 12 \times 7 \rceil = \lceil 1.85 \rceil = 2 \text{ ngày}$.
-  - *Ví dụ 2 (chạm tuần bận):* Gói `3.3.2` (`E = 13.33h`, 1 người) nếu tính bình thường là $\lceil 13.33 / 12 \times 7 \rceil = 8 \text{ ngày}$, nhưng vì thực hiện từ `28/01/2027` xuyên qua **Tuần 7 (`01–07/02/2027`)** chỉ còn `6h/tuần` nên thời lượng giãn thành **`12 ngày`**.
+  - *Ví dụ 2 (chạm tuần bận):* Gói `4.3.1` (`E = 12.67h`, 1 người) nếu tính bình thường là $\lceil 12.67 / 12 \times 7 \rceil = 8 \text{ ngày}$, nhưng vì thực hiện từ `30/01/2027` xuyên qua **Tuần Tết (`01–07/02/2027`, ngày 62–68)** chỉ còn `6h/tuần` nên thời lượng giãn thành **`11 ngày`**.
 - **Quy ước ngày:** `Start Date = Ngày 0 + ES`; `Target Date = Ngày 0 + EF − 1`.
 
 ---
@@ -44,13 +44,13 @@
 | `3.2.1` | `#19` | Xây dựng bộ trích xuất đặc trưng cấu trúc URL | `minhhihi01` | 12.67 | 12 | 8 | `3.1.2(FS)` | Cần tập dữ liệu sạch từ `3.1.2` để trích xuất và kiểm chứng đặc trưng URL. |
 | `3.2.2` | `#20` | Xây dựng bộ trích xuất thông tin công khai của website (có fallback) | `minhhihi01` | 13.33 | 12 | 8 | `2.3.2(FS), 3.1.2(FS)` | Cần cơ chế fallback từ `2.3.2` và dữ liệu sạch từ `3.1.2`. |
 | `3.3.1` | `#21` | Huấn luyện mô hình AI cơ sở với Scikit-learn | `minhhihi01` | 12.67 | 12 | 8 | `3.1.2(FS), 3.2.1(FS)` | Cần tập train sạch và bộ đặc trưng URL từ `3.2.1` để huấn luyện baseline. |
-| `3.3.2` | `#22` | Thử nghiệm, so sánh các mô hình/thuật toán bổ sung | `minhhihi01` | 13.33 | 12 | 12 | `3.3.1(FS)` | So sánh các mô hình mở rộng trên cùng baseline `3.3.1` (chạm Tuần 7 nên D=12). |
+| `3.3.2` | `#22` | Thử nghiệm, so sánh các mô hình/thuật toán bổ sung | `minhhihi01` | 13.33 | 12 | 8 | `3.3.1(FS)` | So sánh các mô hình mở rộng trên cùng baseline `3.3.1`. |
 | `3.3.3` | `#23` | Đánh giá hiệu năng mô hình trên tập kiểm thử độc lập và đóng gói | `glitchez1761` | 9.00 | 12 | 6 | `3.3.2(FS)` | Chọn và đóng gói mô hình tốt nhất sau khi so sánh ở `3.3.2`. |
 | `4.1.1` | `#24` | Chuẩn bị môi trường Python, thư viện AI, FastAPI và Node.js | `glitchez1761` | 6.33 | 12 | 4 | `1.1.1(FS)` | Thiết lập môi trường phát triển ngay sau khi ổn định tổ chức nhóm. |
 | `4.1.2` | `#25` | Thiết lập cấu trúc thư mục mã nguồn và quy chuẩn Git | `glitchez1761` | 4.50 | 12 | 3 | `4.1.1(FS)` | Cần môi trường và danh sách gói phụ thuộc trước khi khóa cấu trúc repo. |
 | `4.2.1` | `#26` | Xây dựng chức năng tiếp nhận URL, kiểm tra định dạng và trích xuất đặc trưng | `DinhDat06` | 10.33 | 12 | 7 | `4.1.2(FS), 3.2.1(FS)` | Cần cấu trúc mã nguồn chuẩn và module trích xuất đặc trưng URL `3.2.1`. |
 | `4.2.2` | `#27` | Tích hợp mô hình AI nạp dự đoán và cung cấp API (FastAPI) | `minhhihi01` | 12.67 | 12 | 8 | `4.2.1(FS), 3.3.3(FS)` | Cần module xử lý đầu vào `4.2.1` và tệp mô hình đã đóng gói `3.3.3`. |
-| `4.3.1` | `#28` | Xây dựng giao diện web minh họa | `SonKhuat080706` | 12.67 | 12 | 8 | `2.3.2(FS), 4.2.2(FS)` | Cần hợp đồng API `2.3.2` và endpoint FastAPI `4.2.2` để kết nối giao diện. |
+| `4.3.1` | `#28` | Xây dựng giao diện web minh họa | `SonKhuat080706` | 12.67 | 12 | 11 | `2.3.2(FS), 4.2.2(FS)` | Cần hợp đồng API `2.3.2` và endpoint FastAPI `4.2.2` (chạm Tuần Tết `01–07/02` nên D=11). |
 | `4.3.2` | `#29` | Tích hợp luồng đầu-cuối | `glitchez1761` | 9.00 | 12 | 6 | `4.2.2(FS), 4.3.1(FS), 3.2.2(FS)` | Ghép nối hoàn chỉnh API, Web UI và module trích xuất website `3.2.2`. |
 | `5.1.1` | `#30` | Xây dựng kế hoạch kiểm thử đối chiếu tiêu chí nghiệm thu | `DinhDat06` | 8.33 | 12 | 5 | `2.2.2(FS)` | Bám sát ngưỡng phi chức năng và tiêu chí nghiệm thu đã chốt ở `2.2.2`. |
 | `5.1.2` | `#31` | Thiết kế bộ kịch bản kiểm thử | `SonKhuat080706+glitchez1761` | 8.33 | 24 | 3 | `5.1.1(FS)` | Viết các ca kiểm thử chi tiết dựa trên kế hoạch `5.1.1`. |
@@ -85,7 +85,7 @@
 
 - **Giả định quỹ giờ:** `12 giờ/người/tuần`, riêng **Tuần 7 (`01–07/02/2027`)** giảm còn `50%` (`6 giờ/người/tuần`) — cần cả nhóm xác nhận lịch nghỉ Tết/thi thực tế.
 - **Giới hạn CPM:** Lịch biểu hiện tại chạy trên ràng buộc logic + quỹ giờ từng gói, **chưa cân bằng tải giữa các gói chạy song song (Resource Leveling)**.
-- **Phần nằm ngoài `E`:** `26 giờ` đào tạo/Pair Work và quỹ dự phòng `15%` (`51.90 giờ`) chưa cộng vào `E` của từng gói; được quản trị thông qua phần dự trữ `55 ngày` của dự án.
+- **Phần nằm ngoài `E`:** `26 giờ` đào tạo/Pair Work và quỹ dự phòng `15%` (`51.90 giờ`) chưa cộng vào `E` của từng gói; được quản trị thông qua phần dự trữ `56 ngày` của dự án.
 
 ---
 
@@ -96,20 +96,20 @@
 
 | Milestone (WBS Cấp 2) | Due Date mới |
 |---|---|
-| `1.1 Khởi tạo dự án và tổ chức nhóm` | `26/12/2026` |
-| `1.2 Hoạch định và Kiểm soát phạm vi dự án` | `12/01/2027` |
-| `1.3 Quản lý tiến độ, rủi ro và điều phối thực hiện` | `22/01/2027` |
-| `2.1 Khảo sát bài toán và nghiên cứu giải pháp AI` | `05/01/2027` |
-| `2.2 Phân tích yêu cầu và ràng buộc hệ thống` | `09/01/2027` |
-| `2.3 Thiết kế kiến trúc nguyên mẫu hệ thống` | `20/01/2027` |
-| `3.1 Thu thập và Chuẩn bị bộ dữ liệu` | `11/01/2027` |
-| `3.2 Phân tích và Trích xuất đặc trưng` | `28/01/2027` |
-| `3.3 Huấn luyện và Đánh giá mô hình AI` | `14/02/2027` |
-| `4.1 Thiết lập môi trường và cấu trúc mã nguồn` | `29/12/2026` |
-| `4.2 Xây dựng Thành phần xử lý và dự đoán` | `22/02/2027` |
-| `4.3 Xây dựng Giao diện minh họa hoặc phương án chạy thử thay thế` | `08/03/2027` |
-| `5.1 Lập kế hoạch và Bộ kịch bản kiểm thử` | `17/01/2027` |
-| `5.2 Thực thi kiểm thử hệ thống và đánh giá mô hình` | `14/03/2027` |
-| `5.3 Xử lý lỗi và Nghiệm thu phạm vi` | `24/03/2027` |
-| `6.1 Hoàn thiện tài liệu báo cáo và hướng dẫn sử dụng` | `28/03/2027` |
-| `6.2 Trình diễn, Rà soát và Bàn giao dự án` | `31/03/2027` |
+| `1.1 Khởi tạo dự án và tổ chức nhóm` | `06/12/2026` |
+| `1.2 Hoạch định và Kiểm soát phạm vi dự án` | `23/12/2026` |
+| `1.3 Quản lý tiến độ, rủi ro và điều phối thực hiện` | `02/01/2027` |
+| `2.1 Khảo sát bài toán và nghiên cứu giải pháp AI` | `16/12/2026` |
+| `2.2 Phân tích yêu cầu và ràng buộc hệ thống` | `20/12/2026` |
+| `2.3 Thiết kế kiến trúc nguyên mẫu hệ thống` | `31/12/2026` |
+| `3.1 Thu thập và Chuẩn bị bộ dữ liệu` | `22/12/2026` |
+| `3.2 Phân tích và Trích xuất đặc trưng` | `08/01/2027` |
+| `3.3 Huấn luyện và Đánh giá mô hình AI` | `21/01/2027` |
+| `4.1 Thiết lập môi trường và cấu trúc mã nguồn` | `09/12/2026` |
+| `4.2 Xây dựng Thành phần xử lý và dự đoán` | `29/01/2027` |
+| `4.3 Xây dựng Giao diện minh họa hoặc phương án chạy thử thay thế` | `15/02/2027` |
+| `5.1 Lập kế hoạch và Bộ kịch bản kiểm thử` | `28/12/2026` |
+| `5.2 Thực thi kiểm thử hệ thống và đánh giá mô hình` | `21/02/2027` |
+| `5.3 Xử lý lỗi và Nghiệm thu phạm vi` | `03/03/2027` |
+| `6.1 Hoàn thiện tài liệu báo cáo và hướng dẫn sử dụng` | `07/03/2027` |
+| `6.2 Trình diễn, Rà soát và Bàn giao dự án` | `10/03/2027` |

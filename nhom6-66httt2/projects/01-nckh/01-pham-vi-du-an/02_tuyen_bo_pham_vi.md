@@ -12,7 +12,7 @@
 
 ## 2. Mô Tả Phạm Vi Sản Phẩm (Product Scope Description)
 
-Dự án tập trung nghiên cứu, thiết kế và xây dựng hệ thống ứng dụng trí tuệ nhân tạo (AI/Machine Learning/Deep Learning) nhằm tự động phân tích, trích xuất đặc trưng và phân loại URL cũng như nội dung website để phát hiện các trang web lừa đảo (Phishing) với độ chính xác cao và thời gian phản hồi nhanh. Hệ thống cung cấp API dịch vụ (FastAPI) và giao diện người dùng (Web UI / Extension demo) cho phép kiểm tra tính an toàn của đường dẫn theo thời gian thực.
+Dự án tập trung nghiên cứu, thiết kế và xây dựng hệ thống ứng dụng trí tuệ nhân tạo (AI/Machine Learning/Deep Learning) nhằm tự động phân tích, trích xuất đặc trưng và phân loại URL cũng như nội dung website để phát hiện các trang web lừa đảo (Phishing) với độ chính xác cao và thời gian phản hồi nhanh. Hệ thống cung cấp API dịch vụ (FastAPI) và giao diện người dùng (Web UI, `D5`) cho phép kiểm tra tính an toàn của đường dẫn theo thời gian thực.
 
 ---
 

@@ -4,11 +4,13 @@
 
 - **Dự án:** Ứng dụng trí tuệ nhân tạo xây dựng hệ thống tự động phát hiện URL và website lừa đảo (Phishing)
 - **Nhóm:** `nhom6-66httt2` — lớp `QLDACNTT-66HTTT2`
-- **Thời lượng lập kế hoạch:** 8 tuần, theo hồ sơ tổng quan dự án.
+- **Thời lượng lập kế hoạch:** 156 ngày (≈ 22,29 tuần; 21/12/2026 → 25/05/2027) theo CR-02 (đề xuất gia hạn thêm 100 ngày, chờ duyệt); trước đó là 8 tuần (hạn 14/02/2027) theo hồ sơ tổng quan dự án.
 - **Thành viên:** lấy theo `danhsachnhom.md`. Tên “Chu Minh” được chuẩn hóa thành **Chu Văn Minh** theo hồ sơ nhóm.
 - **Căn cứ:** hồ sơ thành viên, tuyên bố phạm vi, WBS, RACI và tài liệu cấu hình GitHub Project của Task 01/02.
 
 > **Trạng thái số liệu:** Vai trò và phạm vi dự án được lấy từ hồ sơ. Mức 16 giờ rảnh/tuần/người do nhóm thống nhất tạm thời (xem C09 trong file 04); phần diễn giải giờ theo tuần (mục 4.1) là **số liệu giả định phục vụ bài thực hành**, không phải thời khóa biểu thực tế; cấu hình máy (mục 5.1) của cả 4 thành viên đã được xác minh bằng ảnh chụp hệ thống. Bảng giờ dưới đây là **giả định lập kế hoạch đồng đều**, còn Skill Matrix là **đánh giá sơ bộ theo vai trò được giao**, không phải kết quả kiểm tra hoặc xác nhận năng lực cá nhân. Cần các thành viên rà soát trước khi dùng làm baseline chính thức.
+
+> **Cập nhật theo CR-02 (đề xuất, chờ duyệt):** khung thời gian đổi từ 56 ngày (8 tuần) sang **156 ngày (≈ 22,29 tuần, hạn 25/05/2027)**. Quỹ giờ khả dụng tính lại: **267.43 giờ/người, 1069.71 giờ toàn nhóm** (trước đây 96 và 384 giờ). Phạm vi, 38 gói WBS, E/σ, phân công và cấu hình máy **không đổi**; mức Utilization giảm tương ứng.
 
 ## 2. RBS — Cấu trúc phân rã nguồn lực
 
@@ -106,13 +108,13 @@ Mức yêu cầu được đặt theo thang 1–5: **3** cho gói cần làm đ�
 
 | Thành viên | Giờ tự học/đào tạo | Giờ làm mentor | Tổng giờ phát sinh | E sau cân bằng (file 03) | E + đào tạo | Available Hours | Utilization nếu cộng đào tạo |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Nguyễn Đình Đạt | 6 | 0 | 6 | 82.33 | 88.33 | 96 | 92.01% (Cận biên) |
-| Khuất Duy Sơn | 6 | 0 | 6 | 87.50 | 93.50 | 96 | 97.40% (Cận biên) |
-| Chu Văn Minh | 0 | 3 | 3 | 92.00 | 95.00 | 96 | 98.96% (Cận biên) |
-| Đỗ Mạnh Hùng | 10 | 1 | 11 | 84.16 | 95.16 | 96 | 99.13% (Cận biên) |
-| **Tổng nhóm** | **22** | **4** | **26** | **345.99** | **371.99** | **384** | **96.87%** |
+| Nguyễn Đình Đạt | 6 | 0 | 6 | 82.33 | 88.33 | 267.43 | 33.03% (Dư tải) |
+| Khuất Duy Sơn | 6 | 0 | 6 | 87.50 | 93.50 | 267.43 | 34.96% (Dư tải) |
+| Chu Văn Minh | 0 | 3 | 3 | 92.00 | 95.00 | 267.43 | 35.52% (Dư tải) |
+| Đỗ Mạnh Hùng | 10 | 1 | 11 | 84.16 | 95.16 | 267.43 | 35.58% (Dư tải) |
+| **Tổng nhóm** | **22** | **4** | **26** | **345.99** | **371.99** | **1069.71** | **34.77%** |
 
-Nhận xét: tổng **26 giờ** đào tạo/Pair Work được tạm lấy từ Contingency Reserve `51.90 giờ` (còn lại `25.90 giờ`). Khi khóa baseline, nhóm cần ghi 26 giờ này vào Basis of Estimates của các gói WBS tương ứng ở file 02 và cập nhật utilization ở file 03. Sau khi cộng đào tạo, **cả 4 thành viên đều ở mức Cận biên (92–99%)**, không ai vượt 100%, chênh lệch tải `7.12` điểm phần trăm; tuy nhiên gần như không còn capacity cho việc phát sinh, nên mọi trễ hạn phải xử lý bằng Resource Leveling (giãn Target Date) thay vì giao thêm việc.
+Nhận xét: tổng **26 giờ** đào tạo/Pair Work được tạm lấy từ Contingency Reserve `51.90 giờ` (còn lại `25.90 giờ`). Khi khóa baseline, nhóm cần ghi 26 giờ này vào Basis of Estimates của các gói WBS tương ứng ở file 02 và cập nhật utilization ở file 03. Với khung 156 ngày (Available Hours `267.43 giờ/người`), sau khi cộng đào tạo **cả 4 thành viên đều ở mức Dư tải (33.03%–35.58%, < 60%)**, không ai vượt 100%, chênh lệch tải `2.55` điểm phần trăm; tổng nhóm dùng `34.77%` capacity. Capacity còn dư rất lớn nên mọi phát sinh có thể hấp thụ bằng giờ công sẵn có. **Nhận xét trung thực:** Utilization thấp vì quỹ giờ cả nhóm tăng mạnh còn tổng effort (E) giữ nguyên; thời gian dự án dài chủ yếu do chuỗi phụ thuộc tuần tự trên đường găng (101 ngày theo CPM của TH4), không phải do thiếu giờ công. E và phân công không được hạ/đổi chỉ để làm đẹp con số Utilization.
 
 ### 3.3. Single Point of Failure (SPOF) và người backup
 
@@ -130,24 +132,24 @@ Nhận xét: tổng **26 giờ** đào tạo/Pair Work được tạm lấy từ
 Do chưa có lịch học/thi và lịch bận cá nhân theo từng người, nhóm thống nhất tạm dùng **16 giờ rảnh mỗi tuần cho mỗi thành viên**. Con số 16 giờ/tuần được hiểu là thời gian còn lại sau lịch học, thi và việc cá nhân; cần từng thành viên xác nhận theo lịch thực tế.
 
 - **Focus Factor:** `0.75` (giả định chung, nằm trong khoảng 0.70–0.80).
-- **Thời gian:** 8 tuần theo kế hoạch dự án.
+- **Thời gian:** 156 ngày ≈ 22.29 tuần (`156 / 7`) theo CR-02 (đề xuất, chờ duyệt); trước đó 8 tuần.
 - **Công thức:** `Available Hours = Số tuần × Giờ rảnh/tuần × Focus Factor`.
-- **Mỗi thành viên:** `8 × 16 × 0.75 = 96 giờ khả dụng thực tế`.
-- **Toàn nhóm:** `4 × 96 = 384 giờ khả dụng thực tế` (trước Focus Factor: `4 × 8 × 16 = 512 giờ`).
+- **Mỗi thành viên:** `22.29 × 16 × 0.75 = 267.43 giờ khả dụng thực tế` (tính chính xác `156 / 7 × 12`; khung cũ 8 tuần là 96 giờ).
+- **Toàn nhóm:** `4 × 267.43 = 1069.71 giờ khả dụng thực tế` (trước Focus Factor: `4 × 22.29 × 16 = 1426.29 giờ`; khung cũ: 384 giờ).
 
 ### 4.1. Bảng RBS nhân sự (theo mẫu TH3)
 
 | Thành viên | Vai trò | Giờ rảnh/tuần | Focus Factor | Số tuần | Giờ trước Focus Factor | Available Hours | Căn cứ giờ rảnh |
 |---|---|---:|---:|---:|---:|---:|---|
-| Nguyễn Đình Đạt | PM | 16 | 0.75 | 8 | 128 | 96 | Giả định; diễn giải ở bảng dưới |
-| Khuất Duy Sơn | BA | 16 | 0.75 | 8 | 128 | 96 | Giả định; diễn giải ở bảng dưới |
-| Chu Văn Minh | Dev/AI | 16 | 0.75 | 8 | 128 | 96 | Giả định; diễn giải ở bảng dưới |
-| Đỗ Mạnh Hùng | QA/PMO | 16 | 0.75 | 8 | 128 | 96 | Giả định; diễn giải ở bảng dưới |
-| **Tổng nhóm** |  | **64** | **0.75** | **8** | **512** | **384** |  |
+| Nguyễn Đình Đạt | PM | 16 | 0.75 | 22.29 | 356.57 | 267.43 | Giả định; diễn giải ở bảng dưới |
+| Khuất Duy Sơn | BA | 16 | 0.75 | 22.29 | 356.57 | 267.43 | Giả định; diễn giải ở bảng dưới |
+| Chu Văn Minh | Dev/AI | 16 | 0.75 | 22.29 | 356.57 | 267.43 | Giả định; diễn giải ở bảng dưới |
+| Đỗ Mạnh Hùng | QA/PMO | 16 | 0.75 | 22.29 | 356.57 | 267.43 | Giả định; diễn giải ở bảng dưới |
+| **Tổng nhóm** |  | **64** | **0.75** | **22.29** | **1426.29** | **1069.71** |  |
 
-Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 16 × 0.75 × 8 = 96 giờ`. Số liệu này khớp với capacity dùng trong [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md).
+Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 16 × 0.75 × 22.29 = 267.43 giờ` (chưa trừ tuần bận Tuần 7: 01–07/02/2027 còn 50% quỹ giờ, tức giảm 6 giờ/người; tuần bận được tính riêng trong Duration ở TH4). Số liệu này khớp với capacity dùng trong [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md).
 
-**Diễn giải giờ rảnh/tuần (giả định, bình quân 8 tuần):**
+**Diễn giải giờ rảnh/tuần (giả định, bình quân toàn khung 156 ngày):**
 
 | Thành viên | Quỹ giờ học tập và làm việc/tuần | Trừ lịch học trên lớp | Trừ tự học và ôn thi môn khác | Trừ việc cá nhân | Giờ rảnh cho dự án/tuần |
 |---|---:|---:|---:|---:|---:|
@@ -156,21 +158,21 @@ Công thức mỗi dòng: `Giờ rảnh/tuần × Focus Factor × Số tuần = 
 | Chu Văn Minh | 56 | 22 | 10 | 8 | **16** |
 | Đỗ Mạnh Hùng | 52 | 18 | 10 | 8 | **16** |
 
-Cách tính: `Giờ rảnh = Quỹ giờ − Lịch học − Tự học/ôn thi − Việc cá nhân`. Giờ ôn thi được dàn đều ra 8 tuần; tuần thi thực tế có thể ít giờ hơn mức 16 giờ và cần bù ở tuần khác.
+Cách tính: `Giờ rảnh = Quỹ giờ − Lịch học − Tự học/ôn thi − Việc cá nhân`. Giờ ôn thi được dàn đều ra toàn khung 156 ngày; tuần thi thực tế có thể ít giờ hơn mức 16 giờ và cần bù ở tuần khác.
 
 ### 4.2. Đối chiếu Capacity – Demand tổng nhóm
 
 | Chỉ số | Giá trị (giờ) | Nguồn |
 |---|---:|---|
-| Available Hours toàn nhóm | 384.00 | Mục 4.1 |
+| Available Hours toàn nhóm (khung 156 ngày) | 1069.71 | Mục 4.1 |
 | Tổng E Bottom-Up 38 gói WBS cấp 3 | 346.00 | [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) |
 | Contingency Reserve 15% | 51.90 | File 02 |
 | Giờ đào tạo/Pair Work (mục 3.2), lấy từ reserve | 26.00 | Mục 3.2 |
 | Reserve còn lại sau đào tạo | 25.90 | 51.90 − 26 |
-| Capacity còn trống sau E + đào tạo | 12.00 | 384 − 346 − 26 |
-| Phần vượt capacity nếu dùng hết reserve | 13.90 | (346 + 51.90) − 384 |
+| Capacity còn trống sau E + đào tạo | 697.71 | 1069.71 − 346 − 26 |
+| Capacity còn trống nếu dùng hết reserve (không còn vượt) | 671.81 | 1069.71 − (346 + 51.90); khung cũ 8 tuần từng vượt 13.90 giờ |
 
-Đây là **capacity giả định**, không phải số giờ đã trừ lịch học/thi dựa trên thời khóa biểu thực tế và cũng không phải demand. Nếu tuần thi hoặc lịch cá nhân làm giảm thời gian rảnh, phải cập nhật giờ/tuần theo tuần và tính lại trước khi kết luận utilization hoặc cân bằng tải.
+Đây là **capacity giả định** theo khung 156 ngày (CR-02, đề xuất chờ duyệt), không phải số giờ đã trừ lịch học/thi dựa trên thời khóa biểu thực tế và cũng không phải demand. Nếu tuần thi hoặc lịch cá nhân làm giảm thời gian rảnh, phải cập nhật giờ/tuần theo tuần và tính lại trước khi kết luận utilization hoặc cân bằng tải.
 
 ## 5. Hạ tầng, phần mềm, Cloud và dữ liệu
 

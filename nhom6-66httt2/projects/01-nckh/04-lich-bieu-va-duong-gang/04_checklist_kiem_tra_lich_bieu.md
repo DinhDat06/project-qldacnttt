@@ -34,7 +34,7 @@
 | Mã | Tiêu chí | Kết quả | Minh chứng / Vị trí đối chiếu |
 |---|---|:---:|---|
 | S13 | 100% Issue khớp Start/Target với baseline, gói găng gắn `critical-path`, có `images/roadmap_baseline.png`. | [x] | Tệp 01 mục 6 và commit `085677b` ghi nhận đã đồng bộ 38/38 Issue và 17/17 Milestones; truy vấn GitHub xác nhận label `critical-path` màu `#B60205` gắn đúng 16 Issue găng; `images/roadmap_baseline.png` có trong repo. |
-| S14 | 100% thành viên tự tham gia xây dựng/rà soát phần của mình và có ≥1 commit `[task04]` từ tài khoản cá nhân. | [x] | `git log origin/nhom6-66httt2 --format="%an | %s" --grep="[task04]"` cho thấy commit `[task04]` từ Đạt, Hùng, Minh và Sơn. |
+| S14 | 100% thành viên tự tham gia xây dựng/rà soát phần của mình và có ≥1 commit `[task04]` từ tài khoản cá nhân. | [x] | `git log origin/nhom6-66httt2 --format="%an: %s" --grep="[task04]"` cho thấy commit `[task04]` từ Đạt, Hùng, Minh và Sơn. |
 | S15 | Không commit vào `main`, không sửa tệp gốc, không đẩy tệp rác. | [x] | Nhánh hiện tại là `nhom6-66httt2`; `git log origin/main --oneline --grep="[task04]"` không có kết quả. Rà soát diff nhánh không thấy `.pyc`, `__pycache__`, ZIP, dataset hoặc model; các tài liệu/ảnh ngoài thư mục TH4 là sản phẩm hợp lệ từ các phần trước, trong đó có Phần A theo prompt. |
 
 ## Việc còn lại

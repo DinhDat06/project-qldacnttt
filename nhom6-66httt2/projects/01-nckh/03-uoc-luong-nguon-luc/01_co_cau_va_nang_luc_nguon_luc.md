@@ -114,7 +114,7 @@ Mức yêu cầu được đặt theo thang 1–5: **3** cho gói cần làm đ�
 | Đỗ Mạnh Hùng | 10 | 1 | 11 | 84.16 | 95.16 | 267.43 | 35.58% (Dư tải) |
 | **Tổng nhóm** | **22** | **4** | **26** | **345.99** | **371.99** | **1069.71** | **34.77%** |
 
-Nhận xét: tổng **26 giờ** đào tạo/Pair Work được tạm lấy từ Contingency Reserve `51.90 giờ` (còn lại `25.90 giờ`). Khi khóa baseline, nhóm cần ghi 26 giờ này vào Basis of Estimates của các gói WBS tương ứng ở file 02 và cập nhật utilization ở file 03. Với khung 156 ngày (Available Hours `267.43 giờ/người`), sau khi cộng đào tạo **cả 4 thành viên đều ở mức Dư tải (33.03%–35.58%, < 60%)**, không ai vượt 100%, chênh lệch tải `2.55` điểm phần trăm; tổng nhóm dùng `34.77%` capacity. Capacity còn dư rất lớn nên mọi phát sinh có thể hấp thụ bằng giờ công sẵn có. **Nhận xét trung thực:** Utilization thấp vì quỹ giờ cả nhóm tăng mạnh còn tổng effort (E) giữ nguyên; thời gian dự án dài chủ yếu do chuỗi phụ thuộc tuần tự trên đường găng (101 ngày theo CPM của TH4), không phải do thiếu giờ công. E và phân công không được hạ/đổi chỉ để làm đẹp con số Utilization.
+Nhận xét: tổng **26 giờ** đào tạo/Pair Work được tạm lấy từ Contingency Reserve `51.90 giờ` (còn lại `25.90 giờ`). Khi khóa baseline, nhóm cần ghi 26 giờ này vào Basis of Estimates của các gói WBS tương ứng ở file 02 và cập nhật utilization ở file 03. Với khung 156 ngày (Available Hours `267.43 giờ/người`), sau khi cộng đào tạo **cả 4 thành viên đều ở mức Dư tải (33.03%–35.58%, < 60%)**, không ai vượt 100%, chênh lệch tải `2.55` điểm phần trăm; tổng nhóm dùng `34.77%` capacity. Capacity còn dư rất lớn nên mọi phát sinh có thể hấp thụ bằng giờ công sẵn có. **Nhận xét trung thực:** Utilization thấp vì quỹ giờ cả nhóm tăng mạnh còn tổng effort (E) giữ nguyên; thời gian dự án dài chủ yếu do chuỗi phụ thuộc tuần tự trên đường găng (100 ngày theo CPM của TH4), không phải do thiếu giờ công. E và phân công không được hạ/đổi chỉ để làm đẹp con số Utilization.
 
 ### 3.3. Single Point of Failure (SPOF) và người backup
 
@@ -252,7 +252,7 @@ Hạn mức của dịch vụ miễn phí do nhà cung cấp quy định và có
 | Triển khai/API ngoài | Chạy `localhost`; không VPS, không API trả phí | Ngân sách 0 VNĐ | Cần CR ngân sách nếu muốn khác |
 | Chỉ số đánh giá | Accuracy, Precision, Recall, F1, FPR và thời gian phản hồi API | Theo D6 | Không có |
 
-**Cần nhóm xử lý trước khi chốt:** tài liệu hiện có hai bộ chỉ tiêu khác nhau: `01_tong_quan_va_muc_tieu.md` ghi Accuracy ≥ 95% và F1 ≥ 0.94, còn `02_tuyen_bo_pham_vi.md` ghi Accuracy ≥ 92%, F1 ≥ 90% và FPR ≤ 5%. Cần thống nhất một bộ chỉ tiêu (qua quy trình thay đổi nếu sửa tài liệu phạm vi) trước khi đo ở WBS 3.3.x.
+**Chỉ tiêu áp dụng khi đo ở WBS 3.3.x:** ngưỡng nghiệm thu bắt buộc theo Mục 4 `02_tuyen_bo_pham_vi.md` (Accuracy ≥ 92%, F1 ≥ 90%, FPR ≤ 5%). Mức Accuracy ≥ 95% và F1 ≥ 0.94 ở `01_tong_quan_va_muc_tieu.md` là mục tiêu phấn đấu.
 
 ## 6. Ngân sách và quỹ dự phòng
 
@@ -278,4 +278,4 @@ Chi phí nhân công không nằm trong bảng trên vì không phải tiền ch
 5. Duyệt PhiUSIIL làm dataset chính, tải và kiểm tra dữ liệu tại WBS 3.1.1 (Issue #17); chốt thư viện, framework UI và model sau khi đối chiếu WBS, phạm vi và hạn mức miễn phí.
    - **Đã tải và kiểm tra tệp dữ liệu (21/12/2026):** tệp `data.csv` từ UCI (`archive.ics.uci.edu/static/public/967/data.csv`), `56.854.345 byte` (≈ 54,22 MiB), SHA-256 `a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6`. Đọc bằng script: `235.795` dòng, `56` cột (có `FILENAME`, `URL`, `label`), nhãn `1` = `134.850` dòng và nhãn `0` = `100.945` dòng (khớp mô tả UCI `134.850` hợp pháp và `100.945` lừa đảo), `0` dòng thiếu hoặc lỗi cột. Giấy phép CC BY 4.0 xác nhận trên trang UCI.
    - **Lưu ý trước khi huấn luyện:** (a) UCI không mô tả ý nghĩa giá trị cột `label`; số lượng gợi ý `1` là hợp pháp, cần kiểm tra bài báo gốc trước khi tính Recall cho lớp lừa đảo; (b) có `425` URL trùng, cần khử trùng trước khi chia train/test để tránh rò rỉ dữ liệu.
-   - **Đã thống nhất (21/12/2026):** nhóm đồng ý PhiUSIIL làm dataset chính, Scikit-learn chạy CPU, FastAPI và Web UI HTML/CSS/JS thuần theo mục 5.4. **Còn lại:** thống nhất một bộ chỉ tiêu Accuracy/F1/FPR (hiện hai tài liệu TH1 ghi khác nhau) và phiên bản thư viện cụ thể tại WBS 4.1.1.
+   - **Đã thống nhất (21/12/2026):** nhóm đồng ý PhiUSIIL làm dataset chính, Scikit-learn chạy CPU, FastAPI và Web UI HTML/CSS/JS thuần theo mục 5.4. Chỉ tiêu Accuracy/F1/FPR theo mục 5.4. **Còn lại:** phiên bản thư viện cụ thể tại WBS 4.1.1.

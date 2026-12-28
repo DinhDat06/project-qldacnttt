@@ -8,82 +8,98 @@ Tài liệu này chốt Schedule Baseline theo bộ số chuẩn mới: dự án
 
 ```mermaid
 gantt
-  title Lịch baseline 38 gói WBS
+  title Lịch baseline 38 gói WBS (ngày 0 = 01/12/2026)
   dateFormat YYYY-MM-DD
   axisFormat %d/%m
 
-  section 1.1
-  Khởi tạo phạm vi :crit, w111, 2026-12-01, 2d
-  Yêu cầu khởi đầu :w112, 2026-12-03, 4d
-  Thu thập yêu cầu :w113, 2026-12-03, 2d
+  section 1.1 Khởi tạo dự án và tổ chức nhóm
+  1.1.1 Lập nhánh nhóm và danh sách phân công :crit, w111, 2026-12-01, 2d
+  1.1.2 Tổng quan và mục tiêu SMART :w112, 2026-12-03, 4d
+  1.1.3 Phân tích các bên liên quan :w113, 2026-12-03, 2d
+  Milestone WBS 1.1 :milestone, ms11, 2026-12-06, 0d
 
-  section 1.2
-  Phân tích yêu cầu :w121, 2026-12-07, 4d
-  Thiết kế use case :w122, 2026-12-11, 8d
-  Kiểm tra yêu cầu :w123, 2026-12-19, 5d
+  section 1.2 Hoạch định và kiểm soát phạm vi
+  1.2.1 Tuyên bố phạm vi dự án :w121, 2026-12-07, 4d
+  1.2.2 Cây WBS và Từ điển WBS :w122, 2026-12-11, 8d
+  1.2.3 Ma trận RACI và kiểm soát thay đổi :w123, 2026-12-19, 5d
+  Milestone WBS 1.2 :milestone, ms12, 2026-12-23, 0d
 
-  section 1.3
-  Nghiên cứu dữ liệu :w131, 2026-12-19, 5d
-  Thẩm định dữ liệu :w132, 2026-12-24, 4d
-  Thiết kế tập dữ liệu :w133, 2026-12-26, 8d
+  section 1.3 Quản lý tiến độ, rủi ro và điều phối
+  1.3.1 Kế hoạch tiến độ và phân bổ công việc :w131, 2026-12-19, 5d
+  1.3.2 Nhận diện và theo dõi rủi ro :w132, 2026-12-24, 4d
+  1.3.3 Họp nhóm và báo cáo GVHD :w133, 2026-12-26, 8d
+  Milestone WBS 1.3 :milestone, ms13, 2027-01-02, 0d
 
-  section 2.1
-  Phân tích dữ liệu :crit, w211, 2026-12-03, 8d
-  Tiền xử lý dữ liệu :w212, 2026-12-11, 6d
+  section 2.1 Khảo sát bài toán và nghiên cứu AI
+  2.1.1 Khảo sát bài toán Phishing :crit, w211, 2026-12-03, 8d
+  2.1.2 Lựa chọn thuật toán AI :w212, 2026-12-11, 6d
+  Milestone WBS 2.1 :milestone, ms21, 2026-12-16, 0d
 
-  section 2.2
-  Xây dựng đặc trưng :w221, 2026-12-11, 5d
-  Trích xuất đặc trưng :w222, 2026-12-16, 5d
+  section 2.2 Phân tích yêu cầu và ràng buộc
+  2.2.1 Đặc tả yêu cầu chức năng :w221, 2026-12-11, 5d
+  2.2.2 Yêu cầu phi chức năng và an toàn :w222, 2026-12-16, 5d
+  Milestone WBS 2.2 :milestone, ms22, 2026-12-20, 0d
 
-  section 2.3
-  Huấn luyện thử :w231, 2026-12-21, 6d
-  Đánh giá mô hình sơ bộ :w232, 2026-12-27, 5d
+  section 2.3 Thiết kế kiến trúc nguyên mẫu
+  2.3.1 Thiết kế kiến trúc tổng thể :w231, 2026-12-21, 6d
+  2.3.2 Thiết kế luồng dữ liệu và xử lý lỗi :w232, 2026-12-27, 5d
+  Milestone WBS 2.3 :milestone, ms23, 2026-12-31, 0d
 
-  section 3.1
-  Kiến trúc AI :crit, w311, 2026-12-11, 6d
-  Thiết kế pipeline :crit, w312, 2026-12-17, 6d
+  section 3.1 Thu thập và chuẩn bị bộ dữ liệu
+  3.1.1 Thu thập dữ liệu URL có nhãn :crit, w311, 2026-12-11, 6d
+  3.1.2 Làm sạch và chia tập dữ liệu :crit, w312, 2026-12-17, 6d
+  Milestone WBS 3.1 :milestone, ms31, 2026-12-22, 0d
 
-  section 3.2
-  Huấn luyện mô hình :crit, w321, 2026-12-23, 8d
-  Tinh chỉnh mô hình :w322, 2027-01-01, 8d
+  section 3.2 Phân tích và trích xuất đặc trưng
+  3.2.1 Trích xuất đặc trưng URL :crit, w321, 2026-12-23, 8d
+  3.2.2 Trích xuất thông tin website (fallback) :w322, 2027-01-01, 8d
+  Milestone WBS 3.2 :milestone, ms32, 2027-01-08, 0d
 
-  section 3.3
-  Đánh giá mô hình :crit, w331, 2026-12-31, 8d
-  Tích hợp kết quả :crit, w332, 2027-01-08, 8d
-  Kiểm thử mô hình :crit, w333, 2027-01-16, 6d
+  section 3.3 Huấn luyện và đánh giá mô hình AI
+  3.3.1 Huấn luyện mô hình cơ sở :crit, w331, 2026-12-31, 8d
+  3.3.2 So sánh các mô hình bổ sung :crit, w332, 2027-01-08, 8d
+  3.3.3 Đánh giá và đóng gói mô hình :crit, w333, 2027-01-16, 6d
+  Milestone WBS 3.3 :milestone, ms33, 2027-01-21, 0d
 
-  section 4.1
-  Thiết lập môi trường :w411, 2026-12-03, 4d
-  Cấu hình triển khai :w412, 2026-12-07, 3d
+  section 4.1 Thiết lập môi trường và cấu trúc mã nguồn
+  4.1.1 Chuẩn bị môi trường và thư viện :w411, 2026-12-03, 4d
+  4.1.2 Cấu trúc mã nguồn và quy chuẩn Git :w412, 2026-12-07, 3d
+  Milestone WBS 4.1 :milestone, ms41, 2026-12-09, 0d
 
-  section 4.2
-  Xây dựng API :w421, 2026-12-31, 7d
-  Tích hợp API :crit, w422, 2027-01-22, 8d
+  section 4.2 Xây dựng thành phần xử lý và dự đoán
+  4.2.1 Tiếp nhận và kiểm tra URL :w421, 2026-12-31, 7d
+  4.2.2 Tích hợp mô hình và API FastAPI :crit, w422, 2027-01-22, 8d
+  Milestone WBS 4.2 :milestone, ms42, 2027-01-29, 0d
 
-  section 4.3
-  Phát triển Web UI :crit, w431, 2027-01-30, 11d
-  Tích hợp giao diện :crit, w432, 2027-02-10, 6d
+  section 4.3 Xây dựng giao diện minh họa
+  4.3.1 Giao diện web minh họa :crit, w431, 2027-01-30, 11d
+  4.3.2 Tích hợp luồng đầu-cuối :crit, w432, 2027-02-10, 6d
+  Milestone WBS 4.3 :milestone, ms43, 2027-02-15, 0d
 
-  section 5.1
-  Lập kế hoạch kiểm thử :w511, 2026-12-21, 5d
-  Thiết kế ca kiểm thử :w512, 2026-12-26, 3d
+  section 5.1 Lập kế hoạch và bộ kịch bản kiểm thử
+  5.1.1 Kế hoạch kiểm thử :w511, 2026-12-21, 5d
+  5.1.2 Bộ kịch bản kiểm thử :w512, 2026-12-26, 3d
+  Milestone WBS 5.1 :milestone, ms51, 2026-12-28, 0d
 
-  section 5.2
-  Kiểm thử chức năng :w521, 2027-02-16, 4d
-  Kiểm thử hồi quy :crit, w522, 2027-02-16, 6d
+  section 5.2 Thực thi kiểm thử hệ thống
+  5.2.1 Kiểm thử chức năng :w521, 2027-02-16, 4d
+  5.2.2 Đo hiệu năng và chỉ số mô hình :crit, w522, 2027-02-16, 6d
+  Milestone WBS 5.2 :milestone, ms52, 2027-02-21, 0d
 
-  section 5.3
-  UAT và sửa lỗi :crit, w531, 2027-02-22, 4d
-  Nghiệm thu :crit, w532, 2027-02-26, 6d
+  section 5.3 Xử lý lỗi và nghiệm thu phạm vi
+  5.3.1 Sửa lỗi và kiểm thử lại :crit, w531, 2027-02-22, 4d
+  5.3.2 Báo cáo kiểm thử và đánh giá :crit, w532, 2027-02-26, 6d
+  Milestone WBS 5.3 :milestone, ms53, 2027-03-03, 0d
 
-  section 6.1
-  Tài liệu bàn giao :crit, w611, 2027-03-04, 4d
-  Báo cáo tổng kết :w612, 2027-02-13, 3d
+  section 6.1 Hoàn thiện tài liệu
+  6.1.1 Báo cáo tổng kết dự án :crit, w611, 2027-03-04, 4d
+  6.1.2 Hướng dẫn cài đặt và sử dụng :w612, 2027-02-13, 3d
+  Milestone WBS 6.1 :milestone, ms61, 2027-03-07, 0d
 
-  section 6.2
-  Vận hành thử :w621, 2027-02-22, 3d
-  Bàn giao cuối :crit, w622, 2027-03-08, 3d
-
+  section 6.2 Trình diễn và bàn giao
+  6.2.1 Slide và kịch bản trình diễn :w621, 2027-02-22, 3d
+  6.2.2 Rà soát và nộp Pull Request :crit, w622, 2027-03-08, 3d
+  Milestone WBS 6.2 :milestone, ms62, 2027-03-10, 0d
   section Mốc dự án
   Mốc 1 (WBS 1–2) :milestone, m1, 2027-01-02, 0d
   Mốc 2 (WBS 3) :milestone, m2, 2027-01-21, 0d
@@ -92,7 +108,7 @@ gantt
   Hạn chót mới 05/05/2027 (CR-02) :milestone, deadline, 2027-05-05, 0d
 ```
 
-Gantt dùng quy ước `Start = ngày 0 + ES`, `Target = ngày 0 + EF − 1`. Đã đối chiếu `38/38` gói với bảng chuẩn; `16/16` gói găng có `crit`. Baseline kết thúc `10/03/2027`; dự trữ đến hạn `05/05/2027` là `56 ngày`, không xếp công việc mới vào đệm.
+Gantt dùng quy ước `Start = ngày 0 + ES`, `Target = ngày 0 + EF − 1`. Tên gói lấy theo WBS; mỗi nhóm WBS cấp 2 có một mốc Milestone đúng Due Date trên GitHub. Đã đối chiếu `38/38` gói với bảng CPM; `16/16` gói găng có `crit`. Baseline kết thúc `10/03/2027`; dự trữ đến hạn `05/05/2027` là `56 ngày`, không xếp công việc mới vào đệm.
 
 ## 2. Giả lập nén tiến độ
 
@@ -147,47 +163,47 @@ CR-02 đề xuất khung `156 ngày` thay cho hạn gốc `14/02/2027` (`76 ngà
 
 ## 3. Schedule Baseline chốt cuối
 
-| Mã WBS | Issue | Mốc | Start Date | Target Date | D | Găng? |
-| --- | ---: | --- | --- | --- | ---: | --- |
-| 1.1.1 | #1 | Mốc 1 | 01/12/2026 | 02/12/2026 | 2 | Có |
-| 1.1.2 | #3 | Mốc 1 | 03/12/2026 | 06/12/2026 | 4 | Không |
-| 1.1.3 | #5 | Mốc 1 | 03/12/2026 | 04/12/2026 | 2 | Không |
-| 1.2.1 | #2 | Mốc 1 | 07/12/2026 | 10/12/2026 | 4 | Không |
-| 1.2.2 | #6 | Mốc 1 | 11/12/2026 | 18/12/2026 | 8 | Không |
-| 1.2.3 | #7 | Mốc 1 | 19/12/2026 | 23/12/2026 | 5 | Không |
-| 1.3.1 | #8 | Mốc 1 | 19/12/2026 | 23/12/2026 | 5 | Không |
-| 1.3.2 | #9 | Mốc 1 | 24/12/2026 | 27/12/2026 | 4 | Không |
-| 1.3.3 | #10 | Mốc 1 | 26/12/2026 | 02/01/2027 | 8 | Không |
-| 2.1.1 | #11 | Mốc 1 | 03/12/2026 | 10/12/2026 | 8 | Có |
-| 2.1.2 | #12 | Mốc 1 | 11/12/2026 | 16/12/2026 | 6 | Không |
-| 2.2.1 | #13 | Mốc 1 | 11/12/2026 | 15/12/2026 | 5 | Không |
-| 2.2.2 | #14 | Mốc 1 | 16/12/2026 | 20/12/2026 | 5 | Không |
-| 2.3.1 | #15 | Mốc 1 | 21/12/2026 | 26/12/2026 | 6 | Không |
-| 2.3.2 | #16 | Mốc 1 | 27/12/2026 | 31/12/2026 | 5 | Không |
-| 3.1.1 | #17 | Mốc 2 | 11/12/2026 | 16/12/2026 | 6 | Có |
-| 3.1.2 | #18 | Mốc 2 | 17/12/2026 | 22/12/2026 | 6 | Có |
-| 3.2.1 | #19 | Mốc 2 | 23/12/2026 | 30/12/2026 | 8 | Có |
-| 3.2.2 | #20 | Mốc 2 | 01/01/2027 | 08/01/2027 | 8 | Không |
-| 3.3.1 | #21 | Mốc 2 | 31/12/2026 | 07/01/2027 | 8 | Có |
-| 3.3.2 | #22 | Mốc 2 | 08/01/2027 | 15/01/2027 | 8 | Có |
-| 3.3.3 | #23 | Mốc 2 | 16/01/2027 | 21/01/2027 | 6 | Có |
-| 4.1.1 | #24 | Mốc 3 | 03/12/2026 | 06/12/2026 | 4 | Không |
-| 4.1.2 | #25 | Mốc 3 | 07/12/2026 | 09/12/2026 | 3 | Không |
-| 4.2.1 | #26 | Mốc 3 | 31/12/2026 | 06/01/2027 | 7 | Không |
-| 4.2.2 | #27 | Mốc 3 | 22/01/2027 | 29/01/2027 | 8 | Có |
-| 4.3.1 | #28 | Mốc 3 | 30/01/2027 | 09/02/2027 | 11 | Có |
-| 4.3.2 | #29 | Mốc 3 | 10/02/2027 | 15/02/2027 | 6 | Có |
-| 5.1.1 | #30 | Mốc 4 | 21/12/2026 | 25/12/2026 | 5 | Không |
-| 5.1.2 | #31 | Mốc 4 | 26/12/2026 | 28/12/2026 | 3 | Không |
-| 5.2.1 | #32 | Mốc 4 | 16/02/2027 | 19/02/2027 | 4 | Không |
-| 5.2.2 | #33 | Mốc 4 | 16/02/2027 | 21/02/2027 | 6 | Có |
-| 5.3.1 | #34 | Mốc 4 | 22/02/2027 | 25/02/2027 | 4 | Có |
-| 5.3.2 | #35 | Mốc 4 | 26/02/2027 | 03/03/2027 | 6 | Có |
-| 6.1.1 | #39 | Mốc 4 | 04/03/2027 | 07/03/2027 | 4 | Có |
-| 6.1.2 | #36 | Mốc 4 | 13/02/2027 | 15/02/2027 | 3 | Không |
-| 6.2.1 | #37 | Mốc 4 | 22/02/2027 | 24/02/2027 | 3 | Không |
-| 6.2.2 | #38 | Mốc 4 | 08/03/2027 | 10/03/2027 | 3 | Có |
-| **Tổng / Kết thúc** | — | — | 01/12/2026 | **10/03/2027** | **100 ngày** | **16 gói găng; dự trữ 56 ngày đến 05/05/2027 (CR-02 chờ duyệt)** |
+| Mã WBS | Issue | Mốc | Milestone GitHub (Due Date) | Start Date | Target Date | D | Găng? |
+| --- | ---: | --- | --- | --- | --- | ---: | --- |
+| 1.1.1 | #1 | Mốc 1 | WBS 1.1 (06/12/2026) | 01/12/2026 | 02/12/2026 | 2 | Có |
+| 1.1.2 | #3 | Mốc 1 | WBS 1.1 (06/12/2026) | 03/12/2026 | 06/12/2026 | 4 | Không |
+| 1.1.3 | #5 | Mốc 1 | WBS 1.1 (06/12/2026) | 03/12/2026 | 04/12/2026 | 2 | Không |
+| 1.2.1 | #2 | Mốc 1 | WBS 1.2 (23/12/2026) | 07/12/2026 | 10/12/2026 | 4 | Không |
+| 1.2.2 | #6 | Mốc 1 | WBS 1.2 (23/12/2026) | 11/12/2026 | 18/12/2026 | 8 | Không |
+| 1.2.3 | #7 | Mốc 1 | WBS 1.2 (23/12/2026) | 19/12/2026 | 23/12/2026 | 5 | Không |
+| 1.3.1 | #8 | Mốc 1 | WBS 1.3 (02/01/2027) | 19/12/2026 | 23/12/2026 | 5 | Không |
+| 1.3.2 | #9 | Mốc 1 | WBS 1.3 (02/01/2027) | 24/12/2026 | 27/12/2026 | 4 | Không |
+| 1.3.3 | #10 | Mốc 1 | WBS 1.3 (02/01/2027) | 26/12/2026 | 02/01/2027 | 8 | Không |
+| 2.1.1 | #11 | Mốc 1 | WBS 2.1 (16/12/2026) | 03/12/2026 | 10/12/2026 | 8 | Có |
+| 2.1.2 | #12 | Mốc 1 | WBS 2.1 (16/12/2026) | 11/12/2026 | 16/12/2026 | 6 | Không |
+| 2.2.1 | #13 | Mốc 1 | WBS 2.2 (20/12/2026) | 11/12/2026 | 15/12/2026 | 5 | Không |
+| 2.2.2 | #14 | Mốc 1 | WBS 2.2 (20/12/2026) | 16/12/2026 | 20/12/2026 | 5 | Không |
+| 2.3.1 | #15 | Mốc 1 | WBS 2.3 (31/12/2026) | 21/12/2026 | 26/12/2026 | 6 | Không |
+| 2.3.2 | #16 | Mốc 1 | WBS 2.3 (31/12/2026) | 27/12/2026 | 31/12/2026 | 5 | Không |
+| 3.1.1 | #17 | Mốc 2 | WBS 3.1 (22/12/2026) | 11/12/2026 | 16/12/2026 | 6 | Có |
+| 3.1.2 | #18 | Mốc 2 | WBS 3.1 (22/12/2026) | 17/12/2026 | 22/12/2026 | 6 | Có |
+| 3.2.1 | #19 | Mốc 2 | WBS 3.2 (08/01/2027) | 23/12/2026 | 30/12/2026 | 8 | Có |
+| 3.2.2 | #20 | Mốc 2 | WBS 3.2 (08/01/2027) | 01/01/2027 | 08/01/2027 | 8 | Không |
+| 3.3.1 | #21 | Mốc 2 | WBS 3.3 (21/01/2027) | 31/12/2026 | 07/01/2027 | 8 | Có |
+| 3.3.2 | #22 | Mốc 2 | WBS 3.3 (21/01/2027) | 08/01/2027 | 15/01/2027 | 8 | Có |
+| 3.3.3 | #23 | Mốc 2 | WBS 3.3 (21/01/2027) | 16/01/2027 | 21/01/2027 | 6 | Có |
+| 4.1.1 | #24 | Mốc 3 | WBS 4.1 (09/12/2026) | 03/12/2026 | 06/12/2026 | 4 | Không |
+| 4.1.2 | #25 | Mốc 3 | WBS 4.1 (09/12/2026) | 07/12/2026 | 09/12/2026 | 3 | Không |
+| 4.2.1 | #26 | Mốc 3 | WBS 4.2 (29/01/2027) | 31/12/2026 | 06/01/2027 | 7 | Không |
+| 4.2.2 | #27 | Mốc 3 | WBS 4.2 (29/01/2027) | 22/01/2027 | 29/01/2027 | 8 | Có |
+| 4.3.1 | #28 | Mốc 3 | WBS 4.3 (15/02/2027) | 30/01/2027 | 09/02/2027 | 11 | Có |
+| 4.3.2 | #29 | Mốc 3 | WBS 4.3 (15/02/2027) | 10/02/2027 | 15/02/2027 | 6 | Có |
+| 5.1.1 | #30 | Mốc 4 | WBS 5.1 (28/12/2026) | 21/12/2026 | 25/12/2026 | 5 | Không |
+| 5.1.2 | #31 | Mốc 4 | WBS 5.1 (28/12/2026) | 26/12/2026 | 28/12/2026 | 3 | Không |
+| 5.2.1 | #32 | Mốc 4 | WBS 5.2 (21/02/2027) | 16/02/2027 | 19/02/2027 | 4 | Không |
+| 5.2.2 | #33 | Mốc 4 | WBS 5.2 (21/02/2027) | 16/02/2027 | 21/02/2027 | 6 | Có |
+| 5.3.1 | #34 | Mốc 4 | WBS 5.3 (03/03/2027) | 22/02/2027 | 25/02/2027 | 4 | Có |
+| 5.3.2 | #35 | Mốc 4 | WBS 5.3 (03/03/2027) | 26/02/2027 | 03/03/2027 | 6 | Có |
+| 6.1.1 | #39 | Mốc 4 | WBS 6.1 (07/03/2027) | 04/03/2027 | 07/03/2027 | 4 | Có |
+| 6.1.2 | #36 | Mốc 4 | WBS 6.1 (07/03/2027) | 13/02/2027 | 15/02/2027 | 3 | Không |
+| 6.2.1 | #37 | Mốc 4 | WBS 6.2 (10/03/2027) | 22/02/2027 | 24/02/2027 | 3 | Không |
+| 6.2.2 | #38 | Mốc 4 | WBS 6.2 (10/03/2027) | 08/03/2027 | 10/03/2027 | 3 | Có |
+| **Tổng / Kết thúc** | — | — | — | 01/12/2026 | **10/03/2027** | **100 ngày** | **16 gói găng; dự trữ 56 ngày đến 05/05/2027 (CR-02 chờ duyệt)** |
 
 **Bốn mốc:** Mốc 1 (WBS 1–2) `02/01/2027`; Mốc 2 (WBS 3) `21/01/2027`; Mốc 3 (WBS 4) `15/02/2027`; Mốc 4 (WBS 5–6) `10/03/2027`. Hạn gốc của học phần `14/02/2027` cách ngày 0 `76 ngày`; nếu CR-02 không được duyệt, baseline chậm 24 ngày so với hạn gốc và cần Change Request hoặc phương án được phê duyệt.
 
@@ -195,4 +211,4 @@ CR-02 đề xuất khung `156 ngày` thay cho hạn gốc `14/02/2027` (`76 ngà
 
 ![Roadmap baseline](images/roadmap_baseline.png)
 
-*Ảnh Roadmap cần được cập nhật sau khi đồng bộ Schedule Baseline mới lên GitHub Project #3.*
+*Ảnh chụp ngày 21/12/2026, sau khi đồng bộ Schedule Baseline lên GitHub Project #3. Đối chiếu lại trên Project ngày 28/12/2026: Estimate, Start Date và Target Date của 38/38 Issue vẫn khớp bảng trên.*

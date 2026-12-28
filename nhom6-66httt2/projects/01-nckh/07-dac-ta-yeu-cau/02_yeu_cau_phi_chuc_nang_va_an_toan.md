@@ -6,7 +6,7 @@
 
 ## 1. Thống nhất ngưỡng nghiệm thu giữa các hồ sơ
 
-### 1.1. Hiện trạng: ba bộ ngưỡng khác nhau
+### 1.1. Hiện trạng ngày 21/12/2026: ba bộ ngưỡng khác nhau
 
 Qua rà soát toàn bộ `01-pham-vi-du-an/` ngày 21/12/2026, các chỉ tiêu mô hình và thời gian phản hồi đang không đồng nhất. Điểm này cũng đã được QA/PMO ghi nhận là điểm lệch số 1 trong phần 3.1 của `04_raci_va_kiem_soat_pham_vi.md`.
 
@@ -16,7 +16,9 @@ Qua rà soát toàn bộ `01-pham-vi-du-an/` ngày 21/12/2026, các chỉ tiêu 
 | `02_tuyen_bo_pham_vi.md` (nghiệm thu) | ≥ 92% | ≥ 90% | ≤ 5% | ≤ 3 giây (đặc trưng cơ bản), ≤ 5 giây (có thu thập trang) | ≥ 10.000 |
 | `03_wbs_phan_ra_cong_viec.md` (dự thảo cũ) | không nêu | ≥ 0,80 | không nêu | ≤ 5 giây | không nêu |
 
-### 1.2. Đề xuất thống nhất (theo khuyến nghị đã nêu ở RACI phần 3.1, điểm 1)
+### 1.2. Ngưỡng đã chốt (theo khuyến nghị ở RACI phần 3.1, điểm 1)
+
+Nhóm đã chốt dùng bộ ngưỡng của `02_tuyen_bo_pham_vi.md` ngày 28/12/2026:
 
 | Chỉ tiêu | **Ngưỡng nghiệm thu bắt buộc** | Mục tiêu phấn đấu (stretch) | Nguồn của ngưỡng bắt buộc |
 |---|---|---|---|
@@ -31,7 +33,7 @@ Lý do chọn: `02_` là tuyên bố phạm vi và là nơi định nghĩa tiêu
 
 ### 1.3. Việc cần làm để các hồ sơ khớp nhau
 
-Các sửa này thuộc tệp của người khác; BA chỉ đề xuất, người phụ trách tự sửa theo quy trình của nhóm.
+Các sửa này thuộc tệp của người khác; người phụ trách tự rà soát và commit theo bộ ngưỡng đã chốt ở mục 1.2.
 
 | Tệp | Việc cần sửa | Người xử lý (theo RACI) |
 |---|---|---|
@@ -129,14 +131,13 @@ Mọi truy cập mạng từ máy chủ tới URL do người dùng cung cấp �
 
 | Tiêu chí | Đáp ứng ở | Trạng thái |
 |---|---|---|
-| Chỉ số nghiệm thu đo được và thống nhất giữa các hồ sơ | Mục 1 (bảng thống nhất và việc sửa các hồ sơ), mục 2 (giao thức đo), mục 3.1 | **Một phần**: tài liệu này đã đề xuất bộ ngưỡng thống nhất; các tệp `01_` và `03_` vẫn phải được Đạt và Minh sửa thì các hồ sơ mới khớp nhau |
+| Chỉ số nghiệm thu đo được và thống nhất giữa các hồ sơ | Mục 1 (bảng thống nhất và việc sửa các hồ sơ), mục 2 (giao thức đo), mục 3.1 | Nhóm đã chốt bộ ngưỡng ngày 28/12/2026; `01_` và `03_` được Đạt và Minh cập nhật theo mục 1.3 |
 | Nêu timeout, không gửi form/đăng nhập và biện pháp bảo vệ dữ liệu cá nhân | Mục 3.3 (timeout), mục 4 (NFR-S1 đến S7), mục 5 (NFR-D1 đến D6) | Đã có bản nháp |
 
 ## 8. Điểm còn mở
 
 | Điểm | Ai chốt | Khi nào |
 |---|---|---|
-| Nhóm xác nhận bộ ngưỡng ở mục 1.2 và đồng ý sửa `01_`, `03_` theo mục 1.3 | PM, Dev/AI, BA | Trước khi khóa Baseline |
 | Các giá trị timeout và giới hạn ở mục 3.3 | Nhóm | Trước WBS 4.2.2 |
 | Có bật đọc trang trong V1.0 (ảnh hưởng NFR-P5 và toàn bộ mục 4) | Nhóm, sau khi đo mô hình chỉ dùng URL | WBS 3.3.1 |
 | Các chỉ tiêu có đạt được hay không | Chỉ biết sau khi huấn luyện và đo | WBS 3.3.x, 5.2.2 |

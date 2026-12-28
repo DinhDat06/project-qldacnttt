@@ -1,19 +1,20 @@
 # 03. Phân Công, Cân Bằng Tải Và Mô Phỏng Vòng Đời Issue
 
-## 1. Thống kê tải công việc theo Issue hiện có
+## 1. Thống kê tải công việc theo Issue
 
-Số liệu là ảnh chụp 25 Issue WBS hiện được gắn vào GitHub Project #3; CR-01 được thống kê riêng vì không thuộc WBS. Estimate trên các hàng của Project chưa được nhập, nên không thể kết luận tải theo effort.
+Số liệu lấy từ 38 Issue WBS trên GitHub Project #3 ngày 28/12/2026; CR-01 được thống kê riêng vì không thuộc WBS. Issue có hai người phụ trách được đếm cho cả hai, còn Estimate chia đều.
 
-| Thành viên | GitHub Username | Số Issue WBS phụ trách | Issue | Tổng Estimate | Đánh giá hiện trạng |
-|---|---|---:|---|---|---|
-| Nguyễn Đình Đạt (PM) | `DinhDat06` | 4 | #3, #5, #8, #10 | Chưa xác định (ô Estimate trống) | Cả 4 đang Todo. |
-| Khuất Duy Sơn (BA) | `SonKhuat080706` | 5 | #1, #2, #11, #13, #14 | Chưa xác định (ô Estimate trống) | #1 và #2 Done; #11, #13, #14 đang Todo. Đã xác nhận nhận việc trên #11, #13, #14. |
-| Chu Văn Minh (Dev/AI) | `minhhihi01` | 14 | #6, #12, #15, #16, #17, #18, #19, #20, #21, #22, #23, #24, #25, #26 | Chưa xác định (ô Estimate trống) | Cả 14 đang Todo. |
-| Đỗ Mạnh Hùng (QA/PMO) | `glitchez1761` | 2 | #7, #9 | PERT 14.66 giờ; Estimate field trên Project chưa đồng bộ | Cả #7 và #9 Done/closed; trạng thái được kiểm tra ngày 2026-12-14. |
+| Thành viên | GitHub Username | Số Issue WBS phụ trách | Issue | Tổng Estimate (giờ) | Đã đóng |
+|---|---|---:|---|---:|---|
+| Nguyễn Đình Đạt (PM) | `DinhDat06` | 11 | #3, #5, #8, #10, #12, #26, #30, #32, #33, #38, #39 | 82.33 | #3, #5 |
+| Khuất Duy Sơn (BA) | `SonKhuat080706` | 12 | #1, #2, #11, #13, #14, #15, #17, #28, #31, #32, #36, #37 | 87.50 | #1, #2, #17 |
+| Chu Văn Minh (Dev/AI) | `minhhihi01` | 9 | #6, #19, #20, #21, #22, #27, #34, #36, #37 | 92.00 | #6 |
+| Đỗ Mạnh Hùng (QA/PMO) | `glitchez1761` | 12 | #7, #9, #16, #18, #23, #24, #25, #29, #31, #34, #35, #38 | 84.16 | #7, #9 |
+| **Tổng** | — | **38** | 6 Issue có hai người phụ trách | **345.99** | **8 Issue** |
 
-**Đánh giá cân bằng:** theo số lượng Issue WBS, phân bổ hiện tại là 4–5–14–2 (tổng 25). Đây chỉ là số Issue, không phản ánh effort; các ô Estimate đang trống và tổng Estimate hiển thị 0 trên Project nên chưa thể kết luận tải cân bằng theo khối lượng.
+**Đánh giá cân bằng:** theo Estimate, mỗi người nhận từ 82.33 đến 92.00 giờ, chênh nhau 9.67 giờ sau khi cân bằng tải ở [Task 03](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md). Trước cân bằng, Minh nhận 178.67 giờ và Hùng 33.83 giờ. Tổng lệch 0.01 giờ so với 346.00 do làm tròn. Đây là cân bằng trên tổng quỹ giờ, chưa phải kiểm tra tải từng tuần.
 
-Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) hiện ánh xạ 25/38 mã WBS (65,8%); còn 13 mã chưa có Issue. Các Issue #24–#26 thuộc WBS 4.1.1–4.2.1, được giao cho `minhhihi01` và đang Todo; chưa có Estimate trong Project fields. Issue #26 đang chờ gắn Milestone WBS 4.2 khi mốc được tạo. [Issue #4 — CR-01](https://github.com/DinhDat06/project-qldacnttt/issues/4) được thống kê riêng, không có assignee và không thuộc tải WBS.
+Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) ánh xạ đủ 38/38 mã WBS. [Issue #4 — CR-01](https://github.com/DinhDat06/project-qldacnttt/issues/4) đã bị từ chối và đóng.
 
 ## 2. Báo cáo mô phỏng vòng đời Issue (Nhiệm vụ 2.4)
 
@@ -24,7 +25,7 @@ Hai Issue đã được xử lý theo chu trình `Todo → In Progress → In Re
    - Commit tài liệu tham chiếu: [`c2f7963`](https://github.com/DinhDat06/project-qldacnttt/commit/c2f7963e62de27d00437b93ac8dbfe737544f715).
 2. **Issue #2 — [WBS-1.2.1] Xây dựng và thống nhất Tuyên bố phạm vi dự án**
    - [Issue #2](https://github.com/DinhDat06/project-qldacnttt/issues/2) — R: `SonKhuat080706`; sản phẩm: `projects/01-nckh/01-pham-vi-du-an/02_tuyen_bo_pham_vi.md`.
-   - Commit tài liệu tham chiếu: [`6e4a0b4`](https://github.com/DinhDat06/project-qldacnttt/commit/6e4a0b45726dec99683b93ac8dbfe737544f715).
+   - Commit tài liệu tham chiếu: [`6e4a0b4`](https://github.com/DinhDat06/project-qldacnttt/commit/6e4a0b45726dec99683a75ab0dadb12d64937691).
 
 Commit [`7f22683`](https://github.com/DinhDat06/project-qldacnttt/commit/7f22683093e3baf594bda6339f85a16561b73093) lưu báo cáo mô phỏng và tham chiếu cả #1, #2. Các SHA này là bằng chứng commit tham chiếu, không thay thế lịch sử trạng thái và bình luận review trên từng Issue.
 
@@ -35,12 +36,8 @@ Commit [`7f22683`](https://github.com/DinhDat06/project-qldacnttt/commit/7f22683
 - Đã gắn nhãn `type:change-request` và `out-of-scope`; ghi quyết định/lý do trong Issue và đóng với lý do `not planned`.
 - Không bổ sung WBS, Estimate hoặc Target Date cho CR-01 theo quyết định từ chối.
 
-## 4. Giới hạn hiện trạng và việc cần bổ sung
+## 4. Việc còn lại
 
-Ma trận tại [`02_bang_anh_xa_wbs_issues.md`](./02_bang_anh_xa_wbs_issues.md) hiện ánh xạ 25/38 mã WBS; còn 13 mã chưa có Issue. Các Issue #11, #13 và #14 được giao cho `SonKhuat080706`; đã có bình luận xác nhận nhận việc, nhưng giữ Todo cho đến khi công việc thực sự bắt đầu. Các Issue #15–#26 được giao cho `minhhihi01` và hiện cũng ở Todo.
-
-**Cập nhật phần QA/PMO của Đỗ Mạnh Hùng (2026-12-14):** Issue [#7](https://github.com/DinhDat06/project-qldacnttt/issues/7) và [#9](https://github.com/DinhDat06/project-qldacnttt/issues/9) đã được xác minh Done/closed, assignee `glitchez1761`, có labels và milestone, và các Acceptance Criteria đã được đánh dấu hoàn tất. PERT E lần lượt là 8.33 giờ và 6.33 giờ; Estimate/Start Date/Target Date trên Project chưa được xác minh là đã nhập. Hai Issue hiện chưa có bình luận xác nhận thời điểm bắt đầu; cần bổ sung trực tiếp trên GitHub nếu yêu cầu này chưa được ghi ở nơi khác.
-
-Mô tả Issue #16 ghi 4 ngày (2026-12-12 đến 2026-12-14), Issue #17 ghi 8 giờ (2026-12-08 đến 2026-12-14), #18 ghi 8 giờ (2026-12-12 đến 2026-12-21), #19 ghi 12 giờ (2026-12-14 đến 2026-12-18), #20 ghi 12 giờ (2026-12-15 đến 2026-12-21), #21 ghi 12 giờ (2026-12-17 đến 2026-12-21), #22 ghi 12 giờ (2026-12-18 đến 2026-12-21), và #23 ghi 8 giờ (2026-12-20 đến 2026-12-21). Đây là nội dung mô tả Issue, không phải giá trị đã nhập trong Project fields; ma trận vì thế vẫn để Estimate/Start Date/Target Date là Chưa nhập.
-
-Nhóm cần tạo Issue cho các gói còn thiếu theo phân công thực tế; nhập Estimate/Start Date/Target Date sau khi thống nhất effort và baseline lịch; bổ sung 4 ảnh minh chứng và yêu cầu từng thành viên tự cập nhật dòng WBS/commit `[task02]` cá nhân. Chưa đủ căn cứ tuyên bố Task 2.6 hoàn tất hoặc cân bằng tải theo effort.
+- 30 Issue đang ở `Todo`, trong đó 10 Issue đã quá Target Date: #8, #11, #12, #13, #14, #15, #18, #24, #25, #30. Người phụ trách cần cập nhật trạng thái theo thực tế.
+- Issue đổi người phụ trách sau cân bằng tải chưa có bình luận ghi lý do, E trước/sau và ngày cập nhật theo yêu cầu Task 03.
+- Issue #9 (Risk Register) đã đóng nhưng kho chưa có tệp Risk Register; cần bổ sung.

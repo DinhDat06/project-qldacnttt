@@ -39,9 +39,9 @@
 ## Nhóm C — Kiểm tra đánh giá năng lực thực tế và cân bằng nguồn lực
 
 - [x] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
-  - *Minh chứng / Lưu ý:* Mục 4 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) với sự bàn bạc của các thành viên đã quyết định các thành viên có 16 giờ/tuần/người tgian để làm dự án 
+  - *Minh chứng / Lưu ý:* Mục 4 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) ghi mức 16 giờ/tuần/người do nhóm thống nhất, có bảng diễn giải phần trừ lịch học, ôn thi và việc cá nhân. Các số này là giả định, từng thành viên cần xác nhận theo thời khóa biểu và lịch thi thật.
 - [x] **C10.** Sau khi cân bằng tải, không có thành viên nào bị quá tải (`Utilization 30.79% – 34.40%` với khung 156 ngày, Available Hours `267.43 giờ/người`) và chênh lệch `Utilization %` giữa các thành viên chỉ `3.61` điểm phần trăm ≤ 20.
-  - *Minh chứng / Lưu ý:* Mục 2 & Mục 3 của [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md) và mục 3.2, 4.2 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md). Theo khung 156 ngày (CR-02, đề xuất chờ duyệt): tổng Demand `346 giờ` thấp hơn Capacity nhóm `1069.71 giờ` (còn trống `723.71 giờ`; sau dự phòng 15% còn `671.81 giờ`). Trước cân bằng chênh lệch Utilization là `54.16` điểm phần trăm (Minh `66.81%`, Hùng `12.65%`) nên phương án Resource Smoothing vẫn được giữ để giảm chênh lệch tải và SPOF. Các số liệu này cần được cập nhật đồng bộ ở file 03 (Minh phụ trách).
+  - *Minh chứng / Lưu ý:* Mục 2 & Mục 3 của [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md) và mục 3.2, 4.2 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md). Theo khung 156 ngày (CR-02, đề xuất chờ duyệt): tổng Demand `346 giờ` thấp hơn Capacity nhóm `1069.71 giờ` (còn trống `723.71 giờ`; sau dự phòng 15% còn `671.81 giờ`). Trước cân bằng chênh lệch Utilization là `54.16` điểm phần trăm (Minh `66.81%`, Hùng `12.65%`) nên phương án Resource Smoothing vẫn được giữ để giảm chênh lệch tải và SPOF. Đây là mức tải tính trên tổng quỹ giờ của cả khung, chưa phải kiểm tra tải từng tuần theo baseline TH4.
 - [x] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
   - *Minh chứng:* Mục 3 của [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) lập bảng Skill Matrix (thang 1–5), nêu rõ Skill Gap (frontend/API, đánh giá ML) và SPOF (ML/pipeline, QA/PMO, phạm vi) cùng hướng xử lý Pair Work & Backup.
 - [x] **C12.** Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức.
@@ -52,8 +52,8 @@
 ## Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
 
 - [x] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
-  - *Minh chứng / Lưu ý:* Đang chờ nhóm chốt phương án cân bằng tải (`C10`) rồi mới cập nhật ngược lại trường `Estimate` và `Start Date`/`Target Date` trên GitHub Project #3.
+  - *Minh chứng / Lưu ý:* Kiểm tra trực tiếp trên GitHub Project #3 ngày 28/12/2026: `Estimate`, `Start date`, `Target date` của 38/38 Issue khớp bảng PERT và Schedule Baseline TH4; tổng `Estimate` là `345.99 giờ` (lệch `0.01` do làm tròn).
 - [x] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
-  - *Minh chứng / Lưu ý:* Đang hoàn thiện commit `[task03]` của các thành viên trên nhánh `nhom6-66httt2`.
+  - *Minh chứng / Lưu ý:* `git log --grep="\[task03"` trên nhánh `nhom6-66httt2` có commit của cả 4 thành viên: Đạt, Sơn, Minh, Hùng.
 - [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
   - *Minh chứng:* Toàn bộ 4 tệp Task 03 nằm đúng trong `nhom6-66httt2/projects/01-nckh/03-uoc-luong-nguon-luc/` trên nhánh `nhom6-66httt2`.

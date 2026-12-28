@@ -8,7 +8,7 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 
 Đơn vị effort là giờ công (person-hours), không phải thời lượng lịch. Các Issue ghi ngày hoặc ngày công không có số giờ effort không được tự đổi thành giờ; ví dụ Issue #16 ghi “4 ngày” nên không dùng con số đó làm effort.
 
-**Lưu ý đối chiếu:** ma trận Task 02 hiện lưu trong repository ghi nhận 25/38 Issue, còn danh sách GitHub Issues hiện tại có 38 Issue WBS (#1–#3 và #5–#39; #4 là CR-01). Bảng dưới đây đối chiếu lại danh sách hiện tại theo mã WBS trong tiêu đề Issue; nhóm cần đồng bộ lại ma trận Task 02 trước khi nộp để tránh hai tài liệu mâu thuẫn.
+**Lưu ý đối chiếu:** GitHub có 38 Issue WBS (#1–#3 và #5–#39; #4 là CR-01), khớp ma trận Task 02 (38/38) và bảng dưới đây theo mã WBS trong tiêu đề Issue.
 
 ## 2. Quy tắc tính và ngưỡng cảnh báo (Quy ước PERT)
 
@@ -25,7 +25,7 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
   - **Cao:** $\sigma_i \ge 2.00$ giờ hoặc $P_i - O_i \ge 12$ giờ.
   - **Trung bình:** $1.33 \le \sigma_i < 2.00$ giờ.
   - **Thấp:** $\sigma_i < 1.33$ giờ.
-- Các Estimate hiện có trong mô tả Issue được dùng làm M khi có đơn vị giờ; không đồng nghĩa Estimate field trên GitHub Project đã được cập nhật.
+- Các Estimate ghi trong mô tả Issue được dùng làm M khi có đơn vị giờ. Trường `Estimate` trên GitHub Project #3 ghi giá trị E của bảng dưới đây.
 - Ước lượng gồm toàn bộ effort thực hiện gói, kể cả Issue đã đóng; không phải effort còn lại.
 - Công việc ẩn được bao gồm trong gói phù hợp, không tạo thêm WBS/Issue: họp và điều phối ở 1.3.3; làm sạch dữ liệu ở 3.1.2; tích hợp ở 4.3.2; kiểm thử ở 5.1–5.2; sửa lỗi và kiểm thử lại ở 5.3.1; báo cáo ở 6.1.1; slide/demo ở 6.2.1.
 - Issue #39 mang mã WBS-6.1.1 và tên “Hoàn thiện tài liệu README”, trong khi Từ điển WBS mô tả 6.1.1 là báo cáo tổng kết. Dòng #39 được ánh xạ theo mã trên Issue nhưng cần nhóm xác nhận/đồng bộ tên và deliverable; không tự sửa Issue hay mở rộng phạm vi trong tài liệu này.
@@ -69,9 +69,9 @@ Tài liệu áp dụng Bottom-Up và PERT ba điểm cho 38 gói WBS cấp 3 thu
 | 5.3.1 | [#34](https://github.com/DinhDat06/project-qldacnttt/issues/34) | Ghi nhận, ưu tiên lỗi theo ảnh hưởng AC, sửa lỗi trong phạm vi estimate và chạy lại ca bị ảnh hưởng. BoE M=12h: phân loại/ưu tiên 2h + sửa lỗi ưu tiên 5h + chạy lại ca liên quan 3h + hồi quy/lưu bằng chứng 2h (M theo Issue; số lỗi thực tế chưa xác nhận). | `glitchez1761`, `minhhihi01` | 8 | 12 | 20 | 12.67 | 2.00 | 4.00 | **Cao** |
 | 5.3.2 | [#35](https://github.com/DinhDat06/project-qldacnttt/issues/35) | Tổng hợp báo cáo kiểm thử với truy vết 9 AC, số liệu chỉ số và bằng chứng thực thi. BoE M=8h: tổng hợp kết quả 2h + lập bảng bao phủ/kết luận 2h + sắp xếp liên kết bằng chứng 2h + rà soát/phát hành 2h (M theo Issue). | `glitchez1761` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
 | 6.1.1 | [#39](https://github.com/DinhDat06/project-qldacnttt/issues/39) | Tổng hợp báo cáo tổng kết (6 giờ để tổng hợp từ tài liệu đã có, không phải viết mới từ đầu; đối chiếu số liệu D6, 2 vòng rà soát). | `DinhDat06` | 4 | 6 | 10 | 6.33 | 1.00 | 1.00 | Thấp |
-| 6.1.2 | [#36](https://github.com/DinhDat06/project-qldacnttt/issues/36) | Tài liệu cài đặt & sử dụng D07 (Python ≥ 3.10, FastAPI, Web UI) + 1 lượt chạy thử độc lập. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
+| 6.1.2 | [#36](https://github.com/DinhDat06/project-qldacnttt/issues/36) | Tài liệu cài đặt & sử dụng, thuộc D6 (Python ≥ 3.10, FastAPI, Web UI) + 1 lượt chạy thử độc lập. | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
 | 6.2.1 | [#37](https://github.com/DinhDat06/project-qldacnttt/issues/37) | Bộ slide 12–15 trang và kịch bản demo end-to-end 3–5 phút (kèm phương án dự phòng). | `SonKhuat080706`, `minhhihi01` | 6 | 8 | 14 | 8.67 | 1.33 | 1.78 | Trung bình |
-| 6.2.2 | [#38](https://github.com/DinhDat06/project-qldacnttt/issues/38) | Rà 7/7 tiêu chí checklist `README.md`, kiểm tra D01–D07 và mở Pull Request nộp GVHD. | `DinhDat06`, `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
+| 6.2.2 | [#38](https://github.com/DinhDat06/project-qldacnttt/issues/38) | Rà 7/7 tiêu chí checklist `README.md`, kiểm tra D1–D6 và mở Pull Request nộp GVHD. | `DinhDat06`, `glitchez1761` | 6 | 8 | 12 | 8.33 | 1.00 | 1.00 | Thấp |
 
 ## 4. Tổng hợp Bottom-Up
 
@@ -147,11 +147,11 @@ Ngưỡng **Cao** là `sigma >= 2.00 giờ` hoặc `P - O >= 12 giờ`, theo quy
 
 ## 6. Nguồn lực phi nhân sự và dự toán ngân sách sơ bộ
 
-Ràng buộc tại Tuyên bố phạm vi là ngân sách tiền mặt 0 VNĐ, ưu tiên công cụ mã nguồn mở và tài nguyên miễn phí. Năng lực máy cá nhân/GPU, hạn mức cloud và nguồn dataset cụ thể chưa được xác minh; do đó các dòng ghi “cần xác nhận” là điều kiện trước khi chốt tính khả thi, không phải khẳng định nguồn lực đã sẵn sàng.
+Ràng buộc tại Tuyên bố phạm vi là ngân sách tiền mặt 0 VNĐ, ưu tiên công cụ mã nguồn mở và tài nguyên miễn phí. Cấu hình 4 máy cá nhân và dataset PhiUSIIL đã được xác minh (file 01, mục 5.1 và mục 7); hạn mức Colab/Kaggle chưa được xác minh nên baseline không phụ thuộc vào cloud.
 
 | Nhóm | Hạng mục | Số lượng | Đơn vị | Chi phí/đơn vị | Tổng VNĐ | Phương án thay thế |
 | --- | --- | ---: | --- | ---: | ---: | --- |
-| Compute | Máy tính cá nhân (chạy thử pipeline CPU trước; cấu hình thực tế chưa xác minh) | 4 | máy | 0 VNĐ | 0 VNĐ | Giảm kích thước thử nghiệm hoặc dùng notebook miễn phí nếu đủ hạn mức. |
+| Compute | Máy tính cá nhân (chạy thử pipeline CPU trước; cấu hình đã xác minh ở file 01, mục 5.1) | 4 | máy | 0 VNĐ | 0 VNĐ | Giảm kích thước thử nghiệm hoặc dùng notebook miễn phí nếu đủ hạn mức. |
 | Compute | Google Colab / Kaggle Free Tier (chỉ dùng khi máy cá nhân không đủ) | 1 | tài khoản/nhóm | 0 VNĐ | 0 VNĐ | Dùng mô hình Scikit-learn trên CPU; không thuê GPU/VPS nếu chưa có CR phê duyệt. |
 | Data | Bộ dữ liệu `PhiUSIIL (UCI)`, 235.795 URL, 54,2 MB, giấy phép `CC BY 4.0` (khớp Mục 5.3 file 01) | 1 | bộ dữ liệu | 0 VNĐ | 0 VNĐ | Chuẩn bị nguồn công khai thay thế nếu nguồn gốc gặp sự cố truy cập. |
 | API | Hosting / API trả phí (không đưa vào baseline; demo cục bộ/server học thuật) | 0 | dịch vụ | 0 VNĐ | 0 VNĐ | Chạy FastAPI local; không phát sinh dịch vụ trả phí nếu chưa có phê duyệt. |
@@ -172,9 +172,9 @@ Ràng buộc tại Tuyên bố phạm vi là ngân sách tiền mặt 0 VNĐ, ư
 - **Chi phí tiền mặt thực chi (Out-of-Pocket):** Vẫn giữ nguyên **`0 VNĐ`** theo ràng buộc ngân sách.
 - **Kịch bản Fallback:** Khi demo hoặc gặp giới hạn Free Tier (Google Colab / mạng), hệ thống chạy **cục bộ hoàn toàn trên CPU** với mô hình Scikit-learn đóng gói sẵn và FastAPI local.
 
-## 7. Việc cần xác nhận trước khi đồng bộ GitHub Project
+## 7. Tình trạng đồng bộ GitHub Project
 
-1. Nhóm xác nhận O/M/P sơ bộ và xử lý sai khác tên/deliverable giữa WBS 6.1.1 và Issue #39.
-2. Xác nhận các M sơ bộ cho Issue chưa có Estimate bằng giờ; xác minh nhóm đồng phụ trách và người chịu trách nhiệm thực hiện.
-3. Chỉ sau khi duyệt baseline mới cập nhật Estimate/Start Date/Target Date vào Project. Tài liệu này không thay đổi Issue, assignee, ngày, milestone hay custom fields.
-4. Khi có dữ liệu máy tính, hạn mức compute và giấy phép dataset thật, cập nhật dự toán phi nhân sự; hiện chưa đủ bằng chứng để kết luận đã khả thi.
+1. `Estimate` (E), `Start date` và `Target date` của 38/38 Issue đã được nhập trên Project #3 và khớp bảng trên cùng Schedule Baseline của Task 04 (kiểm tra ngày 28/12/2026).
+2. Người phụ trách trong bảng khớp Assignee của 38/38 Issue trên GitHub (kiểm tra ngày 28/12/2026).
+3. **Còn cần xử lý:** Issue #39 mang tên “Hoàn thiện tài liệu README”, khác tên gói WBS 6.1.1 (báo cáo tổng kết); PM cần sửa tên và deliverable của Issue.
+4. **Còn cần xác minh:** hạn mức Colab/Kaggle, chỉ khi nhóm quyết định dùng ở WBS 3.3.2.

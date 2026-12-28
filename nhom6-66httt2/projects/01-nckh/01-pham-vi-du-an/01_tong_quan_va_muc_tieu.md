@@ -19,7 +19,7 @@
 | Tiêu chí | Mục tiêu cụ thể của dự án |
 |---|---|
 | Specific – Cụ thể | Xây dựng hệ thống prototype gồm mô hình AI phân loại URL/website phishing, API backend (FastAPI) và giao diện web cho phép người dùng cuối nhập URL để kiểm tra mức độ an toàn, xem kết quả phân loại và lý do cảnh báo cơ bản. |
-| Measurable – Đo lường được | Đạt độ chính xác (Accuracy) >= 95% và F1-score >= 0.94 trên tập kiểm thử chuẩn; thời gian phản hồi trung bình cho mỗi lượt kiểm tra URL < 2 giây (đối với phân tích đặc trưng URL) và < 5 giây (khi kết hợp phân tích nội dung trang web). |
+| Measurable – Đo lường được | **Ngưỡng nghiệm thu bắt buộc** (theo Mục 4 `02_tuyen_bo_pham_vi.md`): Accuracy >= 92%, F1-score >= 90%, FPR <= 5% trên tập kiểm thử độc lập; thời gian phản hồi trung bình <= 3 giây (phân tích đặc trưng URL) và <= 5 giây (khi kết hợp nội dung trang web). **Mục tiêu phấn đấu:** Accuracy >= 95%, F1-score >= 0.94, phản hồi < 2 giây với phân tích URL. |
 | Achievable – Khả thi | Khả thi nhờ sử dụng các bộ dữ liệu công khai uy tín (như PhishTank, OpenPhish, Tranco/Alexa), mã nguồn mở Python (Scikit-learn, PyTorch, FastAPI), cùng sự phân công rõ ràng cho 4 thành viên nhóm `nhom6-66httt2` (PM, BA, Dev/AI, QA/PMO) dưới sự hướng dẫn của GVHD Cuong Do. |
 | Relevant – Phù hợp | Giải quyết trực tiếp nhu cầu phòng chống tấn công Phishing tại Việt Nam và quốc tế, đồng thời đáp ứng đúng định hướng đề tài Nghiên cứu Khoa học (NCKH) và yêu cầu thực hành quản lý dự án học phần QLDACNTT-66HTTT2. |
 | Time-bound – Có thời hạn | Hoàn thành toàn bộ phạm vi dự án trong 156 ngày (≈ 22,29 tuần) kể từ `01/12/2026`, hạn chót `05/05/2027` (kế hoạch baseline hoàn thành `10/03/2027`, dự trữ `56 ngày`, gia hạn theo CR-02 từ hạn gốc `14/02/2027` = `76 ngày`), chia thành 4 mốc hoàn thành chính: `02/01/2027` (Khởi tạo & thiết kế), `21/01/2027` (Dữ liệu & mô hình AI), `15/02/2027` (API & giao diện Web), `10/03/2027` (Kiểm thử, báo cáo & bàn giao). |
@@ -46,10 +46,12 @@
 ## 6. Phạm vi và tiêu chí thành công tóm tắt
 **Phạm vi dự kiến:**
 - **Trong phạm vi (In-Scope):** Lập kế hoạch và quản lý dự án; thu thập, làm sạch và trích xuất đặc trưng từ dữ liệu URL/website; huấn luyện, so sánh và tối ưu mô hình AI phát hiện Phishing; xây dựng Backend API (FastAPI) và giao diện Web kiểm tra URL; kiểm thử độ chính xác, hiệu năng và viết báo cáo tổng kết NCKH.
-- **Ngoài phạm vi (Out-of-Scope):** Chưa triển khai tích hợp trực tiếp thành tiện ích mở rộng trình duyệt (Browser Extension) quy mô lớn, chưa xây dựng hệ thống chặn lưu lượng mạng (Firewall/Proxy) cấp doanh nghiệp và chưa hỗ trợ quét sâu mã độc trong tệp tin tành công:**
+- **Ngoài phạm vi (Out-of-Scope):** Chưa triển khai tích hợp trực tiếp thành tiện ích mở rộng trình duyệt (Browser Extension) quy mô lớn, chưa xây dựng hệ thống chặn lưu lượng mạng (Firewall/Proxy) cấp doanh nghiệp và chưa hỗ trợ quét sâu mã độc trong tệp tin.
+
+**Tiêu chí thành công:**
 - Hoàn thiện đầy đủ bộ tài liệu phạm vi dự án (`01_tong_quan_va_muc_tieu.md`, `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md`) và được GVHD thông qua (đồng bộ trực tiếp với tài liệu tuyên bố phạm vi).
-- Mô hình AI đạt Accuracy >= 95% và F1-score >= 0.94 trên tập kiểm thử độc lập.
-- Hệ thống prototype (Web + API) hoạt động ổn định, xử lý đúng đầu vào/đầu ra, thời gian phản hồi trung bình < 2–5 giây và vượt qua toàn bộ ca kiểm thử chức năng trọng yếu.
+- Mô hình AI đạt ngưỡng bắt buộc Accuracy >= 92%, F1-score >= 90%, FPR <= 5% trên tập kiểm thử độc lập (mục tiêu phấn đấu: Accuracy >= 95%, F1-score >= 0.94).
+- Hệ thống prototype (Web + API) hoạt động ổn định, xử lý đúng đầu vào/đầu ra, thời gian phản hồi trung bình <= 3 giây (URL) và <= 5 giây (có nội dung trang), vượt qua toàn bộ ca kiểm thử chức năng trọng yếu.
 - Hoàn thành báo cáo NCKH và sản phẩm demo đúng thời hạn đề ra.
 
 **Mốc thời gian:** *(đã cập nhật theo CR-02: ngày 0 = `01/12/2026`, khung 156 ngày, hạn `05/05/2027`)*
